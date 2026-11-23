@@ -158,7 +158,7 @@
     }
     return hero('考试重点', '按考点查看已核对的教材题与专项练习；题解整理状态单独显示。', '∑')+
       '<div class="notice">统计含已核对考点但题解待整理的大题；尚未检查的原题没有计入。各考点的全范围覆盖情况仍需逐题核查。</div>'+
-      '<div class="overview">'+Object.entries(examFocus).map(([key,v])=>'<button class="tile" data-go="topic:'+esc(key)+'"><strong>'+esc(v.label)+'</strong><small>'+esc(v.hint)+' · 已标注 '+(counts[key]||0)+' 道大题，其中 '+(doneCounts[key]||0)+' 道已首轮整理'+(topicBank[key]?' · 已有五题补充专题':'')+'</small></button>').join('')+'</div>';
+      '<div class="overview">'+Object.entries(examFocus).map(([key,v])=>'<button class="tile" data-go="topic:'+esc(key)+'"><strong>'+esc(v.label)+'</strong><small>'+esc(v.hint)+' · 已标注 '+(counts[key]||0)+' 道大题，其中 '+(doneCounts[key]||0)+' 道已首轮整理'+(topicBank[key]?' · '+topicBank[key].items.length+' 道专题练习':'')+'</small></button>').join('')+'</div>';
   }
   function topicCard(topic,item) {
     const id='topic:'+topic.id+':'+item.number;
@@ -177,7 +177,7 @@
     const topic=topicBank[key];
     let html=hero(info.label,info.hint,'∑')+
       '<div class="notice">这里包含已核对考点、但题解仍待整理的教材大题；全范围尚未核查完成。</div>';
-    if(topic) html+=heading('补充专题','五道题，循序渐进')+'<p class="source">'+esc(topic.status)+' '+esc(topic.boundary)+'</p>'+topic.items.map(item=>topicCard(topic,item)).join('');
+    if(topic) html+=heading('补充专题',topic.items.length+' 道练习')+'<p class="source">'+esc(topic.status || '')+' '+esc(topic.boundary)+'</p>'+topic.items.map(item=>topicCard(topic,item)).join('');
     html+=heading('已标注的教材题','目前 '+related.length+' 道大题');
     html+=related.length?related.map(({q,s})=>card(q,s)).join(''):'<div class="panel">该考点的教材题尚在逐项整理与标注。</div>';
     return html;

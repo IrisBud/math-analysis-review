@@ -74,7 +74,7 @@ window.REVIEW_MINDMAPS['5'] = {
       "x": 330,
       "y": 210,
       "explanation": "两函数在点处可导时可用和、积法则；商法则还要求分母在该点不为零。",
-      "formula": "\\(\\displaystyle (u/v)'=\\frac{u'v-uv'}{v^2}\\quad(v\\ne0)\\)",
+      "formula": "\\(\\displaystyle (\\frac uv)'=\\frac{u'v-uv'}{v^2}\\quad(v\\ne0)\\)",
       "reference": "华师大 §5.2 定理 5.4—5.6，印刷第 94—95 页。",
       "section": "5.2",
       "question": "5.2:example:2"
@@ -96,7 +96,7 @@ window.REVIEW_MINDMAPS['5'] = {
       "x": 650,
       "y": 210,
       "explanation": "若参数函数可导且 x'(t0)≠0，参数曲线在该点的切线斜率可用导数之比；x'=0 的情况不能直接套用。",
-      "formula": "\\(\\displaystyle \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt},\\quad dx/dt\\ne0\\)",
+      "formula": "\\(\\displaystyle \\frac{dy}{dx}=\\frac{y'(t)}{x'(t)},\\quad x'(t)\\ne0\\)",
       "reference": "华师大 §5.3 参变量函数的导数，印刷第 102—103 页。",
       "section": "5.3",
       "question": "5.3:exercise:1"
@@ -177,6 +177,17 @@ window.REVIEW_MINDMAPS['5'] = {
       "reference": "华师大 §5.5 微分形式不变性，印刷第 111—112 页。",
       "section": "5.5",
       "question": "5.5:example:2"
+    },
+    {
+      "id": "construction",
+      "label": "总练习 · 可导性构造",
+      "x": 10,
+      "y": 470,
+      "explanation": "叠加绝对值能只在指定点制造尖点。将有理数示性函数乘上有二重零点的多项式，能只在零点处得到有限差商。",
+      "formula": "\\(F(x)=\\sum_{k=1}^n|x-a_k|\\)",
+      "reference": "华师大第五章总练习第 3 题，印刷第 115 页（PDF 第 128 页）。",
+      "section": "5.total",
+      "question": "5.total:exercise:3"
     }
   ],
   "edges": [
@@ -207,6 +218,10 @@ window.REVIEW_MINDMAPS['5'] = {
     {
       "from": "concept",
       "to": "tangent"
+    },
+    {
+      "from": "continuous",
+      "to": "construction"
     },
     {
       "from": "rules",
