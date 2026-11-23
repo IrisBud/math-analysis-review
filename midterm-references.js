@@ -585,3 +585,20 @@ for (const [id, year, number, label, comparison] of [
   });
 }
 window.MIDTERM_REFERENCES['4.total:exercise:8'] = [{label:'24-25期中考试T18原题（证明题）'}];
+
+// The current section gives the derivative definition used by these
+// previously recorded exam solutions.
+for (const [id, number, label, comparison] of [
+  ['5.1:exercise:13',5,'改编题（选择题；D 项检验逆命题）','教材由可导推出对称差商有极限。试卷 D 项考查逆命题，绝对值函数给出反例。'],
+  ['5.1:exercise:3',9,'改编题（填空题；由差商反求导数）','教材已给出点值与导数，试卷先用连续性求出点值，再从已知极限反求导数。'],
+  ['5.1:exercise:3',10,'考点练习（填空题；导数定义）','这一题同样需要先确认基点处函数值为零，再把原式写成导数的差商。']
+]) {
+  const item = window.MIDTERM_REFERENCES['4.1:exercise:1']
+    .find(ref => ref.label.startsWith('23-24期中考试T' + number + '考点练习'));
+  window.MIDTERM_REFERENCES[id] ||= [];
+  window.MIDTERM_REFERENCES[id].push({
+    ...item,
+    label: '23-24期中考试T' + number + label,
+    solution: comparison + '\n\n' + item.solution
+  });
+}
