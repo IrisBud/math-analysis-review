@@ -4108,9 +4108,10 @@
           "reference_match": "教材原书有示范解；第五版答案资料是否覆盖例题尚未确认",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
-          "site_note": "陈教材相关证明已核对；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "陈教材相关证明已核对；举一反三暂缓。"
         },
         {
           "id": "4.2:example:2",
@@ -4125,9 +4126,10 @@
           "reference_match": "教材原书有示范解；第五版答案资料是否覆盖例题尚未确认",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按两小问首轮检查",
-          "site_note": "陈教材相关证明已核对；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "陈教材相关证明已核对；举一反三暂缓。"
         },
         {
           "id": "4.2:example:3",
@@ -4139,9 +4141,10 @@
           "reference_match": "教材原书有示范解；第五版答案资料是否覆盖例题尚未确认",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
-          "site_note": "陈教材相关定理或同题证明已核对；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "陈教材相关定理或同题证明已核对；举一反三暂缓。"
         },
         {
           "id": "4.2:example:4",
@@ -4153,9 +4156,10 @@
           "reference_match": "教材原书有示范解；第五版答案资料是否覆盖例题尚未确认",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
-          "site_note": "陈教材相关定理或同题证明已核对；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "陈教材相关定理或同题证明已核对；举一反三暂缓。"
         },
         {
           "id": "4.2:example:5",
@@ -4167,9 +4171,10 @@
           "reference_match": "教材原书有示范解；第五版答案资料是否覆盖例题尚未确认",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
-          "site_note": "陈教材相关定理或证明已核对；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "陈教材相关定理或证明已核对；举一反三暂缓。"
         },
         {
           "id": "4.2:example:6",
@@ -4181,9 +4186,10 @@
           "reference_match": "教材原书有示范解；第五版答案资料是否覆盖例题尚未确认",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
-          "site_note": "陈教材相关定理或证明已核对；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "陈教材相关定理或证明已核对；举一反三暂缓。"
         },
         {
           "id": "4.2:example:7",
@@ -4195,9 +4201,10 @@
           "reference_match": "教材原书有示范解；第五版答案资料是否覆盖例题尚未确认",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
-          "site_note": "陈教材相关定理或证明已核对；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "陈教材相关定理或证明已核对；举一反三暂缓。"
         },
         {
           "id": "4.2:example:8",
@@ -4209,9 +4216,10 @@
           "reference_match": "教材原书有示范解；第五版答案资料是否覆盖例题尚未确认",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
-          "site_note": "陈教材相关例题证明已核对；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "陈教材相关例题证明已核对；举一反三暂缓。"
         },
         {
           "id": "4.2:example:9",
@@ -4223,9 +4231,10 @@
           "reference_match": "教材原书有示范解；第五版答案资料是否覆盖例题尚未确认",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
-          "site_note": "陈教材相关例题证明已核对；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "陈教材相关例题证明已核对；举一反三暂缓。"
         },
         {
           "id": "4.2:example:10",
@@ -4237,9 +4246,10 @@
           "reference_match": "教材原书有示范解；第五版答案资料是否覆盖例题尚未确认",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
-          "site_note": "陈教材相关定理已核对；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "陈教材相关定理已核对；举一反三暂缓。"
         },
         {
           "id": "4.2:example:11",
@@ -4251,9 +4261,10 @@
           "reference_match": "教材原书有示范解；第五版答案资料是否覆盖例题尚未确认",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
-          "site_note": "陈教材相关定理已核对；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "陈教材相关定理已核对；举一反三暂缓。"
         },
         {
           "id": "4.2:example:12",
@@ -4265,9 +4276,10 @@
           "reference_match": "教材原书有示范解；第五版答案资料是否覆盖例题尚未确认",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
-          "site_note": "陈教材对应待查；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "陈教材对应待查；举一反三暂缓。"
         },
         {
           "id": "4.2:exercise:1",
@@ -4284,7 +4296,7 @@
           "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
           "answer_match_type": "exact",
           "answer_question_number": 1,
@@ -4297,7 +4309,8 @@
             60,
             61
           ],
-          "site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
         },
         {
           "id": "4.2:exercise:2",
@@ -4314,7 +4327,7 @@
           "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
           "answer_match_type": "exact",
           "answer_question_number": 2,
@@ -4327,7 +4340,8 @@
             61,
             61
           ],
-          "site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
         },
         {
           "id": "4.2:exercise:3",
@@ -4341,7 +4355,7 @@
           "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
           "answer_match_type": "exact",
           "answer_question_number": 3,
@@ -4354,7 +4368,8 @@
             61,
             61
           ],
-          "site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
         },
         {
           "id": "4.2:exercise:4",
@@ -4368,7 +4383,7 @@
           "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
           "answer_match_type": "exact",
           "answer_question_number": 4,
@@ -4381,7 +4396,8 @@
             61,
             61
           ],
-          "site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
         },
         {
           "id": "4.2:exercise:5",
@@ -4395,7 +4411,7 @@
           "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
           "answer_match_type": "exact",
           "answer_question_number": 5,
@@ -4408,7 +4424,8 @@
             62,
             62
           ],
-          "site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
         },
         {
           "id": "4.2:exercise:6",
@@ -4422,7 +4439,7 @@
           "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
           "answer_match_type": "exact",
           "answer_question_number": 6,
@@ -4435,7 +4452,8 @@
             62,
             62
           ],
-          "site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
         },
         {
           "id": "4.2:exercise:7",
@@ -4449,7 +4467,7 @@
           "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
           "answer_match_type": "exact",
           "answer_question_number": 7,
@@ -4462,7 +4480,9 @@
             62,
             62
           ],
-          "site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "原题与标注五版答案首轮对照；举一反三暂缓。",
+          "question_type": "judgement"
         },
         {
           "id": "4.2:exercise:8",
@@ -4479,7 +4499,7 @@
           "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
           "answer_match_type": "exact",
           "answer_question_number": 8,
@@ -4492,7 +4512,8 @@
             62,
             62
           ],
-          "site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
         },
         {
           "id": "4.2:exercise:9",
@@ -4506,7 +4527,7 @@
           "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
           "answer_match_type": "exact",
           "answer_question_number": 9,
@@ -4519,7 +4540,8 @@
             62,
             62
           ],
-          "site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
         },
         {
           "id": "4.2:exercise:10",
@@ -4533,7 +4555,7 @@
           "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
           "answer_match_type": "exact",
           "answer_question_number": 10,
@@ -4546,7 +4568,8 @@
             62,
             63
           ],
-          "site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
         },
         {
           "id": "4.2:exercise:11",
@@ -4563,7 +4586,7 @@
           "reference_match": "仅部分对应，条件或小问不同，不能直接套用",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
           "answer_match_type": "partial",
           "answer_question_number": 11,
@@ -4576,8 +4599,9 @@
             63,
             63
           ],
-          "site_note": "原题与标注五版答案首轮对照；举一反三暂缓。",
-          "reference_note": "第五版资料仅证明 f+g 的一致连续性；第六版还包括 f−g 与乘积、商的反例，不是完整同题。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "reference_note": "第五版资料仅证明 f+g 的一致连续性；第六版还包括 f−g 与乘积、商的反例，不是完整同题。",
+          "legacy_site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
         },
         {
           "id": "4.2:exercise:12",
@@ -4591,7 +4615,7 @@
           "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
           "statement": "已录入",
           "solution": "首轮已整理",
-          "review": "首轮对照，独立二审待补",
+          "review": "题面与题解已首轮核对，独立复核进行中",
           "implicit_demands": "已按原题首轮检查",
           "answer_match_type": "exact",
           "answer_question_number": 12,
@@ -4604,7 +4628,8 @@
             63,
             63
           ],
-          "site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "legacy_site_note": "原题与标注五版答案首轮对照；举一反三暂缓。"
         },
         {
           "id": "4.2:exercise:13",
@@ -4615,11 +4640,24 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 13,
+          "answer_section": "4.2",
+          "answer_printed_pages": [
+            170,
+            170
+          ],
+          "answer_pdf_pages": [
+            63,
+            63
+          ]
         },
         {
           "id": "4.2:exercise:14",
@@ -4630,11 +4668,24 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 14,
+          "answer_section": "4.2",
+          "answer_printed_pages": [
+            171,
+            171
+          ],
+          "answer_pdf_pages": [
+            64,
+            64
+          ]
         },
         {
           "id": "4.2:exercise:15",
@@ -4645,11 +4696,24 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 15,
+          "answer_section": "4.2",
+          "answer_printed_pages": [
+            171,
+            171
+          ],
+          "answer_pdf_pages": [
+            64,
+            64
+          ]
         },
         {
           "id": "4.2:exercise:16",
@@ -4660,11 +4724,24 @@
           "numbered_parts": [],
           "after_printed_divider": true,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 16,
+          "answer_section": "4.2",
+          "answer_printed_pages": [
+            171,
+            171
+          ],
+          "answer_pdf_pages": [
+            64,
+            64
+          ]
         },
         {
           "id": "4.2:exercise:17",
@@ -4675,11 +4752,24 @@
           "numbered_parts": [],
           "after_printed_divider": true,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 17,
+          "answer_section": "4.2",
+          "answer_printed_pages": [
+            171,
+            171
+          ],
+          "answer_pdf_pages": [
+            64,
+            64
+          ]
         },
         {
           "id": "4.2:exercise:18",
@@ -4690,11 +4780,24 @@
           "numbered_parts": [],
           "after_printed_divider": true,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 18,
+          "answer_section": "4.2",
+          "answer_printed_pages": [
+            171,
+            171
+          ],
+          "answer_pdf_pages": [
+            64,
+            64
+          ]
         },
         {
           "id": "4.2:exercise:19",
@@ -4705,11 +4808,24 @@
           "numbered_parts": [],
           "after_printed_divider": true,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 19,
+          "answer_section": "4.2",
+          "answer_printed_pages": [
+            172,
+            172
+          ],
+          "answer_pdf_pages": [
+            65,
+            65
+          ]
         },
         {
           "id": "4.2:exercise:20",
@@ -4720,11 +4836,24 @@
           "numbered_parts": [],
           "after_printed_divider": true,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 20,
+          "answer_section": "4.2",
+          "answer_printed_pages": [
+            172,
+            172
+          ],
+          "answer_pdf_pages": [
+            65,
+            65
+          ]
         },
         {
           "id": "4.2:exercise:21",
@@ -4735,11 +4864,15 @@
           "numbered_parts": [],
           "after_printed_divider": true,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "本组未见完全对应，须继续查找或独立解答",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "not_found",
+          "reference_note": "所查答案资料在第 20 题后转入 §4.3，本题由本站独立解答。"
         }
       ]
     },
@@ -4767,10 +4900,12 @@
           "pdf_page": 96,
           "numbered_parts": [],
           "reference_match": "教材原书有示范解；第五版答案资料是否覆盖例题尚未确认",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。"
         },
         {
           "id": "4.3:example:2",
@@ -4780,10 +4915,12 @@
           "pdf_page": 97,
           "numbered_parts": [],
           "reference_match": "教材原书有示范解；第五版答案资料是否覆盖例题尚未确认",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。"
         },
         {
           "id": "4.3:example:3",
@@ -4793,10 +4930,12 @@
           "pdf_page": 97,
           "numbered_parts": [],
           "reference_match": "教材原书有示范解；第五版答案资料是否覆盖例题尚未确认",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。"
         },
         {
           "id": "4.3:exercise:1",
@@ -4813,11 +4952,24 @@
           ],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 1,
+          "answer_section": "4.3",
+          "answer_printed_pages": [
+            172,
+            173
+          ],
+          "answer_pdf_pages": [
+            65,
+            66
+          ]
         },
         {
           "id": "4.3:exercise:2",
@@ -4828,11 +4980,24 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 2,
+          "answer_section": "4.3",
+          "answer_printed_pages": [
+            173,
+            173
+          ],
+          "answer_pdf_pages": [
+            66,
+            66
+          ]
         }
       ]
     },
@@ -4864,11 +5029,25 @@
           ],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "仅部分对应，条件或小问不同，不能直接套用",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "partial",
+          "answer_question_number": 1,
+          "answer_section": "4.total",
+          "answer_printed_pages": [
+            173,
+            173
+          ],
+          "answer_pdf_pages": [
+            66,
+            66
+          ],
+          "reference_note": "答案资料另有一致连续一问，第六版原题只有前两问。"
         },
         {
           "id": "4.total:exercise:2",
@@ -4879,11 +5058,24 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 2,
+          "answer_section": "4.total",
+          "answer_printed_pages": [
+            173,
+            174
+          ],
+          "answer_pdf_pages": [
+            66,
+            67
+          ]
         },
         {
           "id": "4.total:exercise:3",
@@ -4897,11 +5089,24 @@
           ],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 3,
+          "answer_section": "4.total",
+          "answer_printed_pages": [
+            174,
+            174
+          ],
+          "answer_pdf_pages": [
+            67,
+            67
+          ]
         },
         {
           "id": "4.total:exercise:4",
@@ -4912,11 +5117,24 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 4,
+          "answer_section": "4.total",
+          "answer_printed_pages": [
+            174,
+            175
+          ],
+          "answer_pdf_pages": [
+            67,
+            68
+          ]
         },
         {
           "id": "4.total:exercise:5",
@@ -4927,11 +5145,24 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 5,
+          "answer_section": "4.total",
+          "answer_printed_pages": [
+            175,
+            175
+          ],
+          "answer_pdf_pages": [
+            68,
+            68
+          ]
         },
         {
           "id": "4.total:exercise:6",
@@ -4942,11 +5173,24 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 6,
+          "answer_section": "4.total",
+          "answer_printed_pages": [
+            175,
+            175
+          ],
+          "answer_pdf_pages": [
+            68,
+            68
+          ]
         },
         {
           "id": "4.total:exercise:7",
@@ -4961,11 +5205,24 @@
           ],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 7,
+          "answer_section": "4.total",
+          "answer_printed_pages": [
+            175,
+            175
+          ],
+          "answer_pdf_pages": [
+            68,
+            68
+          ]
         },
         {
           "id": "4.total:exercise:8",
@@ -4976,11 +5233,24 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 8,
+          "answer_section": "4.total",
+          "answer_printed_pages": [
+            175,
+            176
+          ],
+          "answer_pdf_pages": [
+            68,
+            69
+          ]
         },
         {
           "id": "4.total:exercise:9",
@@ -4994,11 +5264,24 @@
           ],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 9,
+          "answer_section": "4.total",
+          "answer_printed_pages": [
+            176,
+            176
+          ],
+          "answer_pdf_pages": [
+            69,
+            69
+          ]
         },
         {
           "id": "4.total:exercise:10",
@@ -5009,11 +5292,24 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 10,
+          "answer_section": "4.total",
+          "answer_printed_pages": [
+            177,
+            177
+          ],
+          "answer_pdf_pages": [
+            70,
+            70
+          ]
         },
         {
           "id": "4.total:exercise:11",
@@ -5027,11 +5323,25 @@
           ],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "仅部分对应，条件或小问不同，不能直接套用",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "partial",
+          "answer_question_number": 11,
+          "answer_section": "4.total",
+          "answer_printed_pages": [
+            177,
+            177
+          ],
+          "answer_pdf_pages": [
+            70,
+            70
+          ],
+          "reference_note": "答案资料仅对应第（1）问，第（2）问由本站独立解答。"
         },
         {
           "id": "4.total:exercise:12",
@@ -5045,11 +5355,24 @@
           ],
           "after_printed_divider": false,
           "star": "未发现明确星号；仍需复核原题",
-          "reference_match": "待逐题对照",
-          "statement": "待录入",
-          "solution": "待整理",
-          "review": "未核验",
-          "implicit_demands": "待复核"
+          "reference_match": "题面及编号小问首轮对照一致；参考解尚需逐步核验",
+          "statement": "已录入",
+          "solution": "首轮已整理",
+          "review": "题面与题解已首轮核对，独立复核进行中",
+          "implicit_demands": "待复核",
+          "legacy_site_note": "",
+          "site_note": "已录入题面、解答、思路和练习，逐题独立复核进行中。",
+          "answer_match_type": "exact",
+          "answer_question_number": 12,
+          "answer_section": "4.total",
+          "answer_printed_pages": [
+            177,
+            178
+          ],
+          "answer_pdf_pages": [
+            70,
+            71
+          ]
         }
       ]
     },

@@ -563,3 +563,25 @@ window.MIDTERM_REFERENCES['2.2:exercise:8'][0].solution += String.raw`
 =\frac1{\sqrt[n]{2023^n+2024^n+2025^n}}
 \longrightarrow\min\{a_1,a_2,a_3\}=\frac1{2025}.\]
 取倒数也得到试卷极限 \(2025\)。`;
+
+// The chapter 4 expansion provides nearer textbook matches for these exams.
+for (const [id, year, number, label, comparison] of [
+  ['4.2:exercise:5','24-25',1,'改编题（填空题；只问复合函数）','试卷沿用教材的两函数，省去证明内层函数不连续的要求。'],
+  ['4.2:example:9','24-25',5,'改编题（选择题；C 项）','教材证明的倒数函数在同一开区间不一致连续，试卷将它放入四个选项中。'],
+  ['4.2:exercise:13','24-25',5,'改编题（选择题；D 项）','试卷 D 项把平方函数的考察区间限定为 (0,1)，可直接用点距估计控制。'],
+  ['4.2:exercise:15','24-25',5,'改编题（选择题；A 项）','试卷 A 项把正弦函数的考察区间缩小到 (0,1)。原题的全轴估计同样适用。'],
+  ['4.2:exercise:17','23-24',18,'改编题（证明题；平移区间）','令区间长为 2a，再平移左端点到 0，即为教材的半区间位移。'],
+  ['4.2:exercise:19','25-26',17,'改编题（证明题；改用不等权）','教材取有限样本的等权平均，试卷取两个端点，并使用归一化后的正权重。'],
+  ['4.total:exercise:6','25-26',17,'改编题（证明题；取两个端点）','试卷是教材加权平均定理的二样本特例：样本取 a、b，权重为 p、q 归一化后的数值。']
+]) {
+  const original = Object.entries(window.MIDTERM_REFERENCES)
+    .flatMap(([key, list]) => key === '4.1:example:2' || key === '4.1:exercise:1' ? list : [])
+    .find(item => item.label.startsWith(year + '期中考试T' + number + (number < 10 ? '改编题' : '考点练习')));
+  if (!original) throw new Error('Missing exam reference: ' + year + ' T' + number);
+  (window.MIDTERM_REFERENCES[id] ||= []).push({
+    label: year + '期中考试T' + number + label,
+    statement: original.statement,
+    solution: original.solution.replace('§4.2 后续的','§4.2 的').replace('§4.2 后续的','§4.2 的') + '\n\n' + comparison
+  });
+}
+window.MIDTERM_REFERENCES['4.total:exercise:8'] = [{label:'24-25期中考试T18原题（证明题）'}];
