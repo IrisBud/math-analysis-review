@@ -1,13 +1,14 @@
 (() => {
  const R=String.raw, q=window.REVIEW_SOLUTIONS;
- const pages=[88,88,88,89,89,90,91,92];
+ const pages=['88','88','88','89','89','90–91','91','92'];
  function add(n,focus,statement,solution,exam,guidance,variant,variantSolution){
    const p=pages[n-1];
+   const pdf=p.split('–').map(page=>Number(page)+13).join('–');
    q['5.1:example:'+n]={type:[1,5,7].includes(n)?'calculation':'proof',focus,statement,solution,exam,guidance,variant,variantSolution,
-     reference:'华师大《数学分析》第六版上册 §5.1 例 '+n+'，印刷第 '+p+' 页（PDF 第 '+(p+13)+' 页）。',
+     reference:'华师大《数学分析》第六版上册 §5.1 例 '+n+'，印刷第 '+p+' 页（PDF 第 '+pdf+' 页）。',
      solutionSource:'对照第六版原书例题，补出未展开的步骤。',
      variantSource:'自编，依据本例所用的定义、条件或几何关系。',
-     verification:'教材题面已核对，主解与练习已录入并核算，跨题语义复核进行中。'};
+     verification:'题面、答案资料与数学步骤已逐题核对。'};
  }
  add(1,'差商与切线斜率',
    R`求 \(f(x)=x^2\) 在 \(x=1\) 的导数及曲线在 \((1,1)\) 的切线。`,

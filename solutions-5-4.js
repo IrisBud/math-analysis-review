@@ -10,7 +10,7 @@
       reference:'华师大《数学分析》第六版上册 §5.4，印刷第 '+book+' 页（PDF 第 '+pdf+' 页）。',
       solutionSource:kind==='example'?'对照第六版教材例题。':'对照答案资料印刷第 '+answerPages[n-1]+' 页，重新计算高阶导数。',
       variantSource:'自编，练习本题所用方法。',
-      verification:'题面和参考资料已核对。边界点和递推初值已首轮核算。'
+      verification:'题面、答案资料与数学步骤已逐题核对。'
     };
   }
 

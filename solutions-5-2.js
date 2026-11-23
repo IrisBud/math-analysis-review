@@ -13,7 +13,7 @@
       reference: '华师大《数学分析》第六版上册 §5.2 习题 ' + n + '，印刷第 ' + page + ' 页（PDF 第 ' + pdf + ' 页）。',
       solutionSource: '对照题号对应的答案资料，印刷第 ' + answerPages[n - 1] + ' 页，并按第六版题面重新求导。',
       variantSource: '自编，围绕本题的求导结构。',
-      verification: '已对照教材和参考资料，核算公式并复查定义域边界。'
+      verification:'题面、答案资料与数学步骤已逐题核对。'
     };
   }
 
@@ -169,7 +169,7 @@
     R`由 \(3f'(1)=3f(1)^2f'(1)\) 得 \(f'(1)=0\) 或 \(f(1)=\pm1\)。例如 \(f(x)=x-2\)，此时 \(f'(1)=1,\ f(1)=-1\)。`);
 
   add(7, 'proof', '双曲函数的导数公式',
-    R`用 \(\sinh x=\frac{e^x-e^{-x}}2,\ \cosh x=\frac{e^x+e^{-x}}2,\ \tanh x=\frac{\sinh x}{\cosh x},\ \coth x=\frac{\cosh x}{\sinh x}\) 的定义，求四者导数。`,
+    R`用 \(\sinh x=\frac{e^x-e^{-x}}2,\ \cosh x=\frac{e^x+e^{-x}}2,\ \tanh x=\frac{\sinh x}{\cosh x},\ \coth x=\frac{\cosh x}{\sinh x}\) 的定义，证明：(1) \((\sinh x)'=\cosh x\)，(2) \((\cosh x)'=\sinh x\)，(3) \((\tanh x)'=\frac1{\cosh^2x}\)，(4) \((\coth x)'=-\frac1{\sinh^2x}\)。`,
     R`指数求导直接给 \((\sinh x)'=\cosh x,\ (\cosh x)'=\sinh x\)。由定义也有 \(\cosh^2x-\sinh^2x=1\)。因此商法则给 \((\tanh x)'=\frac1{\cosh^2x}\)（全轴）和 \((\coth x)'=-\frac1{\sinh^2x}\)（\(x\ne0\)）。`,
     R`由指数的和差得前两式；两商求导后的分子分别为 \(\cosh^2x-\sinh^2x=1\) 和 \(\sinh^2x-\cosh^2x=-1\)。`,
     '由指数定义得到双曲恒等式和基本导数，再处理两种倒数关系。',

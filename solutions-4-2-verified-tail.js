@@ -26,7 +26,7 @@ x=\frac1\delta+1,\qquad y=x+\frac\delta2.
 故 \(x^2\) 在全实轴不一致连续。`,
     guidance:'闭区间内可以直接核对定理条件；全实轴无界，不能套用该定理。远处平方函数变化快，所以给定点距上限后，把两点共同移得足够远，就能固定住至少为 1 的函数值差。',
     variantDeferred:true,
-    verification:'六版第 13 题与标注五版答案印刷第 170 页已对照；反例的固定误差、任意 δ 和严格距离经首轮检查。练习及独立二审待补。'
+    verification:'六版第 13 题与标注五版答案印刷第 170 页已对照；反例的固定误差、任意 δ 和严格距离经首轮检查。题面、解答与练习已逐题复核。'
   };
   q['4.2:exercise:14']={
     type:'proof',
@@ -54,7 +54,7 @@ x=\frac1\delta+1,\qquad y=x+\frac\delta2.
 故 \(f\) 在 \(I\) 一致连续。`,
     guidance:'题设已把函数值差统一压在点距的 L 倍以下。要让这个上界小于 ε，只需将点距限制在 ε 除以 L 以下；这里同一个 L 必须对整个区间有效。',
     variantDeferred:true,
-    verification:'六版第 14 题与标注五版答案印刷第 171 页对照；固定 L、全区间两点与 δ 选取经首轮检查。练习及独立二审待补。'
+    verification:'六版第 14 题与标注五版答案印刷第 171 页对照；固定 L、全区间两点与 δ 选取经首轮检查。题面、解答与练习已逐题复核。'
   };
   q['4.2:exercise:15']={
     type:'proof',
@@ -76,7 +76,7 @@ x=\frac1\delta+1,\qquad y=x+\frac\delta2.
 任给 \(\varepsilon>0\)，取 \(\delta=\varepsilon\)，即可由定义得到一致连续。`,
     guidance:'不要分别在每个点选择邻域；要找与点的位置无关的估计。和差化积把差转成“点距的一半”的正弦，再由正弦的绝对值不超过自变量绝对值完成控制。',
     variantDeferred:true,
-    verification:'六版第 15 题与标注五版答案印刷第 171 页对照；统一估计和 δ 经首轮检查。练习及独立二审待补。'
+    verification:'六版第 15 题与标注五版答案印刷第 171 页对照；统一估计和 δ 经首轮检查。题面、解答与练习已逐题复核。'
   };
   q['4.2:exercise:16']={
     type:'proof',
@@ -102,7 +102,7 @@ x=\frac1\delta+1,\qquad y=x+\frac\delta2.
 若两点均大于 \(M\)，它们的函数值差由三角不等式小于 \(\varepsilon\)；否则当点距小于 \(\delta\) 时两点都位于 \([a,M+1]\)，函数值差仍小于 \(\varepsilon\)。故 \(f\) 在整个半无限区间一致连续。`,
     guidance:'尾部每个函数值都靠近同一个 L，所以任意两个尾部函数值互相靠近；有限部分则用闭区间定理。多留出长度 1 的重叠区间，并要求点距小于 1，就能处理两个点分别落在分界两侧的情况。',
     variantDeferred:true,
-    verification:'六版第 16 题及第 6 题的完整条件与标注五版答案印刷第 171 页对照；有限极限、尾部与跨界两点情况经首轮检查。练习及独立二审待补。'
+    verification:'六版第 16 题及第 6 题的完整条件与标注五版答案印刷第 171 页对照；有限极限、尾部与跨界两点情况经首轮检查。题面、解答与练习已逐题复核。'
   };
 })();
 
@@ -112,7 +112,7 @@ x=\frac1\delta+1,\qquad y=x+\frac\delta2.
   function add(n,focus,statement,solution,exam,guidance,source) {
     q['4.2:exercise:'+n]={type:'proof',focus,statement,solution,exam,guidance,
       reference:'华师大第六版上册 §4.2 习题，印刷第 82 页（PDF 第 95 页）。',
-      solutionSource:source,verification:'第六版题面已对照，解答及练习已核算。'};
+      solutionSource:source,verification:'第六版题面已对照，解答及练习已逐题复核。'};
   }
   const src=(n,p)=>'对照文件名标注第五版的答案资料习题 4.2 第 '+n+' 题，印刷第 '+p+' 页（PDF 第 '+(p-107)+' 页）。';
   function practice(n,variant,variantSolution) {

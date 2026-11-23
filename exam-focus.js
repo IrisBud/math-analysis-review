@@ -393,7 +393,7 @@ window.QUESTION_CLASSIFICATION = {
   "4.2:exercise:20": {"type":"proof","topics":[]},
   "4.2:exercise:21": {"type":"proof","topics":[]},
   "4.3:example:1": {"type":"proof","topics":[]},
-  "4.3:example:2": {"type":"calculation","topics":["oneinf","equiv"]},
+  "4.3:example:2": {"type":"calculation","topics":["oneinf","equivalent"]},
   "4.3:example:3": {"type":"calculation","topics":[]},
   "4.3:exercise:1": {"type":"calculation","topics":["oneinf"]},
   "4.3:exercise:2": {"type":"proof","topics":[]},

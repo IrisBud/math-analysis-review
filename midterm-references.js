@@ -589,9 +589,8 @@ window.MIDTERM_REFERENCES['4.total:exercise:8'] = [{label:'24-25期中考试T18�
 // The current section gives the derivative definition used by these
 // previously recorded exam solutions.
 for (const [id, number, label, comparison] of [
-  ['5.1:exercise:13',5,'改编题（选择题；D 项检验逆命题）','教材由可导推出对称差商有极限。试卷 D 项考查逆命题，绝对值函数给出反例。'],
-  ['5.1:exercise:3',9,'改编题（填空题；由差商反求导数）','教材已给出点值与导数，试卷先用连续性求出点值，再从已知极限反求导数。'],
-  ['5.1:exercise:3',10,'考点练习（填空题；导数定义）','这一题同样需要先确认基点处函数值为零，再把原式写成导数的差商。']
+  ['5.1:exercise:13',5,'改编题（选择题；D 项检验逆命题）','教材由可导推出对称差商有极限。试卷 D 项考查逆命题，绝对值函数给出反例。与汤家凤讲义第二章题型一例 5 的四项一致（印刷第 39 页，PDF 第 49 页）。'],
+  ['5.1:exercise:3',9,'改编题（填空题；由差商反求导数）','教材已给出点值与导数，试卷先用连续性求出点值，再从已知极限反求导数。本站举一反三采用汤家凤讲义题型一例 1，分子改为减去 2，分母改为正弦。']
 ]) {
   const item = window.MIDTERM_REFERENCES['4.1:exercise:1']
     .find(ref => ref.label.startsWith('23-24期中考试T' + number + '考点练习'));

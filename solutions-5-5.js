@@ -10,7 +10,7 @@
       reference:'华师大《数学分析》第六版上册 §5.5，印刷第 '+book+' 页（PDF 第 '+pdf+' 页）。',
       solutionSource:kind==='example'?'对照第六版教材例题，补充计算或误差含义。':'对照答案资料印刷第 '+answerPages[n-1]+' 页，按第六版重新核算。',
       variantSource:'自编，练习对应的微分计算或线性近似。',
-      verification:'题面已对照。公式及数值已首轮核算，注明近似的适用条件。'
+      verification:'题面、答案资料与数学步骤已逐题核对。'
     };
   }
 

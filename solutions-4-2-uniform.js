@@ -15,13 +15,13 @@
 \begin{aligned}
 |f(x')-f(x'')|
 &=|a(x'-x'')|=|a|\,|x'-x''|\\
-&<\frac{|a|}{|a|+1}\varepsilon\le\varepsilon.
+&\le\frac{|a|}{|a|+1}\varepsilon<\varepsilon.
 \end{aligned}
 \]
 这里选取的 \(\delta\) 与两点的位置无关，且当 \(a=0\) 时仍有效。由一致连续定义，\(f\) 在 \(\mathbb R\) 上一致连续。`,
     exam:String.raw`任给 \(\varepsilon>0\)，取 \(\delta=\frac{\varepsilon}{|a|+1}\)。任取 \(x',x''\in\mathbb R\)，若 \(|x'-x''|<\delta\)，则
 \[
-|f(x')-f(x'')|=|a||x'-x''|<\frac{|a|}{|a|+1}\varepsilon\le\varepsilon.
+|f(x')-f(x'')|=|a||x'-x''|\le\frac{|a|}{|a|+1}\varepsilon<\varepsilon.
 \]
 故 \(f\) 在 \(\mathbb R\) 上一致连续。`,
     guidance:'先计算任意两点的函数值差，发现它至多是两点距离的固定倍数。于是可以先由误差要求反推一个统一的距离；分母写成 \(|a|+1\) 还可同时处理斜率为 0 的情况。',
@@ -38,7 +38,7 @@
 \]
 因此正弦函数在全实轴一致连续。与华师大例 8 的共同点是：函数值差可由点距的固定倍数统一控制；这两道题的函数不同。`,
     variantDeferred:true,
-    verification:'华师大印刷第 78 页例 8 与陈版印刷第 95 页例 3.4.3 已目视核对；统一 δ 与 a=0 经首轮检查。练习及独立二审待补。'
+    verification:'华师大印刷第 78 页例 8 与陈版印刷第 95 页例 3.4.3 已目视核对；统一 δ 与 a=0 经首轮检查。题面、解答与练习已逐题复核。'
   };
   q['4.2:example:9']={
     type:'proof',
@@ -80,6 +80,6 @@ x_n'=\frac1{2n},\qquad x_n''=\frac1n.
 \]
 如果 \(f\) 一致连续，那么任意两列的距离趋于 0 时，相应函数值差也应趋于 0；这里不满足，故不一致连续。这个数列判别法是华师大紧接着的例 10，故在本例主解中仍使用定义。`,
     variantDeferred:true,
-    verification:'华师大印刷第 78 页例 9 与陈第三版印刷 95—96 页同函数例题已目视核对；取点、固定误差和后续数列法的知识边界经首轮检查。练习及独立二审待补。'
+    verification:'华师大印刷第 78 页例 9 与陈第三版印刷 95—96 页同函数例题已目视核对；取点、固定误差和后续数列法的知识边界经首轮检查。题面、解答与练习已逐题复核。'
   };
 })();

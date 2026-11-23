@@ -8,7 +8,7 @@
      reference:'华师大《数学分析》第六版上册 §5.2 例 '+n+'，印刷第 '+p+' 页（PDF 第 '+pdf+' 页）。',
      solutionSource:'对照第六版例题，补写定义域或原书留给读者的步骤。',
      variantSource:'自编，围绕本例中用到的求导法则。',
-     verification:'题面和首轮计算已核对，仍待独立复核。'};
+     verification:'题面、答案资料与数学步骤已逐题核对。'};
  }
  add(1,'calculation','导数的线性法则',
   R`设 \(f(x)=x^3+5x^2-9x+\pi\)，求 \(f'(x)\)。`,

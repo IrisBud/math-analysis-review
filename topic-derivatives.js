@@ -1,17 +1,19 @@
 (() => {
   const R = String.raw;
+  const productExam = window.MIDTERM_REFERENCES['4.1:exercise:1']
+    .find(item => item.label.startsWith('23-24期中考试T10'));
   Object.assign(window.REVIEW_TOPICS, {
     derivativeDefinition: {
       id:'derivativeDefinition',
       title:'差商与可导性',
-      boundary:'华师大第六版 §5.1，印刷第 87–94 页（PDF 第 100–107 页）。专题题目为自编。',
+      boundary:'华师大第六版 §5.1，印刷第 87–94 页（PDF 第 100–107 页）。题目来源逐题列出。',
       items:[
         {
-          number:1, title:'参数改变振荡项的量级',
-          statement:R`对 \(F_\alpha(0)=0\)、\(F_\alpha(x)=|x|^\alpha\sin(\frac1x)\)（\(x\ne0\)），判定 \(\alpha>0\) 时哪些值使 \(F_\alpha\) 在 0 可导。`,
-          solution:R`差商为 \(\operatorname{sgn}(x)|x|^{\alpha-1}\sin(\frac1x)\)。\(\alpha>1\) 时绝对值受 \(|x|^{\alpha-1}\) 控制并趋于 0，故导数为 0。\(\alpha\le1\) 时，取正数 \(x_k=\frac1{2k\pi}\) 和 \(z_k=\frac1{2k\pi+\frac\pi2}\)；第一列差商为 0，第二列在 \(\alpha=1\) 时为 1，在 \(\alpha<1\) 时趋于 \(+\infty\)。故可导当且仅当 \(\alpha>1\)。`,
-          exam:R`考察差商 \(\operatorname{sgn}(x)|x|^{\alpha-1}\sin(\frac1x)\)。若 \(\alpha>1\) 由夹逼得 0，否则沿正弦为 0、1 的两列正数得到不同的极限行为，无导数。`,
-          guidance:'把振荡因子的上界与振幅分开。临界值处选两列点。'
+          number:1, title:'两项振荡能否相消',
+          statement:R`令 \(F_c(0)=0\)，非零处 \(F_c(x)=x[\sin(\frac1x)+c\sin(-\frac1x)]+x^2\cos(\frac1x)\)。确定使 \(F_c'(0)\) 存在的实数 \(c\)。`,
+          solution:R`差商等于 \((1-c)\sin(\frac1x)+x\cos(\frac1x)\)。末项绝对值不超过 \(|x|\)，趋于 0。若 \(c=1\)，差商趋于 0。若 \(c\ne1\)，取两列正数 \(x_k=(2k\pi+\frac\pi2)^{-1}\) 和 \(z_k=(2k\pi+\frac{3\pi}2)^{-1}\)，相应差商为 \(1-c\) 与 \(c-1\)，故不存在导数。`,
+          exam:R`用正弦的奇性化简差商。末项趋于 0，首项只有在 \(c=1\) 时有极限，所以仅 \(c=1\) 时可导且 \(F_c'(0)=0\)。`,
+          guidance:'先合并相同频率的两项，再用两列点检验哪些振荡会留到极限中。'
         },
         {
           number:2, title:'两种尖点在不同位置出现',
@@ -19,6 +21,14 @@
           solution:R`在 0，差商为 \(\operatorname{sgn}(x)|x-1|\)，左右分别为 \(-1,1\)。在 1，令 \(h=x-1\)，差商为 \(\operatorname{sgn}(h)|1+h|\)，左右同样为 \(-1,1\)。两个点均不可导。`,
           exam:R`在两个点函数值都为 0，分母绝对值外的因子均趋于 1，故两点一侧导数均为 \(-1,1\)，不可导。`,
           guidance:'每个点只有一个因子消失。先把它与分母相除。'
+        },
+        {
+          number:3, title:'在乘积的零点识别差商',
+          examLabel:'23-24期中考试T10原题（填空题）',
+          statement:productExam.statement,
+          solution:productExam.solution + '\n\n另一做法是提取零因子后用乘积法则。汤家凤讲义第二章题型一例 2（印刷第 38 页，PDF 第 48 页）使用交错符号的乘积，在原点求导。试卷改为整齐移位的乘积，在 −1 求导。',
+          exam:R`\(y(x)=(x+1)G(x)\)，\(y(-1)=0\)。于是 \(y'(-1)=\lim_{x\to-1}G(x)=G(-1)=-2022!\)。`,
+          guidance:'找到唯一在指定点取零的因子。差商的分母恰会约去该因子。'
         }
       ]
     },
