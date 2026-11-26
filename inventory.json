@@ -7789,6 +7789,3130 @@
           ]
         }
       ]
+    },
+    {
+      "id": "6.1",
+      "chapter": 6,
+      "title": "拉格朗日中值定理和函数的单调性",
+      "printed_pages": [
+        116,
+        122
+      ],
+      "pdf_pages": [
+        129,
+        135
+      ],
+      "numbered_examples": 5,
+      "exercise_questions": 15,
+      "starred": false,
+      "explicit_exercise_parts": 16,
+      "items": [
+        {
+          "id": "6.1:example:1",
+          "kind": "example",
+          "number": 1,
+          "printed_page": 117,
+          "pdf_page": 130,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.1:example:2",
+          "kind": "example",
+          "number": 2,
+          "printed_page": 118,
+          "pdf_page": 131,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.1:example:3",
+          "kind": "example",
+          "number": 3,
+          "printed_page": 119,
+          "pdf_page": 132,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.1:example:4",
+          "kind": "example",
+          "number": 4,
+          "printed_page": 119,
+          "pdf_page": 132,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.1:example:5",
+          "kind": "example",
+          "number": 5,
+          "printed_page": 120,
+          "pdf_page": 133,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.1:exercise:1",
+          "kind": "exercise",
+          "number": 1,
+          "printed_page": 121,
+          "pdf_page": 134,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": false,
+          "question_type": "judgement",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.1",
+          "answer_question_number": 1,
+          "answer_printed_pages": [
+            200,
+            201
+          ],
+          "answer_pdf_pages": [
+            93,
+            94
+          ]
+        },
+        {
+          "id": "6.1:exercise:2",
+          "kind": "exercise",
+          "number": 2,
+          "printed_page": 121,
+          "pdf_page": 134,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.1",
+          "answer_question_number": 2,
+          "answer_printed_pages": [
+            201,
+            201
+          ],
+          "answer_pdf_pages": [
+            94,
+            94
+          ]
+        },
+        {
+          "id": "6.1:exercise:3",
+          "kind": "exercise",
+          "number": 3,
+          "printed_page": 121,
+          "pdf_page": 134,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.1",
+          "answer_question_number": 3,
+          "answer_printed_pages": [
+            201,
+            201
+          ],
+          "answer_pdf_pages": [
+            94,
+            94
+          ]
+        },
+        {
+          "id": "6.1:exercise:4",
+          "kind": "exercise",
+          "number": 4,
+          "printed_page": 121,
+          "pdf_page": 134,
+          "numbered_parts": [
+            "1",
+            "2",
+            "3"
+          ],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.1",
+          "answer_question_number": 4,
+          "answer_printed_pages": [
+            201,
+            202
+          ],
+          "answer_pdf_pages": [
+            94,
+            95
+          ]
+        },
+        {
+          "id": "6.1:exercise:5",
+          "kind": "exercise",
+          "number": 5,
+          "printed_page": 121,
+          "pdf_page": 134,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.1",
+          "answer_question_number": 5,
+          "answer_printed_pages": [
+            202,
+            202
+          ],
+          "answer_pdf_pages": [
+            95,
+            95
+          ]
+        },
+        {
+          "id": "6.1:exercise:6",
+          "kind": "exercise",
+          "number": 6,
+          "printed_page": 121,
+          "pdf_page": 134,
+          "numbered_parts": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.1",
+          "answer_question_number": 6,
+          "answer_printed_pages": [
+            202,
+            202
+          ],
+          "answer_pdf_pages": [
+            95,
+            95
+          ]
+        },
+        {
+          "id": "6.1:exercise:7",
+          "kind": "exercise",
+          "number": 7,
+          "printed_page": 121,
+          "pdf_page": 134,
+          "numbered_parts": [
+            "1",
+            "2",
+            "3"
+          ],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.1",
+          "answer_question_number": 7,
+          "answer_printed_pages": [
+            203,
+            203
+          ],
+          "answer_pdf_pages": [
+            96,
+            96
+          ]
+        },
+        {
+          "id": "6.1:exercise:8",
+          "kind": "exercise",
+          "number": 8,
+          "printed_page": 121,
+          "pdf_page": 134,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.1",
+          "answer_question_number": 8,
+          "answer_printed_pages": [
+            203,
+            204
+          ],
+          "answer_pdf_pages": [
+            96,
+            97
+          ]
+        },
+        {
+          "id": "6.1:exercise:9",
+          "kind": "exercise",
+          "number": 9,
+          "printed_page": 121,
+          "pdf_page": 134,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.1",
+          "answer_question_number": 9,
+          "answer_printed_pages": [
+            204,
+            204
+          ],
+          "answer_pdf_pages": [
+            97,
+            97
+          ]
+        },
+        {
+          "id": "6.1:exercise:10",
+          "kind": "exercise",
+          "number": 10,
+          "printed_page": 122,
+          "pdf_page": 135,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.1",
+          "answer_question_number": 10,
+          "answer_printed_pages": [
+            204,
+            204
+          ],
+          "answer_pdf_pages": [
+            97,
+            97
+          ]
+        },
+        {
+          "id": "6.1:exercise:11",
+          "kind": "exercise",
+          "number": 11,
+          "printed_page": 122,
+          "pdf_page": 135,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.1",
+          "answer_question_number": 11,
+          "answer_printed_pages": [
+            204,
+            204
+          ],
+          "answer_pdf_pages": [
+            97,
+            97
+          ]
+        },
+        {
+          "id": "6.1:exercise:12",
+          "kind": "exercise",
+          "number": 12,
+          "printed_page": 122,
+          "pdf_page": 135,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.1",
+          "answer_question_number": 12,
+          "answer_printed_pages": [
+            204,
+            204
+          ],
+          "answer_pdf_pages": [
+            97,
+            97
+          ]
+        },
+        {
+          "id": "6.1:exercise:13",
+          "kind": "exercise",
+          "number": 13,
+          "printed_page": 122,
+          "pdf_page": 135,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.1",
+          "answer_question_number": 13,
+          "answer_printed_pages": [
+            204,
+            204
+          ],
+          "answer_pdf_pages": [
+            97,
+            97
+          ]
+        },
+        {
+          "id": "6.1:exercise:14",
+          "kind": "exercise",
+          "number": 14,
+          "printed_page": 122,
+          "pdf_page": 135,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.1",
+          "answer_question_number": 14,
+          "answer_printed_pages": [
+            204,
+            205
+          ],
+          "answer_pdf_pages": [
+            97,
+            98
+          ]
+        },
+        {
+          "id": "6.1:exercise:15",
+          "kind": "exercise",
+          "number": 15,
+          "printed_page": 122,
+          "pdf_page": 135,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.1",
+          "answer_question_number": 15,
+          "answer_printed_pages": [
+            205,
+            205
+          ],
+          "answer_pdf_pages": [
+            98,
+            98
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6.2",
+      "chapter": 6,
+      "title": "柯西中值定理和不定式极限",
+      "printed_pages": [
+        122,
+        130
+      ],
+      "pdf_pages": [
+        135,
+        143
+      ],
+      "numbered_examples": 15,
+      "exercise_questions": 11,
+      "starred": false,
+      "explicit_exercise_parts": 20,
+      "items": [
+        {
+          "id": "6.2:example:1",
+          "kind": "example",
+          "number": 1,
+          "printed_page": 123,
+          "pdf_page": 136,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.2:example:2",
+          "kind": "example",
+          "number": 2,
+          "printed_page": 123,
+          "pdf_page": 136,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.2:example:3",
+          "kind": "example",
+          "number": 3,
+          "printed_page": 124,
+          "pdf_page": 137,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.2:example:4",
+          "kind": "example",
+          "number": 4,
+          "printed_page": 124,
+          "pdf_page": 137,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.2:example:5",
+          "kind": "example",
+          "number": 5,
+          "printed_page": 125,
+          "pdf_page": 138,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.2:example:6",
+          "kind": "example",
+          "number": 6,
+          "printed_page": 126,
+          "pdf_page": 139,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.2:example:7",
+          "kind": "example",
+          "number": 7,
+          "printed_page": 126,
+          "pdf_page": 139,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.2:example:8",
+          "kind": "example",
+          "number": 8,
+          "printed_page": 126,
+          "pdf_page": 139,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.2:example:9",
+          "kind": "example",
+          "number": 9,
+          "printed_page": 127,
+          "pdf_page": 140,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.2:example:10",
+          "kind": "example",
+          "number": 10,
+          "printed_page": 127,
+          "pdf_page": 140,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.2:example:11",
+          "kind": "example",
+          "number": 11,
+          "printed_page": 127,
+          "pdf_page": 140,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.2:example:12",
+          "kind": "example",
+          "number": 12,
+          "printed_page": 127,
+          "pdf_page": 140,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.2:example:13",
+          "kind": "example",
+          "number": 13,
+          "printed_page": 128,
+          "pdf_page": 141,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.2:example:14",
+          "kind": "example",
+          "number": 14,
+          "printed_page": 128,
+          "pdf_page": 141,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": false,
+          "question_type": "mixed",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.2:example:15",
+          "kind": "example",
+          "number": 15,
+          "printed_page": 128,
+          "pdf_page": 141,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.2:exercise:1",
+          "kind": "exercise",
+          "number": 1,
+          "printed_page": 129,
+          "pdf_page": 142,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "judgement",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.2",
+          "answer_question_number": 1,
+          "answer_printed_pages": [
+            205,
+            205
+          ],
+          "answer_pdf_pages": [
+            98,
+            98
+          ]
+        },
+        {
+          "id": "6.2:exercise:2",
+          "kind": "exercise",
+          "number": 2,
+          "printed_page": 129,
+          "pdf_page": 142,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.2",
+          "answer_question_number": 2,
+          "answer_printed_pages": [
+            205,
+            205
+          ],
+          "answer_pdf_pages": [
+            98,
+            98
+          ]
+        },
+        {
+          "id": "6.2:exercise:3",
+          "kind": "exercise",
+          "number": 3,
+          "printed_page": 129,
+          "pdf_page": 142,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.2",
+          "answer_question_number": 3,
+          "answer_printed_pages": [
+            205,
+            205
+          ],
+          "answer_pdf_pages": [
+            98,
+            98
+          ]
+        },
+        {
+          "id": "6.2:exercise:4",
+          "kind": "exercise",
+          "number": 4,
+          "printed_page": 129,
+          "pdf_page": 142,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.2",
+          "answer_question_number": 4,
+          "answer_printed_pages": [
+            205,
+            205
+          ],
+          "answer_pdf_pages": [
+            98,
+            98
+          ]
+        },
+        {
+          "id": "6.2:exercise:5",
+          "kind": "exercise",
+          "number": 5,
+          "printed_page": 129,
+          "pdf_page": 142,
+          "numbered_parts": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.2",
+          "answer_question_number": 5,
+          "answer_printed_pages": [
+            206,
+            207
+          ],
+          "answer_pdf_pages": [
+            99,
+            100
+          ]
+        },
+        {
+          "id": "6.2:exercise:6",
+          "kind": "exercise",
+          "number": 6,
+          "printed_page": 129,
+          "pdf_page": 142,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.2",
+          "answer_question_number": 6,
+          "answer_printed_pages": [
+            207,
+            207
+          ],
+          "answer_pdf_pages": [
+            100,
+            100
+          ]
+        },
+        {
+          "id": "6.2:exercise:7",
+          "kind": "exercise",
+          "number": 7,
+          "printed_page": 130,
+          "pdf_page": 143,
+          "numbered_parts": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "after_printed_divider": true,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.2",
+          "answer_question_number": 7,
+          "answer_printed_pages": [
+            207,
+            208
+          ],
+          "answer_pdf_pages": [
+            100,
+            101
+          ]
+        },
+        {
+          "id": "6.2:exercise:8",
+          "kind": "exercise",
+          "number": 8,
+          "printed_page": 130,
+          "pdf_page": 143,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.2",
+          "answer_question_number": 8,
+          "answer_printed_pages": [
+            209,
+            209
+          ],
+          "answer_pdf_pages": [
+            102,
+            102
+          ]
+        },
+        {
+          "id": "6.2:exercise:9",
+          "kind": "exercise",
+          "number": 9,
+          "printed_page": 130,
+          "pdf_page": 143,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.2",
+          "answer_question_number": 9,
+          "answer_printed_pages": [
+            209,
+            209
+          ],
+          "answer_pdf_pages": [
+            102,
+            102
+          ]
+        },
+        {
+          "id": "6.2:exercise:10",
+          "kind": "exercise",
+          "number": 10,
+          "printed_page": 130,
+          "pdf_page": 143,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.2",
+          "answer_question_number": 10,
+          "answer_printed_pages": [
+            209,
+            209
+          ],
+          "answer_pdf_pages": [
+            102,
+            102
+          ]
+        },
+        {
+          "id": "6.2:exercise:11",
+          "kind": "exercise",
+          "number": 11,
+          "printed_page": 130,
+          "pdf_page": 143,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "moved",
+          "answer_section": "5.4",
+          "answer_question_number": 11,
+          "answer_printed_pages": [
+            194,
+            194
+          ],
+          "answer_pdf_pages": [
+            87,
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6.3",
+      "chapter": 6,
+      "title": "泰勒公式",
+      "printed_pages": [
+        130,
+        137
+      ],
+      "pdf_pages": [
+        143,
+        150
+      ],
+      "numbered_examples": 7,
+      "exercise_questions": 5,
+      "starred": false,
+      "explicit_exercise_parts": 12,
+      "items": [
+        {
+          "id": "6.3:example:1",
+          "kind": "example",
+          "number": 1,
+          "printed_page": 132,
+          "pdf_page": 145,
+          "numbered_parts": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.3:example:2",
+          "kind": "example",
+          "number": 2,
+          "printed_page": 133,
+          "pdf_page": 146,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.3:example:3",
+          "kind": "example",
+          "number": 3,
+          "printed_page": 133,
+          "pdf_page": 146,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.3:example:4",
+          "kind": "example",
+          "number": 4,
+          "printed_page": 133,
+          "pdf_page": 146,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.3:example:5",
+          "kind": "example",
+          "number": 5,
+          "printed_page": 135,
+          "pdf_page": 148,
+          "numbered_parts": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.3:example:6",
+          "kind": "example",
+          "number": 6,
+          "printed_page": 136,
+          "pdf_page": 149,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.3:example:7",
+          "kind": "example",
+          "number": 7,
+          "printed_page": 136,
+          "pdf_page": 149,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.3:exercise:1",
+          "kind": "exercise",
+          "number": 1,
+          "printed_page": 137,
+          "pdf_page": 150,
+          "numbered_parts": [
+            "1",
+            "2",
+            "3"
+          ],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.3",
+          "answer_question_number": 1,
+          "answer_printed_pages": [
+            210,
+            211
+          ],
+          "answer_pdf_pages": [
+            103,
+            104
+          ]
+        },
+        {
+          "id": "6.3:exercise:2",
+          "kind": "exercise",
+          "number": 2,
+          "printed_page": 137,
+          "pdf_page": 150,
+          "numbered_parts": [
+            "1",
+            "2",
+            "3"
+          ],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.3",
+          "answer_question_number": 2,
+          "answer_printed_pages": [
+            210,
+            211
+          ],
+          "answer_pdf_pages": [
+            103,
+            104
+          ]
+        },
+        {
+          "id": "6.3:exercise:3",
+          "kind": "exercise",
+          "number": 3,
+          "printed_page": 137,
+          "pdf_page": 150,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.3",
+          "answer_question_number": 3,
+          "answer_printed_pages": [
+            211,
+            211
+          ],
+          "answer_pdf_pages": [
+            104,
+            104
+          ]
+        },
+        {
+          "id": "6.3:exercise:4",
+          "kind": "exercise",
+          "number": 4,
+          "printed_page": 137,
+          "pdf_page": 150,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": true,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.3",
+          "answer_question_number": 4,
+          "answer_printed_pages": [
+            211,
+            211
+          ],
+          "answer_pdf_pages": [
+            104,
+            104
+          ]
+        },
+        {
+          "id": "6.3:exercise:5",
+          "kind": "exercise",
+          "number": 5,
+          "printed_page": 137,
+          "pdf_page": 150,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": true,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.3",
+          "answer_question_number": 5,
+          "answer_printed_pages": [
+            211,
+            212
+          ],
+          "answer_pdf_pages": [
+            104,
+            105
+          ],
+          "reference_note": "第（2）问的旧答案过早舍入，网站重新计算对数并给出误差界。"
+        }
+      ]
+    },
+    {
+      "id": "6.4",
+      "chapter": 6,
+      "title": "函数的极值与最大（小）值",
+      "printed_pages": [
+        137,
+        142
+      ],
+      "pdf_pages": [
+        150,
+        155
+      ],
+      "numbered_examples": 6,
+      "exercise_questions": 13,
+      "starred": false,
+      "explicit_exercise_parts": 12,
+      "items": [
+        {
+          "id": "6.4:example:1",
+          "kind": "example",
+          "number": 1,
+          "printed_page": 138,
+          "pdf_page": 151,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.4:example:2",
+          "kind": "example",
+          "number": 2,
+          "printed_page": 139,
+          "pdf_page": 152,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.4:example:3",
+          "kind": "example",
+          "number": 3,
+          "printed_page": 139,
+          "pdf_page": 152,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.4:example:4",
+          "kind": "example",
+          "number": 4,
+          "printed_page": 140,
+          "pdf_page": 153,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.4:example:5",
+          "kind": "example",
+          "number": 5,
+          "printed_page": 140,
+          "pdf_page": 153,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.4:example:6",
+          "kind": "example",
+          "number": 6,
+          "printed_page": 141,
+          "pdf_page": 154,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.4:exercise:1",
+          "kind": "exercise",
+          "number": 1,
+          "printed_page": 141,
+          "pdf_page": 154,
+          "numbered_parts": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.4",
+          "answer_question_number": 1,
+          "answer_printed_pages": [
+            212,
+            213
+          ],
+          "answer_pdf_pages": [
+            105,
+            106
+          ]
+        },
+        {
+          "id": "6.4:exercise:2",
+          "kind": "exercise",
+          "number": 2,
+          "printed_page": 142,
+          "pdf_page": 155,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.4",
+          "answer_question_number": 2,
+          "answer_printed_pages": [
+            213,
+            213
+          ],
+          "answer_pdf_pages": [
+            106,
+            106
+          ]
+        },
+        {
+          "id": "6.4:exercise:3",
+          "kind": "exercise",
+          "number": 3,
+          "printed_page": 142,
+          "pdf_page": 155,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.4",
+          "answer_question_number": 3,
+          "answer_printed_pages": [
+            213,
+            213
+          ],
+          "answer_pdf_pages": [
+            106,
+            106
+          ]
+        },
+        {
+          "id": "6.4:exercise:4",
+          "kind": "exercise",
+          "number": 4,
+          "printed_page": 142,
+          "pdf_page": 155,
+          "numbered_parts": [
+            "1",
+            "2",
+            "3"
+          ],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.4",
+          "answer_question_number": 4,
+          "answer_printed_pages": [
+            213,
+            214
+          ],
+          "answer_pdf_pages": [
+            106,
+            107
+          ]
+        },
+        {
+          "id": "6.4:exercise:5",
+          "kind": "exercise",
+          "number": 5,
+          "printed_page": 142,
+          "pdf_page": 155,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.4",
+          "answer_question_number": 5,
+          "answer_printed_pages": [
+            214,
+            214
+          ],
+          "answer_pdf_pages": [
+            107,
+            107
+          ]
+        },
+        {
+          "id": "6.4:exercise:6",
+          "kind": "exercise",
+          "number": 6,
+          "printed_page": 142,
+          "pdf_page": 155,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.4",
+          "answer_question_number": 6,
+          "answer_printed_pages": [
+            214,
+            214
+          ],
+          "answer_pdf_pages": [
+            107,
+            107
+          ]
+        },
+        {
+          "id": "6.4:exercise:7",
+          "kind": "exercise",
+          "number": 7,
+          "printed_page": 142,
+          "pdf_page": 155,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.4",
+          "answer_question_number": 7,
+          "answer_printed_pages": [
+            214,
+            214
+          ],
+          "answer_pdf_pages": [
+            107,
+            107
+          ]
+        },
+        {
+          "id": "6.4:exercise:8",
+          "kind": "exercise",
+          "number": 8,
+          "printed_page": 142,
+          "pdf_page": 155,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.4",
+          "answer_question_number": 8,
+          "answer_printed_pages": [
+            214,
+            215
+          ],
+          "answer_pdf_pages": [
+            107,
+            108
+          ]
+        },
+        {
+          "id": "6.4:exercise:9",
+          "kind": "exercise",
+          "number": 9,
+          "printed_page": 142,
+          "pdf_page": 155,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.4",
+          "answer_question_number": 9,
+          "answer_printed_pages": [
+            215,
+            215
+          ],
+          "answer_pdf_pages": [
+            108,
+            108
+          ]
+        },
+        {
+          "id": "6.4:exercise:10",
+          "kind": "exercise",
+          "number": 10,
+          "printed_page": 142,
+          "pdf_page": 155,
+          "numbered_parts": [
+            "1",
+            "2",
+            "3"
+          ],
+          "after_printed_divider": true,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.4",
+          "answer_question_number": 10,
+          "answer_printed_pages": [
+            215,
+            216
+          ],
+          "answer_pdf_pages": [
+            108,
+            109
+          ]
+        },
+        {
+          "id": "6.4:exercise:11",
+          "kind": "exercise",
+          "number": 11,
+          "printed_page": 142,
+          "pdf_page": 155,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.4",
+          "answer_question_number": 11,
+          "answer_printed_pages": [
+            216,
+            216
+          ],
+          "answer_pdf_pages": [
+            109,
+            109
+          ]
+        },
+        {
+          "id": "6.4:exercise:12",
+          "kind": "exercise",
+          "number": 12,
+          "printed_page": 142,
+          "pdf_page": 155,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.4",
+          "answer_question_number": 12,
+          "answer_printed_pages": [
+            216,
+            216
+          ],
+          "answer_pdf_pages": [
+            109,
+            109
+          ],
+          "reference_note": "旧答案的法弦长公式和所求点均有误，按两个交点和法线斜率重新计算。"
+        },
+        {
+          "id": "6.4:exercise:13",
+          "kind": "exercise",
+          "number": 13,
+          "printed_page": 142,
+          "pdf_page": 155,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.4",
+          "answer_question_number": 13,
+          "answer_printed_pages": [
+            216,
+            216
+          ],
+          "answer_pdf_pages": [
+            109,
+            109
+          ],
+          "reference_note": "旧答案只列无约束驻点；网站补充驻点超出岸段时选端点的情况。"
+        }
+      ]
+    },
+    {
+      "id": "6.5",
+      "chapter": 6,
+      "title": "函数的凸性与拐点",
+      "printed_pages": [
+        143,
+        149
+      ],
+      "pdf_pages": [
+        156,
+        162
+      ],
+      "numbered_examples": 8,
+      "exercise_questions": 11,
+      "starred": false,
+      "explicit_exercise_parts": 14,
+      "items": [
+        {
+          "id": "6.5:example:1",
+          "kind": "example",
+          "number": 1,
+          "printed_page": 145,
+          "pdf_page": 158,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.5:example:2",
+          "kind": "example",
+          "number": 2,
+          "printed_page": 145,
+          "pdf_page": 158,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.5:example:3",
+          "kind": "example",
+          "number": 3,
+          "printed_page": 145,
+          "pdf_page": 158,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.5:example:4",
+          "kind": "example",
+          "number": 4,
+          "printed_page": 145,
+          "pdf_page": 158,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.5:example:5",
+          "kind": "example",
+          "number": 5,
+          "printed_page": 146,
+          "pdf_page": 159,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.5:example:6",
+          "kind": "example",
+          "number": 6,
+          "printed_page": 146,
+          "pdf_page": 159,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.5:example:7",
+          "kind": "example",
+          "number": 7,
+          "printed_page": 147,
+          "pdf_page": 160,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.5:example:8",
+          "kind": "example",
+          "number": 8,
+          "printed_page": 147,
+          "pdf_page": 160,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.5:exercise:1",
+          "kind": "exercise",
+          "number": 1,
+          "printed_page": 148,
+          "pdf_page": 161,
+          "numbered_parts": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.5",
+          "answer_question_number": 1,
+          "answer_printed_pages": [
+            216,
+            217
+          ],
+          "answer_pdf_pages": [
+            109,
+            110
+          ]
+        },
+        {
+          "id": "6.5:exercise:2",
+          "kind": "exercise",
+          "number": 2,
+          "printed_page": 148,
+          "pdf_page": 161,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.5",
+          "answer_question_number": 2,
+          "answer_printed_pages": [
+            217,
+            217
+          ],
+          "answer_pdf_pages": [
+            110,
+            110
+          ]
+        },
+        {
+          "id": "6.5:exercise:3",
+          "kind": "exercise",
+          "number": 3,
+          "printed_page": 148,
+          "pdf_page": 161,
+          "numbered_parts": [
+            "1",
+            "2",
+            "3"
+          ],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.5",
+          "answer_question_number": 3,
+          "answer_printed_pages": [
+            217,
+            218
+          ],
+          "answer_pdf_pages": [
+            110,
+            111
+          ]
+        },
+        {
+          "id": "6.5:exercise:4",
+          "kind": "exercise",
+          "number": 4,
+          "printed_page": 148,
+          "pdf_page": 161,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.5",
+          "answer_question_number": 4,
+          "answer_printed_pages": [
+            218,
+            218
+          ],
+          "answer_pdf_pages": [
+            111,
+            111
+          ]
+        },
+        {
+          "id": "6.5:exercise:5",
+          "kind": "exercise",
+          "number": 5,
+          "printed_page": 148,
+          "pdf_page": 161,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.5",
+          "answer_question_number": 5,
+          "answer_printed_pages": [
+            218,
+            218
+          ],
+          "answer_pdf_pages": [
+            111,
+            111
+          ]
+        },
+        {
+          "id": "6.5:exercise:6",
+          "kind": "exercise",
+          "number": 6,
+          "printed_page": 148,
+          "pdf_page": 161,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.5",
+          "answer_question_number": 6,
+          "answer_printed_pages": [
+            218,
+            219
+          ],
+          "answer_pdf_pages": [
+            111,
+            112
+          ]
+        },
+        {
+          "id": "6.5:exercise:7",
+          "kind": "exercise",
+          "number": 7,
+          "printed_page": 148,
+          "pdf_page": 161,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.5",
+          "answer_question_number": 7,
+          "answer_printed_pages": [
+            219,
+            219
+          ],
+          "answer_pdf_pages": [
+            112,
+            112
+          ]
+        },
+        {
+          "id": "6.5:exercise:8",
+          "kind": "exercise",
+          "number": 8,
+          "printed_page": 148,
+          "pdf_page": 161,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "moved",
+          "answer_section": "6.5",
+          "answer_question_number": 9,
+          "answer_printed_pages": [
+            220,
+            220
+          ],
+          "answer_pdf_pages": [
+            113,
+            113
+          ],
+          "reference_note": "旧资料无独立编号，见 Hölder 不等式的证明。"
+        },
+        {
+          "id": "6.5:exercise:9",
+          "kind": "exercise",
+          "number": 9,
+          "printed_page": 149,
+          "pdf_page": 162,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "moved",
+          "answer_section": "6.5",
+          "answer_question_number": 8,
+          "answer_printed_pages": [
+            219,
+            219
+          ],
+          "answer_pdf_pages": [
+            112,
+            112
+          ]
+        },
+        {
+          "id": "6.5:exercise:10",
+          "kind": "exercise",
+          "number": 10,
+          "printed_page": 149,
+          "pdf_page": 162,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "moved",
+          "answer_section": "6.5",
+          "answer_question_number": 9,
+          "answer_printed_pages": [
+            219,
+            220
+          ],
+          "answer_pdf_pages": [
+            112,
+            113
+          ]
+        },
+        {
+          "id": "6.5:exercise:11",
+          "kind": "exercise",
+          "number": 11,
+          "printed_page": 149,
+          "pdf_page": 162,
+          "numbered_parts": [],
+          "after_printed_divider": true,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "moved",
+          "answer_section": "6.5",
+          "answer_question_number": 10,
+          "answer_printed_pages": [
+            220,
+            220
+          ],
+          "answer_pdf_pages": [
+            113,
+            113
+          ],
+          "reference_note": "旧解未排除大于 π 的圆心角间隔，网站补足这一步。"
+        }
+      ]
+    },
+    {
+      "id": "6.6",
+      "chapter": 6,
+      "title": "函数图像的讨论",
+      "printed_pages": [
+        149,
+        151
+      ],
+      "pdf_pages": [
+        162,
+        164
+      ],
+      "numbered_examples": 1,
+      "exercise_questions": 8,
+      "starred": false,
+      "explicit_exercise_parts": 0,
+      "items": [
+        {
+          "id": "6.6:example:1",
+          "kind": "example",
+          "number": 1,
+          "printed_page": 149,
+          "pdf_page": 162,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.6:exercise:1",
+          "kind": "exercise",
+          "number": 1,
+          "printed_page": 150,
+          "pdf_page": 163,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.6",
+          "answer_question_number": 1,
+          "answer_printed_pages": [
+            220,
+            221
+          ],
+          "answer_pdf_pages": [
+            113,
+            114
+          ]
+        },
+        {
+          "id": "6.6:exercise:2",
+          "kind": "exercise",
+          "number": 2,
+          "printed_page": 150,
+          "pdf_page": 163,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "changed",
+          "answer_section": "6.6",
+          "answer_question_number": 2,
+          "answer_printed_pages": [
+            220,
+            221
+          ],
+          "answer_pdf_pages": [
+            113,
+            114
+          ],
+          "reference_note": "旧资料分子为 x²，第六版题面为 x³，按新版重新求导和绘图。"
+        },
+        {
+          "id": "6.6:exercise:3",
+          "kind": "exercise",
+          "number": 3,
+          "printed_page": 151,
+          "pdf_page": 164,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.6",
+          "answer_question_number": 3,
+          "answer_printed_pages": [
+            221,
+            222
+          ],
+          "answer_pdf_pages": [
+            114,
+            115
+          ]
+        },
+        {
+          "id": "6.6:exercise:4",
+          "kind": "exercise",
+          "number": 4,
+          "printed_page": 151,
+          "pdf_page": 164,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.6",
+          "answer_question_number": 4,
+          "answer_printed_pages": [
+            222,
+            222
+          ],
+          "answer_pdf_pages": [
+            115,
+            115
+          ]
+        },
+        {
+          "id": "6.6:exercise:5",
+          "kind": "exercise",
+          "number": 5,
+          "printed_page": 151,
+          "pdf_page": 164,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.6",
+          "answer_question_number": 5,
+          "answer_printed_pages": [
+            222,
+            223
+          ],
+          "answer_pdf_pages": [
+            115,
+            116
+          ]
+        },
+        {
+          "id": "6.6:exercise:6",
+          "kind": "exercise",
+          "number": 6,
+          "printed_page": 151,
+          "pdf_page": 164,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.6",
+          "answer_question_number": 6,
+          "answer_printed_pages": [
+            222,
+            223
+          ],
+          "answer_pdf_pages": [
+            115,
+            116
+          ]
+        },
+        {
+          "id": "6.6:exercise:7",
+          "kind": "exercise",
+          "number": 7,
+          "printed_page": 151,
+          "pdf_page": 164,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.6",
+          "answer_question_number": 7,
+          "answer_printed_pages": [
+            223,
+            223
+          ],
+          "answer_pdf_pages": [
+            116,
+            116
+          ]
+        },
+        {
+          "id": "6.6:exercise:8",
+          "kind": "exercise",
+          "number": 8,
+          "printed_page": 151,
+          "pdf_page": 164,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.6",
+          "answer_question_number": 8,
+          "answer_printed_pages": [
+            223,
+            224
+          ],
+          "answer_pdf_pages": [
+            116,
+            117
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6.7",
+      "chapter": 6,
+      "title": "方程的近似解",
+      "printed_pages": [
+        151,
+        153
+      ],
+      "pdf_pages": [
+        164,
+        166
+      ],
+      "numbered_examples": 1,
+      "exercise_questions": 2,
+      "starred": true,
+      "explicit_exercise_parts": 0,
+      "items": [
+        {
+          "id": "6.7:example:1",
+          "kind": "example",
+          "number": 1,
+          "printed_page": 152,
+          "pdf_page": 165,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。"
+        },
+        {
+          "id": "6.7:exercise:1",
+          "kind": "exercise",
+          "number": 1,
+          "printed_page": 153,
+          "pdf_page": 166,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.7",
+          "answer_question_number": 1,
+          "answer_printed_pages": [
+            224,
+            224
+          ],
+          "answer_pdf_pages": [
+            117,
+            117
+          ]
+        },
+        {
+          "id": "6.7:exercise:2",
+          "kind": "exercise",
+          "number": 2,
+          "printed_page": 153,
+          "pdf_page": 166,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.7",
+          "answer_question_number": 2,
+          "answer_printed_pages": [
+            224,
+            225
+          ],
+          "answer_pdf_pages": [
+            117,
+            118
+          ],
+          "reference_note": "旧解最终残差小数不准确，网站用严格异号区间检验最终舍入值。"
+        }
+      ]
+    },
+    {
+      "id": "6.total",
+      "chapter": 6,
+      "title": "第六章总练习题",
+      "printed_pages": [
+        153,
+        155
+      ],
+      "pdf_pages": [
+        166,
+        168
+      ],
+      "numbered_examples": 0,
+      "exercise_questions": 19,
+      "starred": false,
+      "explicit_exercise_parts": 11,
+      "items": [
+        {
+          "id": "6.total:exercise:1",
+          "kind": "exercise",
+          "number": 1,
+          "printed_page": 153,
+          "pdf_page": 166,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 1,
+          "answer_printed_pages": [
+            225,
+            225
+          ],
+          "answer_pdf_pages": [
+            118,
+            118
+          ]
+        },
+        {
+          "id": "6.total:exercise:2",
+          "kind": "exercise",
+          "number": 2,
+          "printed_page": 154,
+          "pdf_page": 167,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 2,
+          "answer_printed_pages": [
+            225,
+            225
+          ],
+          "answer_pdf_pages": [
+            118,
+            118
+          ]
+        },
+        {
+          "id": "6.total:exercise:3",
+          "kind": "exercise",
+          "number": 3,
+          "printed_page": 154,
+          "pdf_page": 167,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 3,
+          "answer_printed_pages": [
+            225,
+            226
+          ],
+          "answer_pdf_pages": [
+            118,
+            119
+          ]
+        },
+        {
+          "id": "6.total:exercise:4",
+          "kind": "exercise",
+          "number": 4,
+          "printed_page": 154,
+          "pdf_page": 167,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 4,
+          "answer_printed_pages": [
+            226,
+            226
+          ],
+          "answer_pdf_pages": [
+            119,
+            119
+          ]
+        },
+        {
+          "id": "6.total:exercise:5",
+          "kind": "exercise",
+          "number": 5,
+          "printed_page": 154,
+          "pdf_page": 167,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 5,
+          "answer_printed_pages": [
+            226,
+            226
+          ],
+          "answer_pdf_pages": [
+            119,
+            119
+          ]
+        },
+        {
+          "id": "6.total:exercise:6",
+          "kind": "exercise",
+          "number": 6,
+          "printed_page": 154,
+          "pdf_page": 167,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 6,
+          "answer_printed_pages": [
+            226,
+            227
+          ],
+          "answer_pdf_pages": [
+            119,
+            120
+          ]
+        },
+        {
+          "id": "6.total:exercise:7",
+          "kind": "exercise",
+          "number": 7,
+          "printed_page": 154,
+          "pdf_page": 167,
+          "numbered_parts": [
+            "1",
+            "2",
+            "3"
+          ],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "changed",
+          "answer_section": "6.total",
+          "answer_question_number": 7,
+          "answer_printed_pages": [
+            227,
+            227
+          ],
+          "answer_pdf_pages": [
+            120,
+            120
+          ],
+          "reference_note": "旧资料第（1）问对数的分母内是 1−x，第六版为其倒数，故答案从 e 改为 1/e。第（2）、（3）问题面对应。"
+        },
+        {
+          "id": "6.total:exercise:8",
+          "kind": "exercise",
+          "number": 8,
+          "printed_page": 154,
+          "pdf_page": 167,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 8,
+          "answer_printed_pages": [
+            227,
+            228
+          ],
+          "answer_pdf_pages": [
+            120,
+            121
+          ]
+        },
+        {
+          "id": "6.total:exercise:9",
+          "kind": "exercise",
+          "number": 9,
+          "printed_page": 154,
+          "pdf_page": 167,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "calculation",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 9,
+          "answer_printed_pages": [
+            228,
+            228
+          ],
+          "answer_pdf_pages": [
+            121,
+            121
+          ]
+        },
+        {
+          "id": "6.total:exercise:10",
+          "kind": "exercise",
+          "number": 10,
+          "printed_page": 154,
+          "pdf_page": 167,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 10,
+          "answer_printed_pages": [
+            228,
+            228
+          ],
+          "answer_pdf_pages": [
+            121,
+            121
+          ]
+        },
+        {
+          "id": "6.total:exercise:11",
+          "kind": "exercise",
+          "number": 11,
+          "printed_page": 154,
+          "pdf_page": 167,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 11,
+          "answer_printed_pages": [
+            228,
+            229
+          ],
+          "answer_pdf_pages": [
+            121,
+            122
+          ]
+        },
+        {
+          "id": "6.total:exercise:12",
+          "kind": "exercise",
+          "number": 12,
+          "printed_page": 155,
+          "pdf_page": 168,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 12,
+          "answer_printed_pages": [
+            229,
+            229
+          ],
+          "answer_pdf_pages": [
+            122,
+            122
+          ]
+        },
+        {
+          "id": "6.total:exercise:13",
+          "kind": "exercise",
+          "number": 13,
+          "printed_page": 155,
+          "pdf_page": 168,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 13,
+          "answer_printed_pages": [
+            229,
+            229
+          ],
+          "answer_pdf_pages": [
+            122,
+            122
+          ]
+        },
+        {
+          "id": "6.total:exercise:14",
+          "kind": "exercise",
+          "number": 14,
+          "printed_page": 155,
+          "pdf_page": 168,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 14,
+          "answer_printed_pages": [
+            229,
+            229
+          ],
+          "answer_pdf_pages": [
+            122,
+            122
+          ]
+        },
+        {
+          "id": "6.total:exercise:15",
+          "kind": "exercise",
+          "number": 15,
+          "printed_page": 155,
+          "pdf_page": 168,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 15,
+          "answer_printed_pages": [
+            229,
+            229
+          ],
+          "answer_pdf_pages": [
+            122,
+            122
+          ]
+        },
+        {
+          "id": "6.total:exercise:16",
+          "kind": "exercise",
+          "number": 16,
+          "printed_page": 155,
+          "pdf_page": 168,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 16,
+          "answer_printed_pages": [
+            230,
+            230
+          ],
+          "answer_pdf_pages": [
+            123,
+            123
+          ]
+        },
+        {
+          "id": "6.total:exercise:17",
+          "kind": "exercise",
+          "number": 17,
+          "printed_page": 155,
+          "pdf_page": 168,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 17,
+          "answer_printed_pages": [
+            230,
+            230
+          ],
+          "answer_pdf_pages": [
+            123,
+            123
+          ]
+        },
+        {
+          "id": "6.total:exercise:18",
+          "kind": "exercise",
+          "number": 18,
+          "printed_page": 155,
+          "pdf_page": 168,
+          "numbered_parts": [
+            "1",
+            "2"
+          ],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 18,
+          "answer_printed_pages": [
+            230,
+            231
+          ],
+          "answer_pdf_pages": [
+            123,
+            124
+          ]
+        },
+        {
+          "id": "6.total:exercise:19",
+          "kind": "exercise",
+          "number": 19,
+          "printed_page": 155,
+          "pdf_page": 168,
+          "numbered_parts": [],
+          "after_printed_divider": false,
+          "question_type": "proof",
+          "reference_match": "已比较参考题面",
+          "statement": "已核对",
+          "solution": "已复核主解",
+          "review": "已核对题面、主解推导及对照资料",
+          "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
+          "answer_match_type": "exact",
+          "answer_section": "6.total",
+          "answer_question_number": 19,
+          "answer_printed_pages": [
+            231,
+            231
+          ],
+          "answer_pdf_pages": [
+            124,
+            124
+          ]
+        }
+      ]
     }
   ]
 }

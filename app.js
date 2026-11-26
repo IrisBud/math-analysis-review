@@ -8,6 +8,8 @@
   const examFocus = window.EXAM_FOCUS || {};
   const questionClasses = window.QUESTION_CLASSIFICATION || {};
   const topicBank = window.REVIEW_TOPICS || {};
+  const meanValueTopics = window.MEAN_VALUE_TOPICS || [];
+  const chapterNames = {2:'数列极限',3:'函数极限',4:'函数的连续性',5:'导数和微分',6:'微分中值定理及其应用'};
   const mindmaps = window.REVIEW_MINDMAPS || {};
   const midtermReferences = window.MIDTERM_REFERENCES || {};
   const esc = x => String(x ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -49,11 +51,12 @@
   function navHtml(current) {
     let html = '<div class="nav-group"><button class="nav-button" data-go="home" ' + (current==='home'?'aria-current="page"':'') + '>复习总览</button>' +
       '<button class="nav-button" data-go="stars" aria-label="星号收藏夹" ' + (current==='stars'?'aria-current="page"':'') + '>⭐</button>' +
-      '<button class="nav-button" data-go="topics" ' + (current==='topics'?'aria-current="page"':'') + '>考试重点</button></div>';
-    for (const chapter of [2,3,4,5]) {
+      '<button class="nav-button" data-go="topics" ' + (current==='topics'?'aria-current="page"':'') + '>考试重点</button>' +
+      '<button class="nav-button" data-go="mvt" ' + (current==='mvt'||current.startsWith('topic:mvt-')?'aria-current="page"':'') + '>微分中值定理题型</button></div>';
+    for (const chapter of Object.keys(chapterNames).map(Number)) {
       html += '<div class="nav-group"><div class="nav-title">第 ' + chapter + ' 章</div>';
       for (const s of inventory.sections.filter(x => x.chapter === chapter)) {
-        const title = s.id.endsWith('.total') ? '总练习题' : s.id + ' ' + s.title;
+        const title = s.id.endsWith('.total') ? '总练习题' : (s.starred ? '＊' : '') + s.id + ' ' + s.title;
         html += '<button class="nav-button" data-go="' + esc(s.id) + '" ' + (current===s.id?'aria-current="page"':'') + '>' + esc(title) + '</button>';
       }
       html += '</div>';
@@ -80,19 +83,19 @@
     const ex = inventory.sections.reduce((n,s) => n+s.numbered_examples,0);
     const qs = inventory.sections.reduce((n,s) => n+s.exercise_questions,0);
     const complete = Object.keys(solutions).length;
-    const chapterNames = {'2':'数列极限','3':'函数极限','4':'函数的连续性','5':'导数和微分'};
     return hero('从定义出发，稳稳复习', '按华师大教材章节学习；先尝试，再展开题解与思路。', '∑') +
-      '<div class="notice"><strong>制作中：</strong>第二章至第五章首轮清单包含 ' + ex + ' 道编号例题、' + qs + ' 道习题及总练习大题；目前共 ' + complete + ' 道题完成首轮整理。清单、未编号要求和答案对应仍待复核，未整理题目不能视为已有题解。</div>' +
+      '<div class="notice">第二至第六章清单收录 ' + ex + ' 道编号例题和 ' + qs + ' 道习题及总练习，目前有 ' + complete + ' 道题可查看解答。</div>' +
       heading('按章节开始','教材印刷页与 PDF 页分别标注') +
-      '<div class="overview">' + [2,3,4,5].map(n => '<button class="tile" data-go="chapter' + n + '"><strong>第 ' + n + ' 章 · ' + chapterNames[n] + '</strong><small>包括本章各节与总练习题</small></button>').join('') + '</div>' +
+      '<div class="overview">' + Object.keys(chapterNames).map(n => '<button class="tile" data-go="chapter' + n + '"><strong>第 ' + n + ' 章 · ' + chapterNames[n] + '</strong><small>小节、导图与章末练习</small></button>').join('') + meanValueEntry() + '</div>' +
       heading('使用说明') + '<div class="panel"><p>题目按例题、课后习题和章末总练习排列。已整理的题目可分别展开常规解答、考场书写版与思路引导；举一反三分批补充，暂缺的题目会注明。</p><p>复习标记、星号收藏与小节复习状态保存在当前浏览器，不同浏览器、网址和设备不会自动同步。章节导图与其余题解正在制作。</p></div>';
   }
   function chapterPage(chapter) {
     const sections = inventory.sections.filter(s=>s.chapter===chapter);
-    const name = {2:'数列极限',3:'函数极限',4:'函数的连续性',5:'导数和微分'}[chapter];
+    const name = chapterNames[chapter];
     return hero('第 ' + chapter + ' 章 · ' + name, '按小节与章末总练习查找题目。', String(chapter)) +
+      (chapter===6 ? '<div class="overview">'+meanValueEntry()+'</div>' : '') +
       (mindmaps[chapter] ? mapHtml(chapter) : '<div class="notice">本章思维导图尚未完成；题目与解答正在逐项整理。</div>') +
-      heading('小节与题目') + '<div class="overview">' + sections.map(s=>'<button class="tile" data-go="'+esc(s.id)+'"><strong>'+esc(s.id.endsWith('.total')?s.title:s.id+' '+s.title)+'</strong><small>'+(s.pending_inventory?'印刷第 '+s.printed_pages[0]+' 页起 · 例题、习题清单待逐页核对':'编号例题 '+s.numbered_examples+' · 习题大题 '+s.exercise_questions+' · 印刷页 '+s.printed_pages.join('—'))+'</small></button>').join('') + '</div>';
+      heading('小节与题目') + '<div class="overview">' + sections.map(s=>'<button class="tile" data-go="'+esc(s.id)+'"><strong>'+esc(s.id.endsWith('.total')?s.title:(s.starred?'＊':'')+s.id+' '+s.title)+'</strong><small>'+(s.pending_inventory?'印刷第 '+s.printed_pages[0]+' 页起 · 例题、习题清单待逐页核对':'编号例题 '+s.numbered_examples+' · 习题大题 '+s.exercise_questions+' · 印刷页 '+s.printed_pages.join('—'))+'</small></button>').join('') + '</div>';
   }
   function mapHtml(chapter) {
     const map=mindmaps[chapter], nodes=map.nodes, byId=Object.fromEntries(nodes.map(n=>[n.id,n]));
@@ -158,14 +161,26 @@
     }
     return hero('考试重点', '按考点查看已核对的教材题与专项练习；题解整理状态单独显示。', '∑')+
       '<div class="notice">统计含已核对考点但题解待整理的大题；尚未检查的原题没有计入。各考点的全范围覆盖情况仍需逐题核查。</div>'+
-      '<div class="overview">'+Object.entries(examFocus).map(([key,v])=>'<button class="tile" data-go="topic:'+esc(key)+'"><strong>'+esc(v.label)+'</strong><small>'+esc(v.hint)+' · 已标注 '+(counts[key]||0)+' 道大题，其中 '+(doneCounts[key]||0)+' 道已首轮整理'+(topicBank[key]?' · '+topicBank[key].items.length+' 道专题练习':'')+'</small></button>').join('')+'</div>';
+      '<div class="overview">'+meanValueEntry()+Object.entries(examFocus).filter(([key])=>!meanValueTopics.includes(key)).map(([key,v])=>'<button class="tile" data-go="topic:'+esc(key)+'"><strong>'+esc(v.label)+'</strong><small>'+esc(v.hint)+' · 已标注 '+(counts[key]||0)+' 道大题，其中 '+(doneCounts[key]||0)+' 道已首轮整理'+(topicBank[key]?' · '+topicBank[key].items.length+' 道专题练习':'')+'</small></button>').join('')+'</div>';
+  }
+  function meanValueEntry() {
+    return '<button class="tile" data-go="mvt"><strong>微分中值定理题型</strong><small>按目标式选择定理和辅助函数</small></button>';
+  }
+  function meanValuePage() {
+    return hero('微分中值定理题型','按题目所求选方法，展开每类的例题和完整推导。','')+
+      '<div class="overview">'+meanValueTopics.map(key=>{
+        const topic=topicBank[key];
+        return '<button class="tile" data-go="topic:'+esc(key)+'"><strong>'+esc(topic.title)+'</strong><small>'+esc(topic.method)+' · '+topic.items.length+' 道例题</small></button>';
+      }).join('')+'</div>';
   }
   function topicCard(topic,item) {
     const id='topic:'+topic.id+':'+item.number;
-    return '<article class="question is-calculation" id="'+esc(id)+'"><div class="qhead"><div><div class="qnum">考试重点专题 · '+(item.examLabel?'期中题':'自编')+' · 第 '+item.number+' 题</div><h3>'+esc(item.title)+'</h3><div class="meta"><span class="tag">计算与讨论</span></div>'+((item.examLabel||item.examVariant)?'<div class="exam-tags"><span class="exam-tag">'+esc(item.examLabel||item.examVariant.label)+'</span></div>':'')+'</div><div class="controls">'+starButton(id)+'</div></div>'+
+    const category=item.type||'calculation';
+    const kindLabel={proof:'证明题',calculation:'计算与讨论'}[category];
+    return '<article class="question is-'+esc(category)+'" id="'+esc(id)+'"><div class="qhead"><div><div class="qnum">考试重点专题 · '+(item.examLabel?'期中题':(item.source?'参考练习':'自编'))+' · 第 '+item.number+' 题</div><h3>'+esc(item.title)+'</h3><div class="meta"><span class="tag">'+esc(kindLabel)+'</span></div>'+((item.examLabel||item.examVariant)?'<div class="exam-tags"><span class="exam-tag">'+esc(item.examLabel||item.examVariant.label)+'</span></div>':'')+'</div><div class="controls">'+starButton(id)+'</div></div>'+
       '<div class="statement math-block">'+esc(item.statement)+'</div><p class="source">知识对照：'+esc(topic.boundary)+'</p>'+
-      detail('常规解答',item.solution,[topic.id])+detail('考场书写版',item.exam)+detail('思路引导',item.guidance)+(item.examVariant?detail('查看'+item.examVariant.label+'题面与解答',item.examVariant.content):'')+
-      '<p class="source">题目来源：'+(item.examLabel?esc(item.examLabel):'自编')+'；'+(new Set(['oneinf','asymptote','continuousParam','stolz']).has(topic.id)?'题目和解答已逐题复核。':'数学内容已首轮人工检查，仍待独立复核。')+'</p></article>';
+      detail('常规解答',item.solution,[topic.id])+(item.exam?detail('考场书写版',item.exam):'')+detail('思路引导',item.guidance)+(item.examVariant?detail('查看'+item.examVariant.label+'题面与解答',item.examVariant.content):'')+
+      '<p class="source">题目来源：'+esc(item.examLabel||item.source||'自编')+' '+esc(item.verification||(new Set(['oneinf','asymptote','continuousParam','stolz']).has(topic.id)?'题目和解答已逐题复核。':'数学内容已首轮人工检查，仍待独立复核。'))+'</p></article>';
   }
   function topicPage(key) {
     const info=examFocus[key];
@@ -175,11 +190,11 @@
       if((questionClasses[q.id]?.topics||[]).includes(key)) related.push({q,s});
     }
     const topic=topicBank[key];
-    let html=hero(info.label,info.hint,'∑')+
-      '<div class="notice">这里包含已核对考点、但题解仍待整理的教材大题；全范围尚未核查完成。</div>';
+    const isMeanValue=meanValueTopics.includes(key);
+    let html=hero(info.label,info.hint,isMeanValue?'':'∑')+
+      (isMeanValue?'<button class="btn" data-go="mvt">返回全部中值定理题型</button>':'');
     if(topic) html+=heading('补充专题',topic.items.length+' 道练习')+'<p class="source">'+esc(topic.status || '')+' '+esc(topic.boundary)+'</p>'+topic.items.map(item=>topicCard(topic,item)).join('');
-    html+=heading('已标注的教材题','目前 '+related.length+' 道大题');
-    html+=related.length?related.map(({q,s})=>card(q,s)).join(''):'<div class="panel">该考点的教材题尚在逐项整理与标注。</div>';
+    if(related.length) html+=heading('已标注的教材题',related.length+' 道大题')+related.map(({q,s})=>card(q,s)).join('');
     return html;
   }
   function card(q,s) {
@@ -195,19 +210,21 @@
     const exams=midtermReferences[q.id] || [];
     const examTags=exams.map(e=>'<span class="exam-tag">'+esc(e.label)+'</span>').join('');
     const examDetails=exams.filter(e=>e.statement && e.solution).map(e=>'<details class="exam-detail"><summary>举一反三 · '+esc(e.label)+' · 查看试卷题</summary><div class="answer"><div class="statement math-block">'+esc(e.statement)+'</div>'+detail('查看试卷题解答',e.solution)+'</div></details>').join('');
+    const graph=window.CHAPTER_SIX_GRAPHS?.[q.id];
+    const graphDetail=graph?'<details><summary>查看函数图像</summary><figure class="question-plot"><canvas width="640" height="360" data-chapter-six-graph="'+esc(q.id)+'" role="img" aria-label="函数图像。常规解答中可查看单调、凸凹性与渐近线的文字说明。"></canvas><figcaption>蓝线为曲线'+(graph.lines.length?'，绿虚线为渐近线（与坐标轴重合时以坐标轴位置为准）':'')+'。</figcaption></figure></details>':'';
     return '<article class="question '+(kind?'is-'+esc(kind):'')+'" id="'+esc(q.id)+'"><div class="qhead"><div><div class="qnum">'+esc(location)+'</div><h3>'+esc(label(q))+'</h3><div class="meta">'+(kindLabel?'<span class="kind-label">'+esc(kindLabel)+'</span> ':'')+'<span class="tag">'+esc(worked.focus)+'</span></div>'+ (examTags?'<div class="exam-tags">'+examTags+'</div>':'') +'</div>'+markButtons(q.id)+'</div>' +
       '<div class="statement math-block">'+esc(worked.statement)+'</div>' +
       '<p class="source">知识对照：'+esc(worked.reference)+'</p>' +
       detail('常规解答',worked.solution,classification.topics,classification.topicNotes) + (worked.chenSolution ? detail('陈纪修版对应讲解', worked.chenSource + '\n\n' + worked.chenSolution) : '') + (worked.type==='judgement'||q.question_type==='judgement'?'':detail('考场书写版',worked.exam)) + detail('思路引导',worked.guidance) +
       (worked.variant && !worked.otherHomework ? '<details><summary>举一反三</summary><div class="answer"><p class="source">'+esc(worked.variantSource)+'</p><div class="statement math-block">'+esc(worked.variant)+'</div>'+detail('查看练习解答',worked.variantSolution)+'</div></details>' : (worked.variantDeferred ? '<p class="source">举一反三待补充。</p>' : '')) +
-      examDetails +
+      graphDetail + examDetails +
       '<p class="source">'+esc(worked.solutionSource)+'</p><p class="source">'+esc(worked.verification)+'</p></article>';
   }
   function sectionPage(s) {
     const examples=s.items.filter(q=>q.kind==='example');
     const exercises=s.items.filter(q=>q.kind==='exercise');
     const done=s.items.filter(q=>solutions[q.id]).length;
-    const title=s.id.endsWith('.total')?s.title:s.id+' '+s.title;
+    const title=s.id.endsWith('.total')?s.title:(s.starred?'＊':'')+s.id+' '+s.title;
     const desc='华师大第六版上册 · 印刷第 '+s.printed_pages.join('—')+' 页'+(s.pending_inventory?'起':'')+'（PDF 第 '+s.pdf_pages.join('—')+' 页'+(s.pending_inventory?'起':'')+'）';
     let html=hero(title,desc,s.id.endsWith('.total')?'':s.id);
     html+='<div class="section-review"><button class="btn" data-section-review="'+esc(s.id)+'" aria-pressed="'+!!reviewedSections[s.id]+'">'+(reviewedSections[s.id]?'✓ 本小节已复习':'标记本小节已复习')+'</button><span>仅记录小节复习状态，不改变题目的掌握标记。</span></div>';
@@ -234,9 +251,10 @@
     const id=decodeURIComponent(location.hash.slice(1)||'home');
     nav.innerHTML=navHtml(id);
     const found=inventory.sections.find(s=>s.id===id);
-    content.innerHTML=found?sectionPage(found):id==='stars'?starsPage():id==='topics'?topicsPage():id.startsWith('topic:')?topicPage(id.slice(6)):/^chapter[2345]$/.test(id)?chapterPage(Number(id.slice(-1))):home();
+    content.innerHTML=found?sectionPage(found):id==='stars'?starsPage():id==='topics'?topicsPage():id==='mvt'?meanValuePage():id.startsWith('topic:')?topicPage(id.slice(6)):/^chapter[23456]$/.test(id)?chapterPage(Number(id.slice(-1))):home();
     if(!storageAvailable) content.insertAdjacentHTML('afterbegin','<div class="notice">当前浏览器无法保存复习标记，请检查本地存储设置。</div>');
     if(typeof renderMathInElement==='function') renderMathInElement(content,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],preProcess:formatSimpleFraction,throwOnError:false});
+    window.drawChapterSixGraphs?.(content);
     const mapScroller=content.querySelector('.map-scroll');
     if(mapScroller) mapScroller.scrollLeft=(mapScroller.scrollWidth-mapScroller.clientWidth)/2;
     if(pendingQuestion) {
