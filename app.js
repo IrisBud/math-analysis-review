@@ -12,6 +12,23 @@
   const chapterNames = {2:'数列极限',3:'函数极限',4:'函数的连续性',5:'导数和微分',6:'微分中值定理及其应用'};
   const mindmaps = window.REVIEW_MINDMAPS || {};
   const midtermReferences = window.MIDTERM_REFERENCES || {};
+  const homeworkBySection = {
+    '4.2': [1,2,3,4,5,6,7,8,9,10,11],
+    '4.3': [1],
+    '4.total': [1,2,3,4,5,6],
+    '5.1': [3,4,5,6,7,8,9,10,11,12,13,14],
+    '5.2': [1,2,3,4,5,6],
+    '5.3': [1,2,3],
+    '5.4': [1,2,3,4,5,6,7,8],
+    '5.5': [2,3,4],
+    '5.total': [1,2,3,4,5,6,7,8],
+    '6.1': [1,3,4,5,6,7,9,10,12,13,14,15],
+    '6.2': [2,3,4,5,7,8,11],
+    '6.3': [1,2,3],
+    '6.4': [1,2,3,4,5,6,7,9,10,11,12,13],
+    '6.5': [1,2,3,4,5,6,7,8],
+    '6.total': [1,2,4,5,6,7,11,12]
+  };
   const esc = x => String(x ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const storageKey = 'math-analysis-review-marks-v1';
   const starStorageKey = 'math-analysis-review-stars-v1';
@@ -204,15 +221,17 @@
     const kindLabel={proof:'证明题',calculation:'计算题',mixed:'计算与证明',judgement:'判断题',classification:'分类判断'}[kind] || '';
     const parts=q.numbered_parts.length?'编号小问：'+q.numbered_parts.join('、'):'未编号的题内要求待细核';
     const location='华师大第六版上册 · '+s.id+' · 印刷第 '+q.printed_page+' 页起 · PDF 第 '+q.pdf_page+' 页';
+    const homeworkTag=q.kind==='exercise' && homeworkBySection[s.id]?.includes(q.number)
+      ? ' <span class="tag homework-tag">作业题</span>' : '';
     if (!worked) {
-      return '<article class="question pending '+(kind?'is-'+esc(kind):'')+'" id="'+esc(q.id)+'"><div class="qhead"><div><div class="qnum">'+esc(location)+'</div><h3>'+esc(label(q))+'</h3><div class="meta">'+(kindLabel?esc(kindLabel)+' · ':'')+esc(parts)+(q.after_printed_divider?' · 原书分隔线后':'')+'</div><span class="tag pending-label">题面与题解待整理</span></div><div class="controls">'+starButton(q.id)+'</div></div>'+focusTags(classification.topics,classification.topicNotes)+'<p class="source">'+esc(sourceText(q))+'</p></article>';
+      return '<article class="question pending '+(kind?'is-'+esc(kind):'')+'" id="'+esc(q.id)+'"><div class="qhead"><div><div class="qnum">'+esc(location)+'</div><h3>'+esc(label(q))+'</h3><div class="meta">'+(kindLabel?esc(kindLabel)+' · ':'')+esc(parts)+(q.after_printed_divider?' · 原书分隔线后':'')+'</div><span class="tag pending-label">题面与题解待整理</span>'+homeworkTag+'</div><div class="controls">'+starButton(q.id)+'</div></div>'+focusTags(classification.topics,classification.topicNotes)+'<p class="source">'+esc(sourceText(q))+'</p></article>';
     }
     const exams=midtermReferences[q.id] || [];
     const examTags=exams.map(e=>'<span class="exam-tag">'+esc(e.label)+'</span>').join('');
     const examDetails=exams.filter(e=>e.statement && e.solution).map(e=>'<details class="exam-detail"><summary>举一反三 · '+esc(e.label)+' · 查看试卷题</summary><div class="answer"><div class="statement math-block">'+esc(e.statement)+'</div>'+detail('查看试卷题解答',e.solution)+'</div></details>').join('');
     const graph=window.CHAPTER_SIX_GRAPHS?.[q.id];
     const graphDetail=graph?'<details><summary>查看函数图像</summary><figure class="question-plot"><canvas width="640" height="360" data-chapter-six-graph="'+esc(q.id)+'" role="img" aria-label="函数图像。常规解答中可查看单调、凸凹性与渐近线的文字说明。"></canvas><figcaption>蓝线为曲线'+(graph.lines.length?'，绿虚线为渐近线（与坐标轴重合时以坐标轴位置为准）':'')+'。</figcaption></figure></details>':'';
-    return '<article class="question '+(kind?'is-'+esc(kind):'')+'" id="'+esc(q.id)+'"><div class="qhead"><div><div class="qnum">'+esc(location)+'</div><h3>'+esc(label(q))+'</h3><div class="meta">'+(kindLabel?'<span class="kind-label">'+esc(kindLabel)+'</span> ':'')+'<span class="tag">'+esc(worked.focus)+'</span></div>'+ (examTags?'<div class="exam-tags">'+examTags+'</div>':'') +'</div>'+markButtons(q.id)+'</div>' +
+    return '<article class="question '+(kind?'is-'+esc(kind):'')+'" id="'+esc(q.id)+'"><div class="qhead"><div><div class="qnum">'+esc(location)+'</div><h3>'+esc(label(q))+'</h3><div class="meta">'+(kindLabel?'<span class="kind-label">'+esc(kindLabel)+'</span> ':'')+'<span class="tag">'+esc(worked.focus)+'</span>'+homeworkTag+'</div>'+ (examTags?'<div class="exam-tags">'+examTags+'</div>':'') +'</div>'+markButtons(q.id)+'</div>' +
       '<div class="statement math-block">'+esc(worked.statement)+'</div>' +
       '<p class="source">知识对照：'+esc(worked.reference)+'</p>' +
       detail('常规解答',worked.solution,classification.topics,classification.topicNotes) + (worked.chenSolution ? detail('陈纪修版对应讲解', worked.chenSource + '\n\n' + worked.chenSolution) : '') + (worked.type==='judgement'||q.question_type==='judgement'?'':detail('考场书写版',worked.exam)) + detail('思路引导',worked.guidance) +

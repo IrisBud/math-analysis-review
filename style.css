@@ -11,6 +11,7 @@
 /* Exam references are independent of the user's study marks. */
 .exam-tags { display:flex; flex-wrap:wrap; gap:.4rem; margin-top:.5rem; }
 .exam-tag { display:inline-block; color:#704400; background:#fff0c7; border:1px solid #ebcf8e; border-radius:.4rem; padding:.18rem .5rem; font-size:.85rem; font-weight:650; }
+.homework-tag { color:#263a84; background:#e7ebff; font-weight:700; white-space:nowrap; }
 .question-plot {
   margin: 0;
   padding: 0 16px 16px;
