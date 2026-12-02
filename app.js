@@ -9,7 +9,11 @@
   const questionClasses = window.QUESTION_CLASSIFICATION || {};
   const topicBank = window.REVIEW_TOPICS || {};
   const meanValueTopics = window.MEAN_VALUE_TOPICS || [];
-  const chapterNames = {2:'数列极限',3:'函数极限',4:'函数的连续性',5:'导数和微分',6:'微分中值定理及其应用'};
+  const chapterReviewTopics = window.CHAPTER_REVIEW_TOPICS || {};
+  const chapterNames = {
+    2:'数列极限',3:'函数极限',4:'函数的连续性',5:'导数和微分',
+    6:'微分中值定理及其应用',7:'实数的完备性',8:'不定积分'
+  };
   const mindmaps = window.REVIEW_MINDMAPS || {};
   const midtermReferences = window.MIDTERM_REFERENCES || {};
   const homeworkBySection = {
@@ -101,7 +105,7 @@
     const qs = inventory.sections.reduce((n,s) => n+s.exercise_questions,0);
     const complete = Object.keys(solutions).length;
     return hero('从定义出发，稳稳复习', '按华师大教材章节学习；先尝试，再展开题解与思路。', '∑') +
-      '<div class="notice">第二至第六章清单收录 ' + ex + ' 道编号例题和 ' + qs + ' 道习题及总练习，目前有 ' + complete + ' 道题可查看解答。</div>' +
+      '<div class="notice">第二至第八章清单收录 ' + ex + ' 道编号例题和 ' + qs + ' 道习题及总练习，目前有 ' + complete + ' 道题可查看解答。</div>' +
       heading('按章节开始','教材印刷页与 PDF 页分别标注') +
       '<div class="overview">' + Object.keys(chapterNames).map(n => '<button class="tile" data-go="chapter' + n + '"><strong>第 ' + n + ' 章 · ' + chapterNames[n] + '</strong><small>小节、导图与章末练习</small></button>').join('') + meanValueEntry() + '</div>' +
       heading('使用说明') + '<div class="panel"><p>题目按例题、课后习题和章末总练习排列。已整理的题目可分别展开常规解答、考场书写版与思路引导；举一反三分批补充，暂缺的题目会注明。</p><p>复习标记、星号收藏与小节复习状态保存在当前浏览器，不同浏览器、网址和设备不会自动同步。章节导图与其余题解正在制作。</p></div>';
@@ -109,9 +113,12 @@
   function chapterPage(chapter) {
     const sections = inventory.sections.filter(s=>s.chapter===chapter);
     const name = chapterNames[chapter];
+    const topics = chapterReviewTopics[chapter] || [];
     return hero('第 ' + chapter + ' 章 · ' + name, '按小节与章末总练习查找题目。', String(chapter)) +
       (chapter===6 ? '<div class="overview">'+meanValueEntry()+'</div>' : '') +
       (mindmaps[chapter] ? mapHtml(chapter) : '<div class="notice">本章思维导图尚未完成；题目与解答正在逐项整理。</div>') +
+      (topics.length ? heading('考点专题')+'<div class="overview">'+topics.map(key=>
+        '<button class="tile" data-go="topic:'+esc(key)+'"><strong>'+esc(examFocus[key].label)+'</strong><small>'+esc(examFocus[key].hint)+'</small></button>').join('')+'</div>' : '') +
       heading('小节与题目') + '<div class="overview">' + sections.map(s=>'<button class="tile" data-go="'+esc(s.id)+'"><strong>'+esc(s.id.endsWith('.total')?s.title:(s.starred?'＊':'')+s.id+' '+s.title)+'</strong><small>'+(s.pending_inventory?'印刷第 '+s.printed_pages[0]+' 页起 · 例题、习题清单待逐页核对':'编号例题 '+s.numbered_examples+' · 习题大题 '+s.exercise_questions+' · 印刷页 '+s.printed_pages.join('—'))+'</small></button>').join('') + '</div>';
   }
   function mapHtml(chapter) {
@@ -137,7 +144,7 @@
     if (q.cross_section_reference) text += '；' + q.cross_section_reference;
     return text;
   }
-  function label(q) { return q.kind === 'example' ? '例 ' + q.number : '第 ' + q.number + ' 题'; }
+  function label(q) { return (q.starred ? '＊' : '') + (q.kind === 'example' ? '例 ' + q.number : '第 ' + q.number + ' 题'); }
   function markButtons(id) {
     return '<div class="controls" aria-label="复习标记"><button class="btn" data-mark="mastered" data-id="'+esc(id)+'" aria-pressed="'+(marks[id]==='mastered')+'">已掌握</button><button class="btn" data-mark="review" data-id="'+esc(id)+'" aria-pressed="'+(marks[id]==='review')+'">待复习</button>'+starButton(id)+'</div>';
   }
@@ -220,7 +227,8 @@
     const kind=classification.type || (q.question_type==='judgement'?'judgement':(worked?.type || ''));
     const kindLabel={proof:'证明题',calculation:'计算题',mixed:'计算与证明',judgement:'判断题',classification:'分类判断'}[kind] || '';
     const parts=q.numbered_parts.length?'编号小问：'+q.numbered_parts.join('、'):'未编号的题内要求待细核';
-    const location='华师大第六版上册 · '+s.id+' · 印刷第 '+q.printed_page+' 页起 · PDF 第 '+q.pdf_page+' 页';
+    const location='华师大第六版上册 · '+s.id+' · 印刷第 '+q.printed_page+' 页起 · PDF 第 '+q.pdf_page+' 页'+
+      (q.starred_context ? ' · '+q.starred_context : '');
     const homeworkTag=q.kind==='exercise' && homeworkBySection[s.id]?.includes(q.number)
       ? ' <span class="tag homework-tag">作业题</span>' : '';
     if (!worked) {
@@ -270,7 +278,8 @@
     const id=decodeURIComponent(location.hash.slice(1)||'home');
     nav.innerHTML=navHtml(id);
     const found=inventory.sections.find(s=>s.id===id);
-    content.innerHTML=found?sectionPage(found):id==='stars'?starsPage():id==='topics'?topicsPage():id==='mvt'?meanValuePage():id.startsWith('topic:')?topicPage(id.slice(6)):/^chapter[23456]$/.test(id)?chapterPage(Number(id.slice(-1))):home();
+    const chapterMatch = /^chapter(\d+)$/.exec(id);
+    content.innerHTML=found?sectionPage(found):id==='stars'?starsPage():id==='topics'?topicsPage():id==='mvt'?meanValuePage():id.startsWith('topic:')?topicPage(id.slice(6)):chapterMatch && Object.hasOwn(chapterNames,chapterMatch[1])?chapterPage(Number(chapterMatch[1])):home();
     if(!storageAvailable) content.insertAdjacentHTML('afterbegin','<div class="notice">当前浏览器无法保存复习标记，请检查本地存储设置。</div>');
     if(typeof renderMathInElement==='function') renderMathInElement(content,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],preProcess:formatSimpleFraction,throwOnError:false});
     window.drawChapterSixGraphs?.(content);
