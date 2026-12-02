@@ -11386,10 +11386,11 @@
           "pdf_page": 183,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.1:example:2",
@@ -11399,10 +11400,11 @@
           "pdf_page": 184,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.1:example:3",
@@ -11412,10 +11414,11 @@
           "pdf_page": 184,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.1:example:4",
@@ -11425,10 +11428,11 @@
           "pdf_page": 184,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.1:example:5",
@@ -11438,10 +11442,11 @@
           "pdf_page": 184,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.1:example:6",
@@ -11451,10 +11456,11 @@
           "pdf_page": 184,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.1:exercise:1",
@@ -11468,10 +11474,11 @@
           ],
           "after_printed_divider": false,
           "requirements": "单独验证两个公式，并各自与正文公式（3）、（4）对照。",
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "proof",
+          "reference_match": "原题与文件名标注第五版的《教材习题详解》§8.1 第 1 题对应（印刷 238 页）。按第六版题面重新推导。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.1:exercise:2",
@@ -11481,10 +11488,11 @@
           "pdf_page": 185,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "原题与文件名标注第五版的《教材习题详解》§8.1 第 2 题对应（印刷 238 页）。按第六版题面重新推导。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.1:exercise:3",
@@ -11494,10 +11502,11 @@
           "pdf_page": 185,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "proof",
+          "reference_match": "原题与文件名标注第五版的《教材习题详解》§8.1 第 3 题对应（印刷 238–239 页）。按第六版题面重新推导。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.1:exercise:4",
@@ -11507,10 +11516,11 @@
           "pdf_page": 185,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "proof",
+          "reference_match": "原题与文件名标注第五版的《教材习题详解》§8.1 第 4 题对应（印刷 239 页）。按第六版题面重新推导。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.1:exercise:5",
@@ -11539,10 +11549,11 @@
             "18"
           ],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "原题与文件名标注第五版的《教材习题详解》§8.1 第 5 题对应（印刷 239–241 页）。按第六版题面重新推导。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.1:exercise:6",
@@ -11555,10 +11566,11 @@
             "2"
           ],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "原题与文件名标注第五版的《教材习题详解》§8.1 第 6 题对应（印刷 241 页）。旧资料第（2）问的相邻半周期拼接需推广到每个整数倍的圆周率，故给出随区间调整的常数并验拼接点可导。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.1:exercise:7",
@@ -11568,10 +11580,11 @@
           "pdf_page": 185,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "原题与文件名标注第五版的《教材习题详解》§8.1 第 7 题对应（印刷 241 页）。明确反正切值域，结论写在题设真正约束的区间。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.1:exercise:8",
@@ -11582,10 +11595,11 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "requirements": "分别构造第二类间断函数有原函数和无原函数的例子。",
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "mixed",
+          "reference_match": "原题与文件名标注第五版的《教材习题详解》§8.1 第 8 题对应（印刷 241–242 页）。有原函数的例子与旧资料对应。无原函数的例子改用可直接由拉格朗日中值定理验证的函数。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         }
       ]
     },
@@ -11613,10 +11627,11 @@
           "pdf_page": 186,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:example:2",
@@ -11626,10 +11641,11 @@
           "pdf_page": 186,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:example:3",
@@ -11639,10 +11655,11 @@
           "pdf_page": 187,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:example:4",
@@ -11652,10 +11669,11 @@
           "pdf_page": 187,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:example:5",
@@ -11666,10 +11684,11 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "requirements": "原书给两种求积法，并要求说明结果的等价性。",
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:example:6",
@@ -11679,10 +11698,11 @@
           "pdf_page": 188,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:example:7",
@@ -11692,10 +11712,11 @@
           "pdf_page": 189,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:example:8",
@@ -11706,10 +11727,11 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "requirements": "被积函数分别在 x<-a 与 x>a 两个区间讨论。",
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:example:9",
@@ -11719,10 +11741,11 @@
           "pdf_page": 190,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:example:10",
@@ -11733,10 +11756,11 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "requirements": "分别用第一、第二换元法并核验 |x|>1 的两支。",
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版两种换元法推导。根式提出 |x| 后，补齐书上未展开的负半支。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:example:11",
@@ -11746,10 +11770,11 @@
           "pdf_page": 191,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:example:12",
@@ -11759,10 +11784,11 @@
           "pdf_page": 191,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:example:13",
@@ -11772,10 +11798,11 @@
           "pdf_page": 191,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:example:14",
@@ -11785,10 +11812,11 @@
           "pdf_page": 191,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:example:15",
@@ -11799,10 +11827,11 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "requirements": "分别求指数乘余弦、指数乘正弦的积分，补查参数退化情形。",
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:example:16",
@@ -11812,10 +11841,11 @@
           "pdf_page": 192,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "proof",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:exercise:1",
@@ -11863,10 +11893,11 @@
           ],
           "after_printed_divider": false,
           "requirements": "（1）–（4）在 179 页起，其余在 180 页。（4）按指数及实定义区间讨论。",
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面作答。对照文件名标注第五版的《教材习题详解》§8.2 第 1 题，印刷 242–245 页。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:exercise:2",
@@ -11888,10 +11919,11 @@
           ],
           "after_printed_divider": false,
           "requirements": "（1）–（2）在 180 页，其余在 181 页。（10）的正负号分别积分。",
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面作答。对照文件名标注第五版的《教材习题详解》§8.2 第 2 题，印刷 246–247 页。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:exercise:3",
@@ -11906,10 +11938,11 @@
             "4"
           ],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面作答。对照文件名标注第五版的《教材习题详解》§8.2 第 3 题，印刷 247 页。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:exercise:4",
@@ -11923,10 +11956,11 @@
           ],
           "after_printed_divider": true,
           "requirements": "（2）分别导出降余弦幂次和降正弦幂次的两条递推式。",
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "proof",
+          "reference_match": "按第六版题面作答。对照文件名标注第五版的《教材习题详解》§8.2 第 4 题，印刷 247–248 页。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:exercise:5",
@@ -11940,10 +11974,11 @@
             "3"
           ],
           "after_printed_divider": true,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面作答。对照文件名标注第五版的《教材习题详解》§8.2 第 5 题，印刷 248 页。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:exercise:6",
@@ -11958,10 +11993,11 @@
             "4"
           ],
           "after_printed_divider": true,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "proof",
+          "reference_match": "按第六版题面作答。对照文件名标注第五版的《教材习题详解》§8.2 第 6 题，印刷 248–249 页。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.2:exercise:7",
@@ -11976,10 +12012,11 @@
             "4"
           ],
           "after_printed_divider": true,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面作答。对照文件名标注第五版的《教材习题详解》§8.2 第 7 题，印刷 249 页。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         }
       ]
     },
@@ -12008,10 +12045,11 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "requirements": "对有理式作部分分式分解。",
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.3:example:2",
@@ -12021,10 +12059,11 @@
           "pdf_page": 198,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.3:example:3",
@@ -12034,10 +12073,11 @@
           "pdf_page": 199,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.3:example:4",
@@ -12048,10 +12088,11 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "requirements": "正切换元后继续检查原被积函数在换元断点处的适用性。",
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.3:example:5",
@@ -12061,10 +12102,11 @@
           "pdf_page": 199,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.3:example:6",
@@ -12074,10 +12116,11 @@
           "pdf_page": 200,
           "numbered_parts": [],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.3:example:7",
@@ -12088,10 +12131,11 @@
           "numbered_parts": [],
           "after_printed_divider": false,
           "requirements": "按配方三角换元与欧拉换元各求一次，核对定义区间及反正切分支。",
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "按第六版题面独立作答。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.3:exercise:1",
@@ -12108,10 +12152,11 @@
             "6"
           ],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "与旧习题详解 `8.3 第 1 题逐问对应（资料印刷 250–251 页，文件名标注第五版）。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.3:exercise:2",
@@ -12129,10 +12174,11 @@
           ],
           "after_printed_divider": false,
           "requirements": "（1）–（2）在 189 页，（3）–（6）在 190 页。",
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "与旧习题详解 `8.3 第 2 题逐问对应（资料印刷 251–252 页）。补出（1）（2）的全轴拼接，并处理（5）（6）的定义区间。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         }
       ]
     },
@@ -12182,10 +12228,11 @@
           ],
           "after_printed_divider": false,
           "requirements": "（20）要求递推形式解，检查线性式系数、递推基底和适用区间。",
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "与文件名标注第五版的《教材习题详解》第八章总练习第 1 题对照（资料印刷 252–255 页）。第（6）问按原题分别检查正负支；旧资料在负支的最后一步漏改反余弦的真数符号。第（20）问另查 b₁=0。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.total:exercise:2",
@@ -12200,10 +12247,11 @@
             "4"
           ],
           "after_printed_divider": false,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "与文件名标注第五版的《教材习题详解》第八章总练习第 2 题对照（资料印刷 255–256 页）。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.total:exercise:3",
@@ -12218,10 +12266,11 @@
             "4"
           ],
           "after_printed_divider": true,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "calculation",
+          "reference_match": "与文件名标注第五版的《教材习题详解》第八章总练习第 3 题对照（资料印刷 257–258 页）。第（2）问使用在全轴可导的换元，补齐负半轴和零点。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.total:exercise:4",
@@ -12231,10 +12280,11 @@
           "pdf_page": 204,
           "numbered_parts": [],
           "after_printed_divider": true,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "judgement",
+          "reference_match": "与文件名标注第五版的《教材习题详解》第八章总练习第 4 题对照（资料印刷 258 页）。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         },
         {
           "id": "8.total:exercise:5",
@@ -12247,10 +12297,11 @@
             "2"
           ],
           "after_printed_divider": true,
-          "reference_match": "参考答案待对照",
-          "statement": "已定位，待录入",
-          "solution": "待整理",
-          "review": "已核对教材编号与起始页"
+          "question_type": "proof",
+          "reference_match": "与文件名标注第五版的《教材习题详解》第八章总练习第 5 题对照（资料印刷 258 页）。",
+          "statement": "已核对",
+          "solution": "已录入",
+          "review": "已对照第六版原书题面和条件，独立复核推导。"
         }
       ]
     }

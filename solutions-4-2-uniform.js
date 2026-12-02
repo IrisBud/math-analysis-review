@@ -6,24 +6,24 @@
     focus:'一致连续的定义；选择只依赖 ε 和固定系数、适用于整个区间的同一个 δ。',
     reference:'华东师范大学《数学分析》第六版上册 §4.2 一致连续定义和例 8，印刷第 78 页（PDF 第 91 页）。',
     solutionSource:'按华师大第六版 §4.2 例 8 的定义证明整理；补充 a=0 和阈值与点的位置无关的说明。',
-    solution:String.raw`任给 \(\varepsilon>0\)，取
-\[
-\delta=\frac{\varepsilon}{|a|+1}>0.
-\]
-对任意 \(x',x''\in\mathbb R\)，只要 \(|x'-x''|<\delta\)，就有
+    solution:String.raw`减去两个函数值后，常数项消失，统一的比例因子只有 a。
+
+若 \(a=0\)，所有函数值均为 \(b\)，任意 \(\delta>0\) 都可用。若 \(a\ne0\)，给定 \(\varepsilon>0\)，取 \(\delta=\frac{\varepsilon}{|a|}\)。对任意 \(x,y\in\mathbb R\) 且 \(|x-y|<\delta\)，有
 \[
 \begin{aligned}
-|f(x')-f(x'')|
-&=|a(x'-x'')|=|a|\,|x'-x''|\\
-&\le\frac{|a|}{|a|+1}\varepsilon<\varepsilon.
+|f(x)-f(y)|&=|a|\,|x-y|\\
+&<|a|\delta=\varepsilon.
 \end{aligned}
 \]
-这里选取的 \(\delta\) 与两点的位置无关，且当 \(a=0\) 时仍有效。由一致连续定义，\(f\) 在 \(\mathbb R\) 上一致连续。`,
-    exam:String.raw`任给 \(\varepsilon>0\)，取 \(\delta=\frac{\varepsilon}{|a|+1}\)。任取 \(x',x''\in\mathbb R\)，若 \(|x'-x''|<\delta\)，则
+\(\delta\) 只依赖给定误差和固定系数，因此 \(f\) 在全实轴一致连续。`,
+    exam:String.raw`若 \(a=0\)，所有函数值均为 \(b\)，任意 \(\delta>0\) 都可用。若 \(a\ne0\)，给定 \(\varepsilon>0\)，取 \(\delta=\frac{\varepsilon}{|a|}\)。对任意 \(x,y\in\mathbb R\) 且 \(|x-y|<\delta\)，有
 \[
-|f(x')-f(x'')|=|a||x'-x''|\le\frac{|a|}{|a|+1}\varepsilon<\varepsilon.
+\begin{aligned}
+|f(x)-f(y)|&=|a|\,|x-y|\\
+&<|a|\delta=\varepsilon.
+\end{aligned}
 \]
-故 \(f\) 在 \(\mathbb R\) 上一致连续。`,
+\(\delta\) 只依赖给定误差和固定系数，因此 \(f\) 在全实轴一致连续。`,
     guidance:'先计算任意两点的函数值差，发现它至多是两点距离的固定倍数。于是可以先由误差要求反推一个统一的距离；分母写成 \(|a|+1\) 还可同时处理斜率为 0 的情况。',
     chenSource:'陈纪修等《数学分析》第三版上册 §3.4 例 3.4.3，印刷第 95 页（PDF 第 114 页），实际证明正弦函数在全实轴一致连续；与本题函数不同，均用统一的两点误差估计。',
     chenSolution:String.raw`陈例对任意实数 \(u,v\)，由和差化积及 \(|\sin t|\le|t|\) 得
@@ -46,26 +46,30 @@
     focus:'一致连续定义的否定；固定一个正误差，再对任意 δ 构造区间内的两个点。',
     reference:'华东师范大学《数学分析》第六版上册 §4.2 例 9，印刷第 78 页（PDF 第 91 页）。',
     solutionSource:'依据华师大第六版 §4.2 例 9 整理；将“任意 δ”下的取点写成统一公式，补足点均在开区间和固定误差的检查。',
-    solution:String.raw`函数 \(f(x)=\frac1x\) 在 \((0,1)\) 内各点连续。下面用一致连续定义的否定证明它不一致连续。
+    solution:String.raw`固定一个误差后，让两点一起靠近零，既能缩短点距，又能让倒数差保持够大。
 
-固定 \(\varepsilon_0=1\)。任给 \(\delta>0\)，令
+对任意 \(c\in(0,1)\)，\(\lim_{x\to c}\frac1x=\frac1c\)，故 \(f\) 在每一点连续。
+
+取 \(\varepsilon_0=1\)。任给 \(\delta>0\)，设 \(d=\min(\delta,\frac12)\)，令 \(u=\frac d2,\ v=\frac d4\)。有 \(u,v\in(0,1)\) 且
 \[
-d=\min\left\{\frac\delta2,\frac14\right\},\qquad
-x'=d,\quad x''=\frac d2.
+\begin{aligned}
+&|u-v|=\tfrac d4<\delta,\\
+&|f(u)-f(v)|=\left|\tfrac2d-\tfrac4d\right|\\
+&\quad=\tfrac2d\ge4.
+\end{aligned}
 \]
-于是 \(x',x''\in(0,1)\)，并且
+所以无论 \(\delta\) 多小，函数值差都可能大于 \(\varepsilon_0\)，一致连续不成立。`,
+    exam:String.raw`对任意 \(c\in(0,1)\)，\(\lim_{x\to c}\frac1x=\frac1c\)，故 \(f\) 在每一点连续。
+
+取 \(\varepsilon_0=1\)。任给 \(\delta>0\)，设 \(d=\min(\delta,\frac12)\)，令 \(u=\frac d2,\ v=\frac d4\)。有 \(u,v\in(0,1)\) 且
 \[
-|x'-x''|=\frac d2<\delta,
-\qquad
-|f(x')-f(x'')|=\left|\frac1d-\frac2d\right|=\frac1d\ge4>\varepsilon_0.
+\begin{aligned}
+&|u-v|=\tfrac d4<\delta,\\
+&|f(u)-f(v)|=\left|\tfrac2d-\tfrac4d\right|\\
+&\quad=\tfrac2d\ge4.
+\end{aligned}
 \]
-因此对这个固定的 \(\varepsilon_0\)，无论 \(\delta\) 取多小，都能找到距离小于 \(\delta\) 而函数值相差至少 \(\varepsilon_0\) 的两点。由定义的否定，\(f\) 在 \((0,1)\) 上不一致连续。`,
-    exam:String.raw`取 \(\varepsilon_0=1\)。任给 \(\delta>0\)，令 \(d=\min\{\frac\delta2,\frac14\}\)，取 \(x'=d\)、\(x''=\frac d2\)。则两点属于 \((0,1)\)，且
-\[
-|x'-x''|=\frac d2<\delta,\qquad
-|f(x')-f(x'')|=\frac1d\ge4>1.
-\]
-由一致连续定义的否定，\(f\) 不一致连续。`,
+所以无论 \(\delta\) 多小，函数值差都可能大于 \(\varepsilon_0\)，一致连续不成立。`,
     guidance:'否定一致连续时，不能让固定误差随 δ 改变。倒数在 0 附近增长很快，所以把两个点都放在 0 附近并让一个是另一个的一半：它们相距很近，倒数之差却不会小。',
     chenSource:'陈纪修等《数学分析》第三版上册 §3.4 例 3.4.4，印刷第 95—96 页（PDF 第 114—115 页），与本例讨论相同函数与区间；陈教材随后在印刷第 96 页用一致连续数列判别法再作证明。',
     chenSolution:String.raw`陈教材在后续定理 3.4.5 后给出这一例的两列证明。取 \(n\ge2\)，令

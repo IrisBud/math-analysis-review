@@ -24,19 +24,15 @@
     focus:'复合函数的极限；先求内层极限，再检查外层在相应点连续。',
     reference:'华东师范大学《数学分析》第六版上册 §4.2 定理 4.5 和例 1，印刷第 73 页（PDF 第 86 页）。',
     solutionSource:'根据华师大第六版上册 §4.2 例 1 整理；原例已给出连续函数复合求极限的方法，以下补明内外层及定理条件。',
-    solution:String.raw`令 \(u=1-x^2\)。多项式在 \(x=1\) 处连续，因而
+    solution:String.raw`把多项式当内层，把正弦当外层。核对外层在内层极限值处连续。
+
+令 \(u=1-x^2\)。因多项式连续，\(\lim_{x\to1}u=1-1^2=0\)。正弦在 \(0\) 处连续，故
 \[
-\lim_{x\to1}u=1-1^2=0.
-\]
-正弦函数在 \(u=0\) 处连续；当内层取到 0 时，正弦函数也在该点有定义。因此由连续函数与极限的复合，
-\[
-\lim_{x\to1}\sin(1-x^2)
-=\sin\left(\lim_{x\to1}(1-x^2)\right)
-=\sin0=\boxed0.
+\lim_{x\to1}\sin(1-x^2)=\sin0=0.
 \]`,
-    exam:String.raw`因为 \(1-x^2\to0\)，且正弦函数在 0 连续，由复合函数的极限，
+    exam:String.raw`令 \(u=1-x^2\)。因多项式连续，\(\lim_{x\to1}u=1-1^2=0\)。正弦在 \(0\) 处连续，故
 \[
-\lim_{x\to1}\sin(1-x^2)=\sin0=\boxed0.
+\lim_{x\to1}\sin(1-x^2)=\sin0=0.
 \]`,
     guidance:'先把整个括号看作内层变量：它趋于 0，而不是先单独对正弦函数中的两个项处理。内层可以取到 0，本题外层在 0 连续且有定义，所以可直接代入。',
     chenSource:'陈纪修等《数学分析》第三版上册 §3.2 例 3.2.3，印刷第 76 页（PDF 第 95 页），实际证明正弦函数在任一点连续；它不是本题，但给出了本题外层连续性的依据。',
@@ -64,31 +60,36 @@
     focus:'先分别求根号内的极限，再核对平方根在对应正数处的连续性；区分趋于零与双向无穷。',
     reference:'华东师范大学《数学分析》第六版上册 §4.2 例 2，印刷第 74 页（PDF 第 87 页）；第一重要极限见 §3.4。',
     solutionSource:'根据华师大第六版 §4.2 例 2 整理，两小问均与原题对照；补充根式定义域及无穷远处的夹逼。',
-    solution:String.raw`当 \(x\ne0\) 时，由 \(|\sin x|\le|x|\) 有
-\[
-\left|\frac{\sin x}{x}\right|\le1,
-\qquad 2-\frac{\sin x}{x}\ge1>0.
-\]
-所以原式在相应去心邻域及充分远处有定义。
+    solution:String.raw`先确定根号内的极限及取值范围，再利用平方根的连续性。
 
-（1）由第一重要极限，\(\frac{\sin x}{x}\to1\)，故根号内趋于 1。平方根在 1 处连续，得到
-\[
-\lim_{x\to0}\sqrt{2-\frac{\sin x}{x}}
-=\sqrt{2-1}=\boxed1.
-\]
+当 \(x\ne0\) 时，\(|\sin x|\le|x|\)，故 \(2-\frac{\sin x}{x}\ge1\)，根号有定义。
 
-（2）这里 \(x\to\infty\) 表示 \(|x|\to\infty\)。由于
-\[
-0\le\left|\frac{\sin x}{x}\right|\le\frac1{|x|}\longrightarrow0,
-\]
-由迫敛性，\(\frac{\sin x}{x}\to0\)。根号内趋于 2，平方根在 2 处连续，所以
-\[
-\lim_{x\to\infty}\sqrt{2-\frac{\sin x}{x}}
-=\sqrt{2-0}=\boxed{\sqrt2}.
-\]`,
-    exam:String.raw`（1）由 \(\frac{\sin x}{x}\to1\) 及平方根在 1 处连续，极限为 \(\sqrt{2-1}=1\)。
+（1）由正弦基本极限，
+\[\lim_{x\to0}\left(2-\frac{\sin x}{x}\right)=2-1=1.\]
+平方根在 1 连续，故极限为 1。
 
-（2）\(\left|\frac{\sin x}{x}\right|\le\frac1{|x|}\to0\)，由迫敛性和平方根在 2 处连续，极限为 \(\sqrt{2-0}=\sqrt2\)。两问的根号内均有定义。`,
+（2）当 \(|x|\to\infty\) 时，
+\[
+\begin{aligned}
+&-\tfrac1{|x|}\le\tfrac{\sin x}{x}\le\tfrac1{|x|}\\
+&\quad\Longrightarrow \tfrac{\sin x}{x}\to0.
+\end{aligned}
+\]
+因此根号内趋于 2，由平方根在 2 处连续得极限 \(\sqrt2\)。`,
+    exam:String.raw`当 \(x\ne0\) 时，\(|\sin x|\le|x|\)，故 \(2-\frac{\sin x}{x}\ge1\)，根号有定义。
+
+（1）由正弦基本极限，
+\[\lim_{x\to0}\left(2-\frac{\sin x}{x}\right)=2-1=1.\]
+平方根在 1 连续，故极限为 1。
+
+（2）当 \(|x|\to\infty\) 时，
+\[
+\begin{aligned}
+&-\tfrac1{|x|}\le\tfrac{\sin x}{x}\le\tfrac1{|x|}\\
+&\quad\Longrightarrow \tfrac{\sin x}{x}\to0.
+\end{aligned}
+\]
+因此根号内趋于 2，由平方根在 2 处连续得极限 \(\sqrt2\)。`,
     guidance:'两问的外层都是平方根，差别在里面的正弦商：自变量趋于 0 时使用第一重要极限；绝对值趋于无穷时，分子有界而分母绝对值趋于无穷。先算内层，才能确定应在 1 还是 2 处使用连续性。',
     chenSource:'陈纪修等《数学分析》第三版上册 §3.2 例 3.2.2，印刷第 76 页（PDF 第 95 页），通过有理化证明另一根式函数的连续性；以下借用其控制根式差的思路，题面不同。',
     chenSolution:String.raw`陈例通过乘共轭来控制两个根式之差。本题对应的两个内层极限 \(A\) 分别为 1 和 2，均为正数。对 \(t\ge0\)，有

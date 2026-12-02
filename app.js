@@ -108,7 +108,7 @@
       '<div class="notice">第二至第八章清单收录 ' + ex + ' 道编号例题和 ' + qs + ' 道习题及总练习，目前有 ' + complete + ' 道题可查看解答。</div>' +
       heading('按章节开始','教材印刷页与 PDF 页分别标注') +
       '<div class="overview">' + Object.keys(chapterNames).map(n => '<button class="tile" data-go="chapter' + n + '"><strong>第 ' + n + ' 章 · ' + chapterNames[n] + '</strong><small>小节、导图与章末练习</small></button>').join('') + meanValueEntry() + '</div>' +
-      heading('使用说明') + '<div class="panel"><p>题目按例题、课后习题和章末总练习排列。已整理的题目可分别展开常规解答、考场书写版与思路引导；举一反三分批补充，暂缺的题目会注明。</p><p>复习标记、星号收藏与小节复习状态保存在当前浏览器，不同浏览器、网址和设备不会自动同步。章节导图与其余题解正在制作。</p></div>';
+      heading('使用说明') + '<div class="panel"><p>题目按例题、课后习题和章末总练习排列。已整理的题目可分别展开常规解答、考场书写版与思路引导；举一反三分批补充，暂缺的题目会注明。</p><p>复习标记、星号收藏与小节复习状态保存在当前浏览器，不同浏览器、网址和设备不会自动同步。可从各章的导图进入相关题目。</p></div>';
   }
   function chapterPage(chapter) {
     const sections = inventory.sections.filter(s=>s.chapter===chapter);
@@ -242,7 +242,7 @@
     return '<article class="question '+(kind?'is-'+esc(kind):'')+'" id="'+esc(q.id)+'"><div class="qhead"><div><div class="qnum">'+esc(location)+'</div><h3>'+esc(label(q))+'</h3><div class="meta">'+(kindLabel?'<span class="kind-label">'+esc(kindLabel)+'</span> ':'')+'<span class="tag">'+esc(worked.focus)+'</span>'+homeworkTag+'</div>'+ (examTags?'<div class="exam-tags">'+examTags+'</div>':'') +'</div>'+markButtons(q.id)+'</div>' +
       '<div class="statement math-block">'+esc(worked.statement)+'</div>' +
       '<p class="source">知识对照：'+esc(worked.reference)+'</p>' +
-      detail('常规解答',worked.solution,classification.topics,classification.topicNotes) + (worked.chenSolution ? detail('陈纪修版对应讲解', worked.chenSource + '\n\n' + worked.chenSolution) : '') + (worked.type==='judgement'||q.question_type==='judgement'?'':detail('考场书写版',worked.exam)) + detail('思路引导',worked.guidance) +
+      detail('常规解答',worked.solution,classification.topics,classification.topicNotes) + (worked.chenSolution ? detail('陈纪修版对应讲解', worked.chenSource + '\n\n' + worked.chenSolution) : '') + (kind==='judgement'?'':detail('考场书写版',worked.exam)) + detail('思路引导',worked.guidance) +
       (worked.variant && !worked.otherHomework ? '<details><summary>举一反三</summary><div class="answer"><p class="source">'+esc(worked.variantSource)+'</p><div class="statement math-block">'+esc(worked.variant)+'</div>'+detail('查看练习解答',worked.variantSolution)+'</div></details>' : (worked.variantDeferred ? '<p class="source">举一反三待补充。</p>' : '')) +
       graphDetail + examDetails +
       '<p class="source">'+esc(worked.solutionSource)+'</p><p class="source">'+esc(worked.verification)+'</p></article>';
