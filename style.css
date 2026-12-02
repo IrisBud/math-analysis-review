@@ -27,3 +27,5 @@
   margin-top: 8px;
   font-size: .875rem;
 }
+
+@media(max-width:360px){#content{padding-inline:12px}.question,.question.pending{padding-inline:8px}.answer{padding-inline:8px}}

@@ -1,6 +1,240 @@
 (() => {
 const R=String.raw;
 const C='calculation', P='proof';
+const writeParts = (parts, explain) => parts.map(([reason, proof], index) =>
+  explain ? `（${index + 1}）${reason}\n${proof}` : `（${index + 1}）${proof}`
+).join('\n\n');
+const limitsExercise5 = [[
+  R`分子与分母都趋于零，可以在求导后直接代值。`,
+  R`分子、分母均趋于零，且 \(\cos x\) 在零点附近非零。故由洛必达法则，
+\[\begin{aligned}
+&\lim_{x\to0}\frac{e^x-1}{\sin x}\\
+&=\lim_{x\to0}\frac{e^x}{\cos x}=1.
+\end{aligned}\]`
+], [
+  R`求导时分母中的 \(3x\) 贡献因子 3，两个负号相消。`,
+  R`在 \(x\to\frac\pi6\) 时是零比零型，且 \(-3\sin3x\) 在该点附近非零。由洛必达法则，
+\[\begin{aligned}
+&\lim_{x\to\frac\pi6}\frac{1-2\sin x}{\cos3x}\\
+&=\lim_{x\to\frac\pi6}\frac{-2\cos x}{-3\sin3x}\\
+&=\frac{\sqrt3}{3}.
+\end{aligned}\]`
+], [
+  R`分子求导后含因子 \(x\)，可与正弦的基本极限配对。`,
+  R`在零点附近 \(1+x>0\)。两项都趋于零，分母导数 \(-\sin x\) 在充分小的去心邻域内非零。由洛必达法则，
+\[\begin{aligned}
+&\lim_{x\to0}\frac{\ln(1+x)-x}{\cos x-1}\\
+&=\lim_{x\to0}\frac{\frac1{1+x}-1}{-\sin x}\\
+&=\lim_{x\to0}\frac{1}{1+x}\frac{x}{\sin x}=1 .
+\end{aligned}\]`
+], [
+  R`求导后用 \(\sin^2x=(1-\cos x)(1+\cos x)\) 约去共同因子。`,
+  R`分子、分母均趋于零，且 \(1-\cos x>0\) 在零点的充分小去心邻域内成立。由洛必达法则，
+\[\begin{aligned}
+&\lim_{x\to0}\frac{\tan x-x}{x-\sin x}
+=\lim_{x\to0}\frac{\sec^2x-1}{1-\cos x}\\
+&=\lim_{x\to0}\frac{1+\cos x}{\cos^2 x}=2 .
+\end{aligned}\]`
+], [
+  R`正切和正割都有同一个分母 \(\cos x\)，先化去它即可同时处理两侧。`,
+  R`在 \(\frac\pi2\) 的充分小去心邻域内，\(\cos x\ne0\)，且 \(1+5\cos x\to1\)。于是
+\[\begin{aligned}
+&\frac{\tan x-6}{\sec x+5}\\
+&=\frac{\sin x-6\cos x}{1+5\cos x}\\
+&\longrightarrow 1\quad(x\to\tfrac\pi2).
+\end{aligned}\]`
+], [
+  R`两个倒数分别发散，通分后留下指数函数减去其常数项和一次项。`,
+  R`对充分小的 \(x\ne0\)，通分并分解为
+\[\begin{aligned}
+&\frac1x-\frac1{e^x-1}\\
+&=\frac{e^x-1-x}{x^2}\frac{x}{e^x-1}.
+\end{aligned}\]
+后一因子趋于 1。前一因子为零比零型，分母导数 \(2x\ne0\)。由洛必达法则，
+\[\begin{aligned}
+&\lim_{x\to0}\frac{e^x-1-x}{x^2}\\
+&=\lim_{x\to0}\frac{e^x-1}{2x}\\
+&=\frac12 .
+\end{aligned}\]
+故原极限为 \(\frac12\)。`
+], [
+  R`取对数后把 \(\ln\tan x\) 拆开，利用 \(x\ln x\to0\)。`,
+  R`对充分小的 \(x>0\)，令 \(y=(\tan x)^{\sin x}>0\)，则
+\[\begin{aligned}
+\ln y &=\sin x\ln\tan x\\
+&=\frac{\sin x}{x}(x\ln x)\\
+&\quad+\sin x\ln\!\left(\frac{\tan x}{x}\right).
+\end{aligned}\]
+这里 \(\frac{\sin x}{x}\to1,\ \frac{\tan x}{x}\to1\)，且
+\[\begin{aligned}
+&\lim_{x\to0^+}x\ln x\\
+&=\lim_{x\to0^+}\frac{\ln x}{\frac1x}\\
+&=\lim_{x\to0^+}(-x)=0
+\end{aligned}\]
+由洛必达法则得到，分母趋于 \(+\infty\)，导数 \(-x^{-2}\ne0\)。两项均趋于零，故 \(\ln y\to0\)，从而 \(y\to e^0=1\)。`
+], [
+  R`取对数后出现 \(\ln x\) 在 1 处的差商，注意 \(1-x\) 的符号。`,
+  R`对 1 附近的 \(x>0,\ x\ne1\)，令 \(y=x^{\frac1{1-x}}\)。取对数并用 \(\ln x\) 在 1 处的导数，
+\[\begin{aligned}
+&\ln y=-\frac{\ln x-\ln 1}{x-1}\longrightarrow-1\\
+&(x\to1).
+\end{aligned}\]
+故 \(y\to e^{-1}\)。`
+], [
+  R`将对数分子与 \(x^2\) 配对，还会剩下一个趋零的 \(x\)。`,
+  R`当 \(x\ne0\) 时 \(1+x^2>0\)，令 \(y=(1+x^2)^{\frac1x}\)。由对数的基本极限，
+\[\begin{aligned}
+\ln y&=x\frac{\ln(1+x^2)}{x^2}\\
+&\longrightarrow0\cdot1=0\quad(x\to0).
+\end{aligned}\]
+故 \(y\to1\)。`
+], [
+  R`提出 \(\frac{\sin x}{x}\) 后，只需求 \(x\ln x\) 的右极限。`,
+  R`当 \(x\to0^+\) 时，\(\ln x\to-\infty,\ \frac1x\to+\infty\)，分母导数 \(-x^{-2}\ne0\)。由洛必达法则，
+\[\begin{aligned}
+&\lim_{x\to0^+}\frac{\ln x}{\frac1x}\\
+&=\lim_{x\to0^+}(-x)=0.
+\end{aligned}\]
+于是
+\[\begin{aligned}
+&\lim_{x\to0^+}\sin x\ln x\\
+&=\lim_{x\to0^+}\frac{\sin x}{x}\,(x\ln x)=0.
+\end{aligned}\]`
+], [
+  R`通分后把平方差分解，主要计算 \(\sin x-x\) 与 \(x^3\) 的比。`,
+  R`当 \(x\ne0\) 充分接近 0 时，\(\sin x\ne0\)，于是
+\[\begin{aligned}
+&\frac1{x^2}-\frac1{\sin^2x}\\
+&=\frac{(\sin x-x)(\sin x+x)}{x^2\sin^2x}\\
+&=\frac{\sin x-x}{x^3}\frac{\sin x+x}{x}
+  \!\left(\!\frac{x}{\sin x}\!\right)^2 .
+\end{aligned}\]
+第一因子为零比零型，且 \(3x^2\ne0\)。用洛必达法则和半角公式，
+\[\begin{aligned}
+&\lim_{x\to0}\frac{\sin x-x}{x^3}
+=\lim_{x\to0}\frac{\cos x-1}{3x^2}\\
+&=-\frac16\lim_{x\to0}
+  \left(\frac{\sin(\tfrac x2)}{\tfrac x2}\right)^2=-\frac16 .
+\end{aligned}\]
+其余两因子分别趋于 2、1，故原极限为 \(-\frac13\)。`
+], [
+  R`对数只提取首阶增量，\(\tan x-x\) 的三阶量级用本节的洛必达法则求出。`,
+  R`当 \(x\ne0\) 充分接近 0 时，\(\frac{\tan x}{x}>0\)。令 \(u=\frac{\tan x}{x}-1\to0\)，并令 \(y=(1+u)^{\frac1{x^2}}\)。由对数的基本极限，
+\[\begin{aligned}
+&\ln y=\frac{\ln(1+u)}{u}\frac{\tan x-x}{x^3},\\
+&\frac{\ln(1+u)}u\to1 .
+\end{aligned}\]
+首因子在 \(u=0\) 可连续补为 1。后一因子为零比零型，且 \(3x^2\ne0\)，由洛必达法则，
+\[\begin{aligned}
+&\lim_{x\to0}\frac{\tan x-x}{x^3}\\
+&=\lim_{x\to0}\frac{\tan^2x}{3x^2}\\
+&=\frac13 .
+\end{aligned}\]
+故 \(\ln y\to\frac13\)，原极限为 \(e^{\frac13}\)。`
+]];
+const limitsExercise7 = [[
+  R`换到 \(t=0\) 后，分子和分母可分别用对数基本极限与半角公式处理。`,
+  R`令 \(t=x-1\to0\)，则 \(1-\sin(\frac{\pi x}{2})=1-\cos(\frac{\pi t}{2})\)。在 0 附近 \(\cos t>0\)，且
+\[\frac{\ln\cos t}{\cos t-1}\longrightarrow1 .\]
+由 \(1-\cos z=2\sin^2(\tfrac z2)\) 与 \(\frac{\sin z}z\to1\)，得 \(1-\cos z\sim\frac{z^2}{2}\)。因此
+\[\begin{aligned}
+&\lim_{t\to0}\frac{\ln\cos t}{1-\cos(\frac{\pi t}{2})}\\
+&=\lim_{t\to0}\frac{\cos t-1}{1-\cos(\frac{\pi t}{2})}\\
+&=-\frac{4}{\pi^2}.
+\end{aligned}\]`
+], [
+  R`用反正切余角关系取出一个 \(\frac1x\)，再比较对数和一次幂。`,
+  R`对 \(x>0\)，\(\frac\pi2-\arctan x=\arctan(\frac1x)\)。令 \(t=\frac1x\to0^+\)，则
+\[\begin{aligned}
+&(\pi-2\arctan x)\ln x\\
+&=2\frac{\arctan t}{t}\frac{\ln x}{x}.
+\end{aligned}\]
+因 \((\arctan)'(0)=1\)，第一商趋于 1。在 \(+\infty\) 处，\(\ln x\) 与 \(x\) 均趋于 \(+\infty\)，分母导数为 1。由洛必达法则，
+\[\begin{aligned}
+&\lim_{x\to+\infty}\frac{\ln x}{x}\\
+&=\lim_{x\to+\infty}\frac1x=0.
+\end{aligned}\]
+故原极限为 0。`
+], [
+  R`对数把变化的指数拉到乘号外，再用正弦的基本极限。`,
+  R`设 \(y=x^{\sin x}>0\)（\(x>0\)）。当 \(x\to0^+\) 时，\(\ln x\to-\infty,\ \frac1x\to+\infty\)，分母导数 \(-x^{-2}\ne0\)。由洛必达法则，
+\[\begin{aligned}
+&\lim_{x\to0^+}x\ln x\\
+&=\lim_{x\to0^+}\frac{\ln x}{\frac1x}\\
+&=\lim_{x\to0^+}(-x)=0.
+\end{aligned}\]
+于是
+\[\ln y=\frac{\sin x}{x}\,(x\ln x)\longrightarrow0,\]
+故 \(y\to1\)。`
+], [
+  R`把 \(\tan x\) 当成一个趋于 1 的变量，二倍角公式给出可约的因子 \(u-1\)。`,
+  R`令 \(u=\tan x\)。当 \(x\to\frac\pi4\) 且 \(x\ne\frac\pi4\) 时，\(u>0,\ u\ne1,\ u\to1\)。设 \(y=(\tan x)^{\tan2x}\)，由二倍角公式，
+\[\begin{aligned}
+&\ln y
+=\frac{2u\ln u}{1-u^2}\\
+&=-\frac{2u}{1+u}\frac{\ln u-\ln1}{u-1}
+\longrightarrow-1 .
+\end{aligned}\]
+故 \(y\to e^{-1}\)。`
+], [
+  R`先把真数中的幂化成对数外的因子，再通分。求导后分子中的常数项正好抵消。`,
+  R`在零点附近 \(1+x>0\)。当 \(x\ne0\) 时，
+\[\begin{aligned}
+&\frac{\ln((1+x)^{1+x})}{x^2}-\frac1x\\
+&=\frac{(1+x)\ln(1+x)-x}{x^2}.
+\end{aligned}\]
+这是零比零型，且 \(2x\ne0\)。由洛必达法则，
+\[\begin{aligned}
+&\lim_{x\to0}\frac{(1+x)\ln(1+x)-x}{x^2}\\
+&=\lim_{x\to0}\frac{\ln(1+x)}{2x}\\
+&=\frac12.
+\end{aligned}\]`
+], [
+  R`通分后的分母可用正弦基本极限化为 \(x^2\)，而分子的导数含有 \(x\sin x\)。`,
+  R`在充分小的去心邻域内有 \(\sin x\ne0\)，通分得
+\[\begin{aligned}
+&\cot x-\frac1x\\
+&=\frac{x\cos x-\sin x}{x^2}\frac{x}{\sin x}.
+\end{aligned}\]
+后一因子趋于 1。前一因子为零比零型，分母导数 \(2x\ne0\)。由洛必达法则，
+\[\begin{aligned}
+&\lim_{x\to0}\frac{x\cos x-\sin x}{x^2}\\
+&=\lim_{x\to0}\frac{-x\sin x}{2x}=0 .
+\end{aligned}\]
+故原极限为 0。`
+], [
+  R`先求指数与 1 的差的量级，再用指数的基本极限把这个量级转回原式。`,
+  R`令 \(u=\frac{\ln(1+x)}x-1\to0\)，其中 \(0<|x|<\frac12\)。有
+\[\frac ux=\frac{\ln(1+x)-x}{x^2}.\]
+这是零比零型，分母导数 \(2x\ne0\)。由洛必达法则，
+\[\begin{aligned}
+&\lim_{x\to0}\frac ux\\
+&=\lim_{x\to0}\frac{\frac1{1+x}-1}{2x}\\
+&=\lim_{x\to0}\frac{-1}{2(1+x)}\\
+&=-\frac12.
+\end{aligned}\]
+故充分靠近 0 时 \(u\ne0\)，且
+\[\begin{aligned}
+&\frac{(1+x)^{\frac1x}-e}{x}\\
+&=e\,\frac{e^u-1}{u}\frac ux\\
+&\longrightarrow-\frac e2 .
+\end{aligned}\]`
+], [
+  R`余角关系把底数变成 \(\arctan(\frac1x)\)，取对数后把趋零的因素 \(\frac1x\) 单独提出。`,
+  R`对 \(x>1\)，令 \(t=\frac1x\)，则底数为 \(\arctan t>0\)。设原幂为 \(y\)。由反正切在零点的导数，
+\[\begin{aligned}
+&\frac{\arctan t}{t}\longrightarrow1\\
+&(t\to0^+).
+\end{aligned}\]
+所以
+\[\begin{aligned}
+&\ln y
+=\frac{\ln t+\ln(\frac{\arctan t}{t})}{\ln x}\\
+&=-1+\frac{\ln(\frac{\arctan t}{t})}{\ln x}
+\longrightarrow-1 .
+\end{aligned}\]
+故 \(y\to e^{-1}\)。`
+]];
 window.addChapterSixQuestions('2','example',[
 [123,0,P,'选对数作为柯西的辅助函数',R`若 \(0<a<b\)，\(f\) 闭段连续且内部可导，证某 \(\xi\in(a,b)\) 使 \(f(b)-f(a)=\xi f'(\xi)\ln\frac ba\)。`,R`取 \(g=\ln x\)，连续、内部可导且 \(g'=\frac1x>0\)。柯西公式给 \(\frac{f(b)-f(a)}{\ln b-\ln a}=\xi f'(\xi)\)，乘回分母即得。`,'用柯西定理，配函数 ln x。','乘在导数前的 x 提示配对函数的导数为其倒数。',R`若改求 \(f(b)-f(a)=(e^b-e^a)e^{-\xi}f'(\xi)\)，应怎么配函数？`,R`取 \(g=e^x\)，导数非零且 \(g(b)\ne g(a)\)，直接使用柯西。`],
 [123,0,P,'柯西定理给一致连续的估计',R`若 \(f\) 在 \((0,1]\) 可导且 \(\lim_{x\to0^+}\sqrt x f'(x)=A\)，证明 \(f\) 一致连续。`,R`取 \(0<d<1\) 使 \(|\sqrt t f'(t)|\le M\) 于 \((0,d]\)。对 \(x,y\in(0,d]\) 的闭段使用柯西，配 \(g(t)=\sqrt t\)，得 \(|f(x)-f(y)|\le2M|\sqrt x-\sqrt y|\le2M\sqrt{|x-y|}\)。而 \(f\) 在 \([d,1]\) 连续而一致连续。两段交界为 \(d\)，跨段近点的增量经 \(d\) 分成两段，各用半个误差，即得全段一致连续。`,'分别控制 (0,d] 与 [d,1]，跨段用共同点 d 和三角不等式。','配根号使导数比有界。',R`若 \(0<r<1\)，且 \(x^{1-r}f'(x)\) 在近 \(0^+\) 处有界，怎样选择辅助函数？`,R`选 \(g=x^r\)，导数比为 \(\frac1r x^{1-r}f'(x)\)。得到固定倍数的幂函数增量界；幂函数连续延拓到 0 后一致连续，再与远段拼接。`],
@@ -20,32 +254,40 @@ window.addChapterSixQuestions('2','example',[
 ]);
 window.addChapterSixQuestions('2','exercise',[
 [129,0,'judgement','区分柯西定理等式和商式',R`对 \(f=x^2,\ g=x^3\) 在 \([-1,1]\) 上，能否用柯西中值定理得到相应的商式？`,R`不能。两导数在 0 同时为零，违反教材商式条件。实际商的左端为 0，而任意 \(\xi\ne0\) 的导数商为 \(\frac{2}{3\xi}\ne0\)。交叉相乘的无除法结论仍成立，它在 \(\xi=0\) 给出 \(0=0\)。`,'','区分定理的版本和真正写出分式的条件。',R`判断：若 \(f,g\) 闭段连续、内部可导，则即便导数可能同为 0，仍总有点使 \((g(b)-g(a))f'=(f(b)-f(a))g'\)。`,R`正确。以两端增量作常系数，令 \(H=(g(b)-g(a))f-(f(b)-f(a))g\)，两端差为 0，罗尔给 \(H'=0\)。`,'205'],
-[129,0,P,'无需除法的柯西等式',R`若 \(f\) 闭段连续、内部可导，证明某 \(\xi\in(a,b)\) 满足 \(2\xi[f(b)-f(a)]=(b^2-a^2)f'(\xi)\)。`,R`对 \(H=(b^2-a^2)f-[f(b)-f(a)]x^2\)，有 \(H(a)=H(b)\)。罗尔定理给目标。即使 \(a=-b\) 也成立，没有除以 \(b^2-a^2\)。`,'构造 f 与平方的线性组合，使端点相等，直接用罗尔。','看到交叉乘积时不用强行改成商。',R`若把 \(x^2\) 换成 \(\cos x\)，写出始终有效的等式。`,R`同理对 \(H=(\cos b-\cos a)f-[f(b)-f(a)]\cos x\)，得 \((\cos b-\cos a)f'(\xi)=-(f(b)-f(a))\sin\xi\)。`,'205'],
+[129,0,P,'无需除法的柯西等式',R`若 \(f\) 闭段连续、内部可导，证明某 \(\xi\in(a,b)\) 满足 \(2\xi[f(b)-f(a)]=(b^2-a^2)f'(\xi)\)。`,R`把等式两边的端点增量记作 \(A=f(b)-f(a)\)、\(B=b^2-a^2\)。所求等式等价于 \(Bf'(\xi)-2A\xi=0\)，于是取
+\[\begin{aligned}
+H(x)&=B[f(x)-f(a)]\\
+&\quad-A(x^2-a^2).
+\end{aligned}\]
+由题设与多项式的可导性，\(H\) 在 \([a,b]\) 连续、在 \((a,b)\) 可导，并且
+\[\begin{aligned}
+&H(a)=0,\\
+&H(b)=BA-AB=0.
+\end{aligned}\]
+由罗尔定理，存在 \(\xi\in(a,b)\) 满足
+\[0=H'(\xi)=Bf'(\xi)-2A\xi.\]
+代回 \(A,B\) 即得所求等式。若 \(B=0\)，由于 \(a<b\)，此时 \(a=-b\) 且 \(0\in(a,b)\)，取 \(\xi=0\) 即可。`,R`令 \(A=f(b)-f(a)\)、\(B=b^2-a^2\)，并设
+\[\begin{aligned}
+H(x)&=B[f(x)-f(a)]\\
+&\quad-A(x^2-a^2).
+\end{aligned}\]
+则 \(H\) 在 \([a,b]\) 连续、在 \((a,b)\) 可导，且 \(H(a)=0,\ H(b)=BA-AB=0\)。由罗尔定理，存在 \(\xi\in(a,b)\)，使
+\[\begin{aligned}
+&0=Bf'(\xi)-2A\xi,\\
+&2\xi[f(b)-f(a)]\\
+&\quad=(b^2-a^2)f'(\xi).
+\end{aligned}\]
+当 \(b^2=a^2\) 时，也可直接取 \(\xi=0\in(a,b)\)。`,'看到交叉乘积时先把它写成某个辅助函数的导数，再验证端点等值。',R`若把 \(x^2\) 换成 \(\cos x\)，写出始终有效的等式。`,R`令 \(A=f(b)-f(a)\)，\(B=\cos b-\cos a\)，取 \(H(x)=B[f(x)-f(a)]-A(\cos x-\cos a)\)。\(H\) 在闭区间连续、开区间可导，且 \(H(a)=H(b)=0\)。罗尔定理给出某 \(\xi\in(a,b)\)，使 \(0=H'(\xi)=Bf'(\xi)+A\sin\xi\)。所以
+\[(\cos b-\cos a)f'(\xi)=-[f(b)-f(a)]\sin\xi.\]`,'205'],
 [129,0,P,'二阶对称差商极限',R`若 \(f\) 在 \(a\) 处具有连续的二阶导，证明 \(\lim_{h\to0}\frac{f(a+h)+f(a-h)-2f(a)}{h^2}=f''(a)\)。`,R`分子与分母在 \(h=0\) 都为零；可洛必达为 \(\frac{f'(a+h)-f'(a-h)}{2h}\)。拆成 \(f'\) 的左右差商平均，二者均趋于 \(f''(a)\)。只用 \(f''(a)\) 存在及所需去心导数，不必直接求第二次洛必达。`,'一次洛必达后，拆成两个普通差商取平均。','先消掉一阶项，极限才能识别成二阶导数。',R`设 \(f\) 二阶可导，求 \(\lim_{h\to0}\frac{f(a+2h)-2f(a+h)+f(a)}{h^2}\)。`,R`洛必达得 \(\frac{f'(a+2h)-f'(a+h)}h\)，加减 \(f'(a)\) 后两项分别趋于 \(2f''(a)\) 和 \(-f''(a)\)，故极限为 \(f''(a)\)。`,'205'],
 [129,0,P,'三角增量的导数比',R`若 \(0<\alpha<\beta<\frac\pi2\)，证明存在 \(\theta\in(\alpha,\beta)\) 使 \(\frac{\sin\alpha-\sin\beta}{\cos\beta-\cos\alpha}=\cot\theta\)。`,R`对 \(\sin,\cos\) 用柯西，\(-\sin x\) 在闭段非零，且余弦端点值不等。将柯西等式左侧分子换序后，右侧负号消掉，得到 \(\cot\theta\)。也可用和差化积直接取两角中点。`,'对正弦、余弦用柯西，注意分子倒序带来的负号。','先按同序端点再处理负号。',R`用和差化积指出本题中值点能否取 \(\frac{\alpha+\beta}{2}\)。`,R`分子分母各提出 \(-2\sin(\frac{\beta-\alpha}2)\)，约去后就是中点的余切，所以能。`,'205'],
 [129,12,C,'十二种不定式变形',R`求极限：
 (1) \(x\to0,\ \frac{e^x-1}{\sin x}\)；(2) \(x\to\frac\pi6,\ \frac{1-2\sin x}{\cos3x}\)；(3) \(x\to0,\ \frac{\ln(1+x)-x}{\cos x-1}\)；(4) \(x\to0,\ \frac{\tan x-x}{x-\sin x}\)；(5) \(x\to\frac\pi2,\ \frac{\tan x-6}{\sec x+5}\)；(6) \(x\to0,\ \frac1x-\frac1{e^x-1}\)。
-(7) \(x\to0^+,\ (\tan x)^{\sin x}\)；(8) \(x\to1,\ x^{\frac1{1-x}}\)；(9) \(x\to0,\ (1+x^2)^{\frac1x}\)；(10) \(x\to0^+,\ \sin x\ln x\)；(11) \(x\to0,\ \frac1{x^2}-\frac1{\sin^2x}\)；(12) \(x\to0,\ (\frac{\tan x}x)^{\frac1{x^2}}\)。`,R`(1) 洛必达得 1；(2) 导数比为 \(\frac{2\cos x}{3\sin3x}\)，得 \(\frac{\sqrt3}{3}\)。
-(3) 一次洛必达后为 \(\frac{x}{(1+x)\sin x}\to1\)。
-(4) 求导商为 \(\frac{\tan^2 x}{1-\cos x}=\frac{1+\cos x}{\cos^2x}\to2\)。
-(5) 同乘去心处非零的 \(\cos x\)，得 \(\frac{\sin x-6\cos x}{1+5\cos x}\to1\)，两侧一致。
-(6) 通分为 \(\frac{e^x-1-x}{x(e^x-1)}\)，分母与 \(x^2\) 等价。两次洛必达得 \(\frac12\)。
-(7) 对数为 \(\sin x\ln\tan x\)，拆成 \(\sin x\ln x+\sin x\ln(\frac{\tan x}x)\)，二者趋零，所以为 1。
-(8) 对数 \(\frac{\ln x}{1-x}\to-1\)，所以为 \(e^{-1}\)。(9) 对数 \(\frac{\ln(1+x^2)}x\to0\)，所以为 1。
-(10) 写成 \(\frac{\sin x}x x\ln x\to0\)。
-(11) 通分并拆成 \(\frac{\sin x+x}{x}\frac{\sin x-x}{x^3}\frac{x^2}{\sin^2 x}\)。中项由洛必达及半角公式得 \(-\frac16\)，另两因子分别趋 2、1，所以得 \(-\frac13\)。
-(12) 取对数，用 \(\ln(1+u)\sim u\) 化为 \(\frac{\tan x-x}{x^3}\)。一次洛必达得到 \(\frac{\tan^2 x}{3x^2}\to\frac13\)，故为 \(e^{\frac13}\)。各式只在合法的单侧或充分小去心邻域计算。`,R`结果依次为 \(1,\frac{\sqrt3}{3},1,2,1,\frac12,1,e^{-1},1,0,-\frac13,e^{\frac13}\)。差式先通分，幂式先取对数，非不定式直接代值。`,'第 (5) 问先三角化简；第 (11)(12) 问关键是三阶小量。',R`求 \(\lim_{x\to0}\left(\frac{\sin x}x\right)^{\frac1{x^2}}\)。`,R`对数与 \(\frac{\sin x-x}{x^3}\) 同极限。一次洛必达给 \(\frac{\cos x-1}{3x^2}\to-\frac16\)，故得 \(e^{-\frac16}\)。`,'206–207'],
+(7) \(x\to0^+,\ (\tan x)^{\sin x}\)；(8) \(x\to1,\ x^{\frac1{1-x}}\)；(9) \(x\to0,\ (1+x^2)^{\frac1x}\)；(10) \(x\to0^+,\ \sin x\ln x\)；(11) \(x\to0,\ \frac1{x^2}-\frac1{\sin^2x}\)；(12) \(x\to0,\ (\frac{\tan x}x)^{\frac1{x^2}}\)。`,writeParts(limitsExercise5, true),writeParts(limitsExercise5, false),'第 (5) 问先三角化简；第 (11)(12) 问关键是三阶小量。',R`求 \(\lim_{x\to0}\left(\frac{\sin x}x\right)^{\frac1{x^2}}\)。`,R`对数与 \(\frac{\sin x-x}{x^3}\) 同极限。一次洛必达给 \(\frac{\cos x-1}{3x^2}\to-\frac16\)，故得 \(e^{-\frac16}\)。`,'206–207'],
 [129,0,P,'同一个参数的对称二阶导',R`若 \(f\) 在 \(a\) 的邻域二阶可导，证充分小的 \(h\ne0\) 存在 \(0<\theta<1\)，使 \(\frac{f(a+h)+f(a-h)-2f(a)}{h^2}=\frac{f''(a+\theta h)+f''(a-\theta h)}2\)。`,R`不妨 \(h>0\)（左、右关于 \(h\) 偶对称）。设 \(F(t)=f(a+t)+f(a-t)-2f(a)\)，\(F(0)=F'(0)=0\)。对 \(F,t^2\) 在 \([0,h]\) 用柯西得比值 \(\frac{F'(u)}{2u}\)，\(0<u<h\)。在 \([0,u]\) 对 \(F'\) 用拉格朗日，得到 \(\frac{F''(v)}2\)，\(0<v<u\)。取 \(\theta=\frac vh\)，展开 \(F''\) 即得。`,'柯西先把 F(h) 除以 h²改成 F′(u) 除以 2u，再对 F′ 用拉格朗日得到同一个 v。','同时出现的正负参数是对称函数的一个中值点。',R`设 \(f\) 在 \(a\) 的邻域二阶可导，且只知去心邻域上 \(|f''|\le M\)。对称差商有什么界？`,R`在上述可应用定理的二阶可导邻域，所得两项的绝对值均不超过 \(M\)，故对称差商绝对值不超过 \(M\)。`,'207'],
 [130,8,C,'复合、变指数与误差商',R`求极限：
 (1) \(x\to1,\ \frac{\ln\cos(x-1)}{1-\sin(\frac{\pi x}{2})}\)；(2) \(x\to+\infty,\ (\pi-2\arctan x)\ln x\)；(3) \(x\to0^+,\ x^{\sin x}\)；(4) \(x\to\frac\pi4,\ (\tan x)^{\tan2x}\)。
-(5) \(x\to0,\ \frac{\ln((1+x)^{1+x})}{x^2}-\frac1x\)；(6) \(x\to0,\ \cot x-\frac1x\)；(7) \(x\to0,\ \frac{(1+x)^{\frac1x}-e}{x}\)；(8) \(x\to+\infty,\ (\frac\pi2-\arctan x)^{\frac1{\ln x}}\)。`,R`(1) \(t=x-1\)，分母是 \(1-\cos(\frac{\pi t}2)\)，分子与 \(\cos t-1\) 等价，得 \(-\frac4{\pi^2}\)。
-(2) 正 \(x\) 时 \(\pi-2\arctan x=2\arctan(\frac1x)\sim\frac2x\)，故结果 0。
-(3) 对数 \(\sin x\ln x\to0\)，故为 1。
-(4) \(t=x-\frac\pi4\)，\(\tan2x=-\cot2t\sim-\frac1{2t}\)；\(\ln\tan x\sim 2t\) 由在 \(\frac\pi4\) 的导数得到，对数极限 \(-1\)，故 \(e^{-1}\)。
-(5) 通分后分子 \((1+x)\ln(1+x)-x\)，求导为 \(\ln(1+x)\)，洛必达得 \(\frac12\)。
-(6) 通分得 \(\frac{x\cos x-\sin x}{x\sin x}\)，分母与 \(x^2\) 等价。对该等价分母用洛必达一次得 \(-\frac12\sin x\to0\)。
-(7) 令 \(u=\frac{\ln(1+x)}x-1\to0\)，先算 \(\frac ux=\frac{\ln(1+x)-x}{x^2}\to-\frac12\)。原式 \(e\frac{e^u-1}{u}\frac ux\to-\frac e2\)。
-(8) 底数是 \(\arctan(\frac1x)\sim\frac1x>0\)，取对数后除以 \(\ln x\to+\infty\)，得 \(-1\)，故为 \(e^{-1}\)。`,R`依次得 \(-\frac4{\pi^2},0,1,e^{-1},\frac12,0,-\frac e2,e^{-1}\)。近 \(\frac\pi4\) 先换增量，正无穷处优先用反正切余角关系。`,'第 (5) 问的指数在对数符号内；第 (7) 问先提取指数增量。',R`求 \(\lim_{x\to0}\frac{(1+2x)^{\frac1x}-e^2}{x}\)。`,R`令 \(u=\frac{\ln(1+2x)}x-2\to0\)。一次洛必达给 \(\frac ux\to-2\)，故利用 \(\frac{e^u-1}{u}\to1\)，结果为 \(-2e^2\)。`,'207–208'],
+(5) \(x\to0,\ \frac{\ln((1+x)^{1+x})}{x^2}-\frac1x\)；(6) \(x\to0,\ \cot x-\frac1x\)；(7) \(x\to0,\ \frac{(1+x)^{\frac1x}-e}{x}\)；(8) \(x\to+\infty,\ (\frac\pi2-\arctan x)^{\frac1{\ln x}}\)。`,writeParts(limitsExercise7, true),writeParts(limitsExercise7, false),'第 (5) 问的指数在对数符号内；第 (7) 问先提取指数增量。',R`求 \(\lim_{x\to0}\frac{(1+2x)^{\frac1x}-e^2}{x}\)。`,R`令 \(u=\frac{\ln(1+2x)}x-2\to0\)。一次洛必达给 \(\frac ux\to-2\)，故利用 \(\frac{e^u-1}{u}\to1\)，结果为 \(-2e^2\)。`,'207–208'],
 [130,0,P,'导数给指数的量级',R`若 \(f(0)=0,\ f'\) 在原点某邻域连续且 \(f'(0)\ne0\)，证 \(\lim_{x\to0^+}x^{f(x)}=1\)。`,R`对数为 \(f(x)\ln x=\frac{f(x)-f(0)}x\,x\ln x\to f'(0)\cdot0=0\)。只用在原点可导即可。`,'对数拆成一个差商乘达到零的 x ln x。','底数 x 为正才在实数内取对数。',R`若 \(f(x)\ln x\to c\)，求 \(x^{f(x)}\) 的右极限。`,R`指数函数连续，极限为 \(e^c\)，不要求 \(f'\) 存在。`,'209'],
 [130,0,P,'用倒数换元得到无穷处洛必达',R`证明 \(x\to+\infty\) 时零比零型的洛必达法则。`,R`取 \(t=\frac1x\to0^+\)，令 \(F(t)=f(\frac1t),G(t)=g(\frac1t)\)。有 \(F,G\to0\)，且 \(G'\ne0\)，两导数同乘 \(-\frac1{t^2}\)，商为 \(\frac{f'(\frac1t)}{g'(\frac1t)}\) 并趋于题设极限。使用有限点右侧的洛必达再换回。`,'倒数换元保留零比零形式，两条链式因子约去，套用 0 右侧版本。','检验变换的单侧方向。',R`若趋近方向改为负无穷，该怎样换元？`,R`同取 \(t=\frac1x\)，此时 \(t\to0^-\)；使用有限点左极限版本，链式因子仍约去。`,'209'],
 [130,0,P,'无穷端加闭段控制有界性',R`证明 \(x^3e^{-x^2}\) 在实轴有界。`,R`正无穷端改成 \(\frac{x^3}{e^{x^2}}\)，令 \(t=x^2\)，连续两次洛必达得 \(\frac{t^{\frac32}}{e^t}\to0\)。负无穷端用奇性也趋 0。有限的剩余闭段上由连续性有界。`,'两端趋零，中间闭段连续有界。','控制无穷端之后还要检查剩下的整个闭区间。',R`证明 \(x^{2m}e^{-x^2}\) 有界，其中 \(m\) 为非负整数。`,R`以 \(t=x^2\ge0\) 化为 \(t^m e^{-t}\)，无穷端由反复洛必达趋零，闭段连续。`,'209'],
