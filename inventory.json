@@ -10581,7 +10581,7 @@
           "solution": "已复核主解",
           "review": "已核对题面、主解推导及对照资料",
           "site_note": "逐题记录见 data/chapter-6-second-review.md；历史题库和本章练习的跨章语义去重仍待继续。",
-          "answer_match_type": "changed",
+          "answer_match_type": "exact",
           "answer_section": "6.total",
           "answer_question_number": 7,
           "answer_printed_pages": [
@@ -10592,7 +10592,7 @@
             120,
             120
           ],
-          "reference_note": "旧资料第（1）问对数的分母内是 1−x，第六版为其倒数，故答案从 e 改为 1/e。第（2）、（3）问题面对应。"
+          "reference_note": "第（1）问按第六版印刷 154 页（PDF 167 页），指数是 1 除以 ln(1−x)。站内旧转录误加倒数，现已更正。三问题面与资料对应。"
         },
         {
           "id": "6.total:exercise:8",
