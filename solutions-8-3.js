@@ -42,8 +42,15 @@ I&=\int\tfrac{\mathrm dx}{Q}
 \[
 I=\tfrac{x-3}{2Q}+\tfrac32\arctan(x-1)+C.
 \]`,
-      m`求 \(\int\frac{x^2+4}{(x^2+4)^2}\,\mathrm dx\) 并再求 \(\int\frac{x^2+2}{(x^2+4)^2}\,\mathrm dx\)，比较两式差值。`,
-      m`第一式化为 \(\int\frac{\mathrm dx}{x^2+4}=\frac12\arctan(\frac x2)+C\)。第二式比第一式少 \(2\int\frac{\mathrm dx}{(x^2+4)^2}\)。由 §8.2 例 9 得第二式为 \(\frac38\arctan(\frac x2)-\frac{x}{4(x^2+4)}+C\)，两式均在全轴有定义。`],
+      m`求 \(\int\frac{3x^2+2x+5}{(x^2+4)^2}\,\mathrm dx\)，分别积分拆出的三个部分。`,
+      m`令 \(Q=x^2+4>0\)，把分子写成 \(3Q+Q'-7\)。所求在全轴化为
+\[
+\begin{aligned}
+I&=3\int\tfrac{\mathrm dx}{Q}+\int\tfrac{Q'}{Q^2}\,\mathrm dx\\
+&\quad-7\int\tfrac{\mathrm dx}{Q^2}.
+\end{aligned}
+\]
+前两项分别为 \(\tfrac32\arctan(\tfrac x2)\)、\(-\tfrac1Q\)。按本章平方分母公式，第三项为 \(-\tfrac7{16}\arctan(\tfrac x2)-\tfrac{7x}{8Q}\)。合并得 \(\tfrac{17}{16}\arctan(\tfrac x2)-\tfrac{8+7x}{8Q}+C\)。`],
     [186,C,'半角正切把三角有理式化为有理式',
       m`求 \(\int\frac{1+\sin x}{\sin x(1+\cos x)}\,\mathrm dx\)。`,
       '取半角正切，原式在整数倍圆周率处已无定义，正切换元无需跨越这些点。',
@@ -138,8 +145,14 @@ I=\int\tfrac{2\,\mathrm dt}{(2+\sigma)+(2-\sigma)t^2}.
 \tfrac2{\sqrt3}\arctan(\tfrac{S-x}{\sqrt3})+C.
 \]
 两个公式的导数在每支上均等于原式，彼此只差一个常数。`,
-      m`以欧拉换元 \(t=\sqrt{x^2+4}-x\) 求 \(\int\frac{\mathrm dx}{\sqrt{x^2+4}}\)。`,
-      m`对全实轴，\(t>0\) 且 \(t'=\frac{x}{\sqrt{x^2+4}}-1=-\frac t{\sqrt{x^2+4}}\)，故原积分为 \(-\ln t+C\)。用 \(t(\sqrt{x^2+4}+x)=4\)，可写成 \(\ln(\sqrt{x^2+4}+x)+C\)。`],
+      m`用欧拉换元 \(t=\sqrt{x^2+4}-x\) 求 \(\int\frac{x}{x+\sqrt{x^2+4}}\,\mathrm dx\)。`,
+      m`设 \(S=\sqrt{x^2+4}>|x|\)，故被积式在全轴有定义。由 \(t=S-x>0\) 和 \(t(S+x)=4\)，得到 \(x=\tfrac2t-\tfrac t2\)，\(S+x=\tfrac4t\)，以及 \(\mathrm dx=(-\tfrac2{t^2}-\tfrac12)\mathrm dt\)。于是
+\[\begin{aligned}
+&I=\int(\tfrac12-\tfrac{t^2}8)(-\tfrac2{t^2}-\tfrac12)\,\mathrm dt\\
+&=\int(-\tfrac1{t^2}+\tfrac{t^2}{16})\,\mathrm dt\\
+&=\tfrac1t+\tfrac{t^3}{48}+C .
+\end{aligned}\]
+回代 \(t=S-x\) 即可。`],
   ];
   window.addTextbookQuestions('8.3','example',examples);
 

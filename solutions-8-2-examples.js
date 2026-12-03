@@ -127,8 +127,12 @@ F(x)&=\tfrac{a^2}{2}\arcsin(\tfrac xa)\\
 积分变成 \(\int\sec t\,\mathrm dt=\ln(\sec t+\tan t)+C\)。回代后为 \(\ln(x+\sqrt{x^2-a^2})+C\)，吸收了常数 \(-\ln a\)。
 
 当 \(x<-a\) 时，令 \(y=-x>a\)，积分变成 \(-\int\frac{\mathrm dy}{\sqrt{y^2-a^2}}\)，于是为 \(-\ln(-x+\sqrt{x^2-a^2})+C\)。记 \(S=\sqrt{x^2-a^2}\)，有 \((-x+S)(-x-S)=a^2\)，且二因子均正。因此负支也可写为 \(\ln|x+S|+C\)。两支上的常数独立。`,
-      m`求 \(\int\frac{\mathrm dx}{\sqrt{(x-3)^2-4}}\)，并给出全部实定义区间。`,
-      m`令 \(u=x-3\)，则 \(|u|>2\)，即 \(x<1\) 或 \(x>5\)。取 \(F(x)=\ln|u+\sqrt{u^2-4}|\)。在这两个区间内，对数真数非零，令 \(S=\sqrt{u^2-4}\)，求导得 \(\frac{1+\frac uS}{u+S}=\frac1S\)。故积分为 \(F(x)+C\)，每支常数独立。`),
+      m`求 \(\int\frac{x}{\sqrt{(x-1)^2-4}}\,\mathrm dx\)，并给出实定义区间。`,
+      m`令 \(u=x-1,\ S=\sqrt{u^2-4}>0\)。因此 \(x<-1\) 或 \(x>3\)。因为 \(x=u+1\)，所求分成
+\[
+I=\int\tfrac{u}{S}\,\mathrm du+\int\tfrac{\mathrm du}{S}.
+\]
+第一项为 \(S\)。第二项为 \(\ln|u+S|\)，因 \((u+S)'=\tfrac{u+S}S\) 且 \(u+S\ne0\)。所以 \(I=S+\ln|u+S|+C\)，回代 \(u=x-1\)，两支取各自的常数。`),
     question(177,'正切换元降低平方分母',
       m`求 \(\int\frac{\mathrm dx}{(x^2+a^2)^2}\)，其中 \(a>0\)。`,
       '令 x 为 a 倍正切，微分可约掉分母中的一组正割平方。',
@@ -159,8 +163,15 @@ F(x)&=\tfrac{a^2}{2}\arcsin(\tfrac xa)\\
 \end{aligned}\]
 
 第二法取 \(x=\sigma\sec t,\ 0<t<\frac\pi2\)。则 \(\sqrt{x^2-1}=\tan t>0\)，\(\mathrm dx=\sigma\sec t\tan t\,\mathrm dt\)。积分为 \(\sigma\int\cos t\,\mathrm dt=\sigma\sin t+C\)。回代时 \(\sin t=\frac{\sqrt{x^2-1}}{|x|}\)，也得前式。`,
-      m`求 \(\int\frac{\mathrm dx}{x^2\sqrt{x^2-4}}\)。`,
-      m`在两支 \(|x|>2\) 分别取 \(\sigma=\operatorname{sgn}x,\ x=2\sigma\sec t,\ 0<t<\frac\pi2\)。积分为 \(\frac{\sigma}{4}\int\cos t\,\mathrm dt=\frac{\sigma}{4}\sin t+C=\frac{\sqrt{x^2-4}}{4x}+C\)。`,
+      m`求 \(\int\frac{\sqrt{x^2-4}}{x^3}\,\mathrm dx\)，处理正、负两支。`,
+      m`对 \(|x|>2\)，令 \(\sigma=\operatorname{sgn}x\)，取 \(x=2\sigma\sec t\)，\(0<t<\tfrac\pi2\)。于是 \(\sqrt{x^2-4}=2\tan t\)，而 \(\mathrm dx=2\sigma\sec t\tan t\,\mathrm dt\)。代入后两个 \(\sigma\) 抵消，得到
+\[
+\begin{aligned}
+I&=\tfrac12\int\sin^2t\,\mathrm dt\\
+&=\tfrac t4-\tfrac{\sin2t}8+C.
+\end{aligned}
+\]
+回代 \(t=\arccos(\tfrac2{|x|})\)。结果在两支都可求导核验，各支常数独立。\(x=\pm2\) 属于原定义域，可连续延拓到相应端点。因内点导数趋于 0，在端点至邻点的区间用中值定理可知内侧导数为 0。`,
       {description:'按第六版两种换元法推导。根式提出 |x| 后，补齐书上未展开的负半支。'}),
     question(178,'分部积分消掉一次因子',
       m`求 \(\int x\cos x\,\mathrm dx\)。`,
