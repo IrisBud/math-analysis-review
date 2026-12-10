@@ -302,10 +302,10 @@ Object.assign(window.REVIEW_SOLUTIONS['3.2:exercise:10'], {
 
 Object.assign(window.REVIEW_SOLUTIONS['3.3:example:1'], {
   variantDeferred: false,
-  variantSource: '改编自陈纪修第三版上册 §3.1 习题 6(3)，印刷第 73 页（PDF 第 92 页）。原题讨论正无穷处的幂与振荡因子；这里改为在 0 附近讨论，并用绝对值保证任意实参数下的定义域。',
+  variantSource: '改编参考陈纪修第三版上册 §3.1 习题 6(3)，印刷第 73 页（PDF 第 92 页）。原题为 x→+∞ 时的 x^α sin(1/x)，正弦自变量趋于 0；本题改为 x→0 时的 |x|^α sin(1/x)，使正弦快速振荡，并用绝对值保证任意实参数下有定义。两题虽共用幂与正弦因子，极限行为和临界指数不同。',
   variant: '设 \\(\\alpha\\in\\mathbb R\\)。讨论 \\(\\displaystyle\\lim_{x\\to0}|x|^\\alpha\\sin\\frac1x\\) 是否存在；存在时求其值。',
-  variantSolution: '若 \\(\\alpha>0\\)，则对 \\(x\\ne0\\) 有\n\\[\n\\left||x|^\\alpha\\sin\\frac1x\\right|\\le |x|^\\alpha\\longrightarrow0,\n\\]\n由迫敛性极限为 0。\n\n若 \\(\\alpha=0\\)，原函数为 \\(\\sin\\frac1x\\)。取\n\\[\nx_n=\\frac1{2n\\pi+\\frac\\pi2},\\qquad y_n=\\frac1{2n\\pi+\\frac{3\\pi}2},\n\\]\n则两列都趋于 0，函数值分别恒为 1、−1。由归结原则，有限极限不存在。\n\n若 \\(\\alpha<0\\)，仍取上述 \\(x_n\\)，则函数值为 \\(x_n^\\alpha\\to+\\infty\\)，因此不可能有有限极限。并且沿 \\(z_n=\\frac1{n\\pi}\\to0\\) 函数值恒为 0，所以也不趋于正无穷或负无穷。综上，有限极限存在当且仅当 \\(\\alpha>0\\)，其值为 0。',
-  verification: '已对照华师大第六版印刷第 53 页与陈第三版同题例 3.1.6；独立检查两条数列的去心条件，练习分别核查正、零、负参数及绝对值定义域。'
+  variantSolution: '若 \\(\\alpha>0\\)，则对 \\(x\\ne0\\) 有\n\\[\n\\left||x|^\\alpha\\sin\\frac1x\\right|\\le |x|^\\alpha\\longrightarrow0,\n\\]\n由迫敛性极限为 0。\n\n若 \\(\\alpha=0\\)，原函数为 \\(\\sin\\frac1x\\)。取\n\\[\n\\begin{aligned}\nx_n&=\\frac1{2n\\pi+\\frac\\pi2},\\\\\ny_n&=\\frac1{2n\\pi+\\frac{3\\pi}2}.\\end{aligned}\n\\]\n则两列都趋于 0，函数值分别恒为 1、−1。由归结原则，有限极限不存在。\n\n若 \\(\\alpha<0\\)，仍取上述 \\(x_n\\)，则函数值为 \\(x_n^\\alpha\\to+\\infty\\)，因此不可能有有限极限。并且沿 \\(z_n=\\frac1{n\\pi}\\to0\\) 函数值恒为 0，所以也不趋于正无穷或负无穷。综上，有限极限存在当且仅当 \\(\\alpha>0\\)，其值为 0。',
+  verification: '已对照华师大第六版印刷第 53 页与陈第三版同题例 3.1.6；目视陈第三版印刷第 73 页习题 6（3），确认其为 x→+∞ 时 x^α sin(1/x)。独立检查两条数列的去心条件，练习分别核查正、零、负参数及绝对值定义域。'
 });
 
 Object.assign(window.REVIEW_SOLUTIONS['3.3:exercise:1'], {
