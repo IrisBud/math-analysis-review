@@ -483,15 +483,17 @@ n\sin^2u_n
 Object.assign(window.REVIEW_SOLUTIONS['3.5:example:1'], {
   variantDeferred: false,
   variantSource: '自编。参照华师大第六版上册 §3.5 例 1（印刷第 61 页，PDF 第 74 页），组合反正切复合、正弦因子与余弦二次差。',
-  variant: String.raw`求 \(\displaystyle\lim_{x\to0}\frac{\arctan(x^2)\sin x}{x(1-\cos x)}\)。`,
-  variantSolution: String.raw`当 \(x\) 充分接近 0 且 \(x\ne0\) 时，\(x^2\ne0\)、\(1-\cos x\ne0\)。令 \(u=x^2\)，则 \(u\to0\)。把原式分成乘除因子：
+  variant: String.raw`求 \(\displaystyle\lim_{x\to0}\frac{\arctan(x^2)\sin x(1-\cos x)}{x^5}\)。`,
+  variantSolution: String.raw`当 \(x\ne0\) 时，定义
 \[
-\frac{\arctan(x^2)\sin x}{x(1-\cos x)}
-=\frac{\arctan u}{u}\cdot\frac{\sin x}{x}\cdot\frac{x^2}{1-\cos x}
-\longrightarrow1\cdot1\cdot2=\boxed2.
+\begin{aligned}
+A(x)&=\frac{\arctan(x^2)}{x^2}\longrightarrow1,\\
+B(x)&=\frac{\sin x}{x}\longrightarrow1,\\
+C(x)&=\frac{1-\cos x}{x^2}\longrightarrow\frac12.
+\end{aligned}
 \]
-这里分别使用反正切、正弦和余弦的基本极限，且只在乘除因子中替换等价无穷小。`,
-  verification: '已对照华师大第六版印刷第 61 页例 1；旧练习与原题同属两个一阶因子之比，现增加余弦二次尺度并检查内层和各分母非零。'
+三个因子在去心邻域内均有定义，且分母中 \(x^5=x^2\cdot x\cdot x^2\)。因此原式严格等于 \(A(x)B(x)C(x)\)，由极限四则运算，其极限为 \(1\cdot1\cdot\frac12=\boxed{\frac12}\)。`,
+  verification: '已对照华师大第六版印刷第 61 页例 1；逐因子检查反正切、正弦、余弦三个基本极限，说明 x^5 的分解及各因子在去心邻域内有定义，极限为 1/2。'
 });
 
 Object.assign(window.REVIEW_SOLUTIONS['3.5:example:2'], {
