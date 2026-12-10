@@ -457,10 +457,27 @@ Object.assign(window.REVIEW_SOLUTIONS['3.4:exercise:3'], {
 
 Object.assign(window.REVIEW_SOLUTIONS['3.4:exercise:4'], {
   variantDeferred: false,
-  variantSource: '自编。参照华师大第六版上册习题 3.4 第 4 题第（1）问（印刷第 58 页，PDF 第 71 页），改变数列中的尺度并仍用函数极限的归结原则。',
-  variant: '利用归结原则求 \\(\\displaystyle\\lim_{n\\to\\infty}n\\sin\\left(\\frac1n+\\frac1{n^2}\\right)\\)。',
-  variantSolution: '先在实变量 \\(x>0\\) 上令 \\(t=\\frac1x+\\frac1{x^2}\\)。当 \\(x\\to+\\infty\\) 时，\\(t\\to0^+\\)，并且 \\(xt=1+\\frac1x\\to1\\)。因此 \\[x\\sin\\left(\\frac1x+\\frac1{x^2}\\right)=xt\\,\\frac{\\sin t}{t}\\longrightarrow1.\\]由归结原则取 \\(x_n=n\\to+\\infty\\)，原数列极限为 1。先计算实变量极限，再代入整数序列，才能说明所用归结原则。',
-  verification: '已对照华师大第六版印刷第 58 页题面；检查原题两问的函数延拓、正底数和归结原则，以及练习中的尺度因子。'
+  variantSource: '自编。参照华师大第六版上册习题 3.4 第 4 题第（1）问（印刷第 58 页，PDF 第 71 页），保留正弦基本极限与数列极限的组合，改为平方正弦并加入交替扰动；与 §7.2 习题 1（5）的线性正弦小角极限区分。',
+  variant: String.raw`求数列极限：\(\displaystyle\lim_{n\to\infty}n\sin^2\left(\frac1{\sqrt n}+\frac{(-1)^n}{n}\right)\)。`,
+  variantSolution: String.raw`令
+\[
+u_n=\frac1{\sqrt n}+\frac{(-1)^n}{n}.
+\]
+当 \(n\ge2\) 时，\(u_n>0\)，且 \(u_n\to0\)。此外，
+\[
+\sqrt n\,u_n=1+\frac{(-1)^n}{\sqrt n}\longrightarrow1.
+\]
+由正弦基本极限 \(\frac{\sin t}{t}\to1\ (t\to0)\)，沿数列 \(t=u_n\) 有 \(\frac{\sin u_n}{u_n}\to1\)。因此
+\[
+\begin{aligned}
+n\sin^2u_n
+&=\left(\sqrt n\,u_n\right)^2\\
+&\qquad\cdot\left(\frac{\sin u_n}{u_n}\right)^2\\
+&\longrightarrow1.
+\end{aligned}
+\]
+故所求极限为 \(\boxed1\)。有限个初始项不影响数列极限。`,
+  verification: '已对照华师大第六版印刷第 58 页第（1）问，并与 §7.2 习题 1（5）的公式、任务和极限值比较；旧练习与该题同为线性正弦小角极限，现增加平方和交替项以区分。'
 });
 
 Object.assign(window.REVIEW_SOLUTIONS['3.5:example:1'], {
