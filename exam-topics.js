@@ -25,8 +25,8 @@ window.REVIEW_TOPICS = {
         "number": 3,
         "title": "三角函数与二次量",
         "statement": "求 \\(\\displaystyle\\lim_{x\\to0}(\\cos x)^{1/x^2}\\)。",
-        "solution": "当 x 充分接近 0 时 \\(\\cos x>0\\)。设 \\(y=(\\cos x)^{1/x^2}\\)，则\n\\[\n\\ln y=\\frac{\\ln(\\cos x)}{\\cos x-1}\n       \\frac{\\cos x-1}{x^2}.\n\\]\n在足够小的去心邻域中 \\(\\cos x-1\\ne0\\)，第一因子由 \\(\\ln(1+t)/t\\to1\\) 趋于 1。又因为\n\\[\n\\frac{\\cos x-1}{x^2}\n=-\\frac12\\left(\\frac{\\sin(x/2)}{x/2}\\right)^2\\longrightarrow-\\frac12,\n\\]\n所以 \\(\\ln y\\to-1/2\\)，由指数函数连续性得 \\(\\boxed{e^{-1/2}}\\)。",
-        "exam": "近 0 时 \\(\\cos x>0\\)，令 \\(y=(\\cos x)^{1/x^2}\\)。由 \\(\\ln(1+t)/t\\to1\\) 及半角公式，\n\\[\n\\ln y=\\frac{\\ln(\\cos x)}{\\cos x-1}\\frac{\\cos x-1}{x^2}\n\\to1\\cdot\\left(-\\frac12\\right).\n\\]\n故 \\(y\\to e^{-1/2}\\)。",
+        "solution": "当 x 充分接近 0 时，\\(\\cos x>0\\)。设 \\(y=(\\cos x)^{1/x^2}\\)，则 \\(\\ln y\\) 可写成以下两因子的乘积：\n\\[\n\\begin{aligned}\ns&=\\frac{x}{2}\\longrightarrow0,\\\\\n\\frac{\\ln(\\cos x)}{\\cos x-1}&\\longrightarrow1,\\\\\n\\frac{\\cos x-1}{x^2}&=-\\frac{2\\sin^2 s}{x^2}\\\\\n&=-\\frac12\\left(\\frac{\\sin s}{s}\\right)^2\\\\\n&\\longrightarrow-\\frac12.\n\\end{aligned}\n\\]\n当 \\(x\\ne0\\) 且充分接近 0 时，\\(\\cos x-1\\ne0\\)，所以乘积确为 \\(\\frac{\\ln(\\cos x)}{x^2}\\)。故 \\(\\ln y\\to-\\frac12\\)，由指数函数连续性得 \\(y\\to\\boxed{e^{-\\frac12}}\\)。",
+        "exam": "近 0 时 \\(\\cos x>0\\)，令 \\(y=(\\cos x)^{1/x^2}\\)。由 \\(\\ln(1+t)/t\\to1\\) 和半角公式，\n\\[\n\\begin{aligned}\ns&=\\frac{x}{2}\\longrightarrow0,\\\\\n\\frac{\\ln(\\cos x)}{\\cos x-1}&\\longrightarrow1,\\\\\n\\frac{\\cos x-1}{x^2}&=-\\frac{2\\sin^2 s}{x^2}\\\\\n&=-\\frac12\\left(\\frac{\\sin s}{s}\\right)^2\\\\\n&\\longrightarrow-\\frac12.\n\\end{aligned}\n\\]\n因此 \\(\\ln y=\\frac{\\ln(\\cos x)}{\\cos x-1}\\cdot\\frac{\\cos x-1}{x^2}\\to-\\frac12\\)，故 \\(y\\to e^{-1/2}\\)。",
         "guidance": "这里底数与 1 的差是二次量，不能只看 \\(\\cos x\\to1\\)。用半角公式将它和已学的 \\(\\sin t/t\\to1\\) 联系起来，再计算对数的极限。"
       },
       {

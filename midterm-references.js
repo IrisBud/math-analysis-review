@@ -624,3 +624,18 @@ for (const [exam, number] of [['23-24',15], ['24-25',15]]) {
     solution: source.solution + ' 这里仅对应举一反三中使用的余弦二阶极限；根式差与对数分母的题面变化另见 §3.5 习题 2。'
   });
 }
+(window.MIDTERM_REFERENCES['6.2:example:10'] ||= []).push({
+  label: '25-26期中考试T11改编题（倒数换元）',
+  statement: String.raw`计算 \(\displaystyle\lim_{x\to\infty}\left(\cos\frac1x\right)^{x^2}\)。`,
+  solution: String.raw`来源：华师大《数学分析》第六版上册 §6.2 例 10，印刷第 127 页（PDF 第 140 页），教材题为 \(\lim_{t\to0}(\cos t)^{\frac{1}{t^2}}\)。令 \(t=\frac1x\)，卷面的 \(x\to+\infty\) 化为 \(t\to0^+\)，题式与教材题一致，故这是倒数换元改编。
+
+以下用此前学过的第二重要极限独立计算。当 \(x\) 充分大时，\(0<\frac1x<\frac\pi2\)，所以 \(\cos(\frac1x)>0\)。令 \(u_x=\cos(\frac1x)-1\)，则 \(u_x\to0\)、\(x^2\to+\infty\)，并由半角公式有
+\[
+\begin{aligned}
+x^2u_x&=-\frac{1-\cos(\frac1x)}{(\frac1x)^2}\\
+&=-\frac12\left(\frac{\sin(\frac1{2x})}{\frac1{2x}}\right)^2\\
+&\longrightarrow-\frac12.
+\end{aligned}
+\]
+因此底数 \(1+u_x\) 充分大时为正，且增量乘指数趋于 \(-\frac12\)。由第二重要极限的推广，所求为 \(\boxed{e^{-\frac12}}\)。此处使用 §3.4 的极限方法，不调用 §6.2 的洛必达法则。`
+});

@@ -29,6 +29,18 @@ const priorityOneinfGuidance = [
   '分别看偶数项和奇数项：底数增量的符号不同，分别计算增量与指数的乘积。',
   '先按线性系数是否为 0 分类；若不为 0，再分左右方向研究指数，并检查底数正性。'
 ];
+priorityOneinf[2].solution = String.raw`在 0 的充分小邻域内 \(\cos x>0\)。令 \(u=\cos x-1\to0\)、\(v=\frac1{x^2}\)、\(s=\frac{x}{2}\to0\)。由半角公式和正弦基本极限，
+\[
+\begin{aligned}
+uv&=\frac{\cos x-1}{x^2}\\
+&=-\frac{2\sin^2 s}{x^2}\\
+&=-\frac12\left(\frac{\sin s}{s}\right)^2\\
+&\longrightarrow-\frac12.
+\end{aligned}
+\]
+底数 \(1+u=\cos x\) 充分靠近 0 时为正。由第二基本极限的推广，原极限为 \(e^{-\frac12}\)。`;
+priorityOneinf[2].exam = String.raw`近 0 时 \(\cos x>0\)。令 \(u=\cos x-1\)、\(v=\frac1{x^2}\)，则 \(u\to0\)，且 \(uv\to-\frac12\)。由第二基本极限的推广，极限为 \(e^{-\frac12}\)。`;
+
 window.REVIEW_TOPICS.oneinf.items.forEach((item, i) => {
   item.solution = priorityOneinf[i].solution + '\n\n补充／后续内容 · 对数法（§4.3）：\n' + item.solution;
   item.exam = priorityOneinf[i].exam;
@@ -90,3 +102,37 @@ window.REVIEW_TOPICS.continuousParam.items[3].examVariant = {
 \[\frac{t-1}{x^2}=\frac{a}{t^4+t^3+t^2+t+1}\longrightarrow\frac a5.\]
 又 \(\frac{\cos x-1}{x^2}\to-\frac12\)，故两式之比趋于 \(-\frac{2a}5\)。等价要求比值为 1，解得 \(a=-\frac52\)。代回后两式在充分小的去心邻域非零，确实等价。`
 };
+Object.assign(window.REVIEW_TOPICS.oneinf.items[2], {
+  originalSource: true,
+  source: '华师大第六版上册 §6.2 例 10，印刷第 127 页（PDF 第 140 页）。',
+  verification: '题面与第六版 §6.2 例 10 完全相同；已逐项核对倒数换元及正底数条件。',
+  examVariant: {
+    label: '25-26期中考试T11改编题',
+    content: String.raw`试卷题面：计算 \(\displaystyle\lim_{x\to\infty}\left(\cos\frac1x\right)^{x^2}\)。
+
+来源与变化：华师大第六版上册 §6.2 例 10，印刷第 127 页（PDF 第 140 页），求 \(\lim_{t\to0}(\cos t)^{\frac{1}{t^2}}\)。令 \(t=\frac1x\)，试卷的 \(x\to+\infty\) 对应 \(t\to0^+\)，题式即化为教材原式在右侧的极限，故为倒数换元改编。
+
+解：当 \(x\) 充分大时，\(0<\frac1x<\frac\pi2\)，故 \(\cos(\frac1x)>0\)。令 \(u_x=\cos(\frac1x)-1\) 及 \(v_x=x^2\)。则 \(u_x\to0\)、\(v_x\to+\infty\)，且由半角公式和正弦基本极限，
+\[
+u_xv_x=x^2\left(\cos\frac1x-1\right)
+=-\frac{1-\cos(\frac1x)}{(\frac1x)^2}
+=-\frac12\left(\frac{\sin(\frac1{2x})}{\frac1{2x}}\right)^2
+\longrightarrow-\frac12.
+\]
+底数 \(1+u_x=\cos(\frac1x)\) 充分大时为正。由第二重要极限的推广，原极限为 \(\boxed{e^{-\frac12}}\)。本卷解答只用 §3.4 的极限，不依赖 §6.2 的洛必达法则。`
+  }
+});
+window.REVIEW_TOPICS.oneinf.items[2].examVariant.content = String.raw`试卷题面：计算 \(\displaystyle\lim_{x\to\infty}\left(\cos\frac1x\right)^{x^2}\)。
+
+来源与变化：华师大第六版上册 §6.2 例 10，印刷第 127 页（PDF 第 140 页），求 \(\lim_{t\to0}(\cos t)^{\frac{1}{t^2}}\)。令 \(t=\frac1x\)，试卷的 \(x\to+\infty\) 对应 \(t\to0^+\)，题式即化为教材原式在右侧的极限，故为倒数换元改编。
+
+解：当 \(x\) 充分大时，\(0<\frac1x<\frac\pi2\)，故 \(\cos(\frac1x)>0\)。令 \(u_x=\cos(\frac1x)-1\)、\(v_x=x^2\)，则 \(u_x\to0\)、\(v_x\to+\infty\)，并由半角公式和正弦基本极限，
+\[
+\begin{aligned}
+u_xv_x&=x^2\left(\cos\frac1x-1\right)\\
+&=-\frac{1-\cos(\frac1x)}{(\frac1x)^2}\\
+&=-\frac12\left(\frac{\sin(\frac1{2x})}{\frac1{2x}}\right)^2\\
+&\longrightarrow-\frac12.
+\end{aligned}
+\]
+底数 \(1+u_x=\cos(\frac1x)\) 充分大时为正。由第二重要极限的推广，原极限为 \(\boxed{e^{-\frac12}}\)。本卷解答只用 §3.4 的极限，不依赖 §6.2 的洛必达法则。`;
