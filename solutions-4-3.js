@@ -30,7 +30,13 @@ v(x)\ln u(x)&\to b\ln a .
     '正的极限保证最终可以取对数，然后把变指数问题化为乘积极限。',
     R`陈纪修版对应练习。求 \(\displaystyle\lim_{x\to x_0}\left(\frac{\sin x}{\sin x_0}\right)^{\frac1{x-x_0}}\)，其中 \(\sin x_0\ne0\)。`,
     R`在 \(x_0\) 附近底数为正。令 \(h=x-x_0\) 和 \(t=\frac{\sin(x_0+h)-\sin x_0}{\sin x_0}\)，则 \(t\to0\)，且
-\[\frac{t}{h}=\frac{\cos x_0}{\sin x_0}\frac{\sin h}{h}+\frac{\cos h-1}{h}\to\cot x_0.\]
+\[
+\begin{aligned}
+\frac{t}{h}&=\frac{\cos x_0}{\sin x_0}\frac{\sin h}{h}\\
+&\quad+\frac{\cos h-1}{h}\\
+&\to\cot x_0.
+\end{aligned}
+\]
 把 \(\frac{\ln(1+t)}t\) 在 \(t=0\) 连续补为 1，便可在所有充分靠近的去心点使用 \(\frac{\ln(1+t)}h=\left(\frac{\ln(1+t)}t\right)\frac th\)。对数趋于 \(\cot x_0\)，故原式趋于 \(e^{\cot x_0}\)。`,
     '陈纪修第三版上册 §3.2 习题 7(3)，印刷第 83 页（PDF 第 102 页）。使用本节例 2 的对数极限。','原书例 1。比较陈纪修第三版上册 §3.2 习题 7 的总命题，印刷第 83 页（PDF 第 102 页）。');
   add('example',2,84,'对数在 1 的一阶极限',
@@ -51,6 +57,11 @@ v(x)\ln u(x)&\to b\ln a .
     R`求 \(\displaystyle\lim_{x\to0}\frac{\ln(1+x)+\ln(1-x)}{x^2}\)。`,
     R`当 \(|x|<1\) 时两个真数为正，先合并成 \(\ln(1-x^2)\)。令 \(t=-x^2\)，则原式为 \(-\frac{\ln(1+t)}t\)，极限为 \(-1\)。若在两项相加前各只保留其一阶项，会丢失这里的二阶项。`,
     '自编，考查合并对数后出现的二阶尺度。','原书例 2，使用 §3.4 的幂式基本极限。');
+  window.REVIEW_SOLUTIONS['4.3:example:2'].variantExamLabels = [
+    '23-24期中考试T15考点练习（举一反三；对数一阶极限）',
+    '24-25期中考试T15考点练习（举一反三；对数一阶极限）'
+  ];
+  window.REVIEW_SOLUTIONS['4.3:example:2'].variantSource += ' 两套 T15 试卷均用到本练习合并对数后所依据的对数一阶极限；题面条件及所求不同，按考点对应。';
   add('example',3,84,'定义区间内连续代入',
     R`求 \(\displaystyle\lim_{x\to0}\frac{\ln(1+x^2)}{\cos x}\)。`,
     R`这是初等函数在定义域内的极限。先核对对数真数为正、除数非零。

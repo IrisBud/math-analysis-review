@@ -254,16 +254,16 @@ window.MIDTERM_REFERENCES['3.5:example:2'] = [
   {
     label: '25-26期中考试T2改编题（选择题；D项）',
     statement: '当 \\(x\\to0^+\\) 时，下列无穷小中与 \\(x\\) 等价的是：A. \\(e^{-\\sin x}-1\\)；B. \\(\\sqrt{1+x}-\\cos x\\)；C. \\(1-\\cos\\sqrt{2x}\\)；D. \\(\\tan x-\\sin x\\)。',
-    solution: 'A 在充分小的正 \\(x\\) 处为负，而 \\(x>0\\)，不可能等价于 \\(x\\)。B 有\n\\[\\frac{\\sqrt{1+x}-\\cos x}{x}=\\frac1{\\sqrt{1+x}+1}+\\frac{1-\\cos x}{x}\\longrightarrow\\frac12.\\]\n对 C，令 \\(t=\\sqrt{2x}\\)，由 \\(\\frac{1-\\cos t}{t^2}\\to\\frac12\\) 得 \\(\\frac{1-\\cos\\sqrt{2x}}x\\to1\\)。D 用 \\(\\tan x-\\sin x=\\frac{\\sin x(1-\\cos x)}{\\cos x}\\)，除以 \\(x\\) 后趋于 0。故选 C。'
+    solution: 'A 在充分小的正 \\(x\\) 处为负，而 \\(x>0\\)，不可能等价于 \\(x\\)。B 将分子拆为 \\(\\sqrt{1+x}-1\\) 与 \\(1-\\cos x\\) 两项：\n\\[\\frac{\\sqrt{1+x}-1}{x}=\\frac1{\\sqrt{1+x}+1}.\\]\n右端趋于 \\(\\frac12\\)。又\n\\[\\frac{1-\\cos x}{x}=x\\frac{1-\\cos x}{x^2}\\longrightarrow0.\\]\n故 B 的比值趋于 \\(\\frac12\\)，不等价于 \\(x\\)。对 C，令 \\(t=\\sqrt{2x}\\)，由 \\(\\frac{1-\\cos t}{t^2}\\to\\frac12\\) 得 \\(\\frac{1-\\cos\\sqrt{2x}}x\\to1\\)。D 用 \\(\\tan x-\\sin x=\\frac{\\sin x(1-\\cos x)}{\\cos x}\\)，除以 \\(x\\) 后趋于 0。故选 C。'
   }
 ];
 
 window.MIDTERM_REFERENCES['3.4:exercise:1'] = [
   {...window.MIDTERM_REFERENCES['3.5:example:2'][0], label:'25-26期中考试T2改编题（选择题；教材第5小问）'},
   {
-    label:'23-24期中考试T7改编题（教材第6、7小问）',
+    label:'23-24期中考试T7考点练习（教材第6小问；倒数换元）',
     statement:String.raw`求 \(\displaystyle\lim_{x\to\infty}\frac{x\arctan(\frac1x)}{x-\cos x}\)。`,
-    solution:String.raw`令 \(t=\frac1x\to0\)。由本题第（6）问的 \(\frac{\arctan t}{t}\to1\)，得 \(x\arctan(\frac1x)\to1\)；它与第（7）问的 \(x\sin(\frac1x)\to1\) 只在内层函数上不同。由于 \(|x-\cos x|\ge|x|-1\to+\infty\)，故所求极限为 \(\boxed{0}\)，正、负无穷两侧均成立。`
+    solution:String.raw`令 \(t=\frac1x\to0^+\)。由本题第（6）问的 \(\frac{\arctan t}{t}\to1\)，得 \(x\arctan(\frac1x)\to1\)。又因 \(x>0\) 且 \(|\cos x|\le1\)，有 \(|x-\cos x|\ge x-1\to+\infty\)，故所求极限为 \(\boxed{0}\)。本题仅把第（6）问经倒数换元后的基本极限用作计算因子，第（7）问不构成题面改编来源，因此按考点练习处理。`
   }
 ];
 
@@ -442,7 +442,7 @@ window.MIDTERM_REFERENCES['4.1:exercise:3'].push(
 (window.MIDTERM_REFERENCES['3.5:exercise:2'] ||= []).push({
   label: '23-24期中考试T12考点练习（计算题；§4.3 对数极限）',
   statement: '求 \\(\\displaystyle\\lim_{x\\to0}\\frac{\\sqrt{1+x\\sin x}-\\sqrt{\\cos x}}{\\ln(1+\\tan^2x)}\\)。',
-  solution: '使用华师大 §4.3 后续的对数基本极限 \\(\\frac{\\ln(1+t)}t\\to1\\)。在 0 的充分小去心邻域中根式及分母均有意义，分子有理化为\n\\[\n\\frac{x\\sin x+1-\\cos x}{\\sqrt{1+x\\sin x}+\\sqrt{\\cos x}}.\n\\]\n由 \\(\\frac{\\sin x}{x}\\to1\\)、\\(\\frac{1-\\cos x}{x^2}\\to\\frac12\\)，分子中 \\(x\\sin x+1-\\cos x\\) 除以 \\(x^2\\) 趋于 \\(\\frac32\\)，两个根式之和趋于 2。另一方面，\\[\\frac{\\ln(1+\\tan^2x)}{x^2}=\\frac{\\ln(1+\\tan^2x)}{\\tan^2x}\\left(\\frac{\\tan x}{x}\\right)^2\\longrightarrow1.\\]\n故原极限为 \\(\\frac{3}{2}\\cdot\\frac12=\\frac34\\)。'
+  solution: '使用华师大 §4.3 后续的对数基本极限 \\(\\frac{\\ln(1+t)}t\\to1\\)。在 0 的充分小去心邻域中根式及分母均有意义，分子有理化为\n\\[\n\\frac{x\\sin x+1-\\cos x}{\\sqrt{1+x\\sin x}+\\sqrt{\\cos x}}.\n\\]\n由 \\(\\frac{\\sin x}{x}\\to1\\)、\\(\\frac{1-\\cos x}{x^2}\\to\\frac12\\)，分子中 \\(x\\sin x+1-\\cos x\\) 除以 \\(x^2\\) 趋于 \\(\\frac32\\)，两个根式之和趋于 2。另一方面，令 \\(t=\\tan^2x\\to0^+\\)。由 \\(\\frac{\\ln(1+t)}t\\to1\\) 及 \\(\\frac{t}{x^2}=\\left(\\frac{\\tan x}{x}\\right)^2\\to1\\)，得 \\(\\frac{\\ln(1+\\tan^2x)}{x^2}\\to1\\)。故原极限为 \\(\\frac{3}{2}\\cdot\\frac12=\\frac34\\)。'
 });
 
 window.MIDTERM_REFERENCES['3.5:exercise:5'].push({
@@ -599,5 +599,28 @@ for (const [id, number, label, comparison] of [
     ...item,
     label: '23-24期中考试T' + number + label,
     solution: comparison + '\n\n' + item.solution
+  });
+}
+
+// These questions use the logarithmic first-order limit in §4.3 as a method;
+// their complete independent exam statements and solutions are also shown here.
+for (const [exam, number] of [['23-24',15], ['24-25',15]]) {
+  const source = window.MIDTERM_REFERENCES['3.1:exercise:6'].find(ref =>
+    ref.label.startsWith(exam + '期中考试T15'));
+  window.MIDTERM_REFERENCES['4.3:example:2'] ||= [];
+  window.MIDTERM_REFERENCES['4.3:example:2'].push({
+    ...source,
+    label: exam + '期中考试T' + number + '考点练习（§4.3 对数一阶极限）',
+    solution: source.solution + ' 此处按考点关联 §4.3 例 2 的对数一阶极限；题面变形关联另见 §3.1 习题 6。'
+  });
+}
+
+{
+  const source = window.MIDTERM_REFERENCES['3.5:exercise:2'].find(ref =>
+    ref.label.includes('23-24期中考试T12'));
+  window.MIDTERM_REFERENCES['3.4:example:2'].push({
+    ...source,
+    label: '23-24期中考试T12考点练习（对应举一反三；余弦二阶极限）',
+    solution: source.solution + ' 这里仅对应举一反三中使用的余弦二阶极限；根式差与对数分母的题面变化另见 §3.5 习题 2。'
   });
 }

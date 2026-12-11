@@ -127,12 +127,19 @@ B\le f(x)\le f(t)<B+\varepsilon,
   for(const id of ['3.4:example:3','3.4:example:4','3.4:example:5']) notes[id]=exponential;
   const sine=String.raw`陈教材例 3.1.4 由几何关系得到：当 \(0<t<\frac\pi2\) 时，
 \[
-\sin t<t<\tan t,\qquad
+\sin t<t<\tan t.
+\]
+这两边分别给出
+\[
 \cos t<\frac{\sin t}t<1.
 \]
 因为 \(\frac{\sin t}t\) 与 \(\cos t\) 都是偶函数，后一组不等式也适用于负的 \(t\)。由 \(|\sin u|\le|u|\) 和半角公式，
 \[
-0\le1-\cos t=2\sin^2\frac t2\le\frac{t^2}{2}\longrightarrow0.
+1-\cos t=2\sin^2\frac t2,
+\]
+并由 \(|\sin u|\le|u|\) 得
+\[
+0\le1-\cos t\le\frac{t^2}{2}\longrightarrow0.
 \]
 所以 \(\cos t\to1\)；由迫敛性，
 \[

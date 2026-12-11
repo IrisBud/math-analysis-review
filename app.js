@@ -241,13 +241,14 @@
     const exams=midtermReferences[q.id] || [];
     const examTags=exams.map(e=>'<span class="exam-tag">'+esc(e.label)+'</span>').join('');
     const examDetails=exams.filter(e=>e.statement && e.solution).map(e=>'<details class="exam-detail"><summary>举一反三 · '+esc(e.label)+' · 查看试卷题</summary><div class="answer"><div class="statement math-block">'+esc(e.statement)+'</div>'+detail('查看试卷题解答',e.solution)+'</div></details>').join('');
+    const variantExamTags=(worked.variantExamLabels||[]).map(label=>'<span class="exam-tag">'+esc(label)+'</span>').join('');
     const graph=window.CHAPTER_SIX_GRAPHS?.[q.id];
     const graphDetail=graph?'<details><summary>查看函数图像</summary><figure class="question-plot"><canvas width="640" height="360" data-chapter-six-graph="'+esc(q.id)+'" role="img" aria-label="函数图像。常规解答中可查看单调、凸凹性与渐近线的文字说明。"></canvas><figcaption>蓝线为曲线'+(graph.lines.length?'，绿虚线为渐近线（与坐标轴重合时以坐标轴位置为准）':'')+'。</figcaption></figure></details>':'';
     return '<article class="question '+(kind?'is-'+esc(kind):'')+'" id="'+esc(q.id)+'"><div class="qhead"><div><div class="qnum">'+esc(location)+'</div><h3>'+esc(label(q))+'</h3><div class="meta">'+(kindLabel?'<span class="kind-label">'+esc(kindLabel)+'</span> ':'')+'<span class="tag">'+esc(worked.focus)+'</span>'+homeworkTag+'</div>'+ (examTags?'<div class="exam-tags">'+examTags+'</div>':'') +'</div>'+markButtons(q.id)+'</div>' +
       '<div class="statement math-block">'+esc(worked.statement)+'</div>' +
       '<p class="source">知识对照：'+esc(worked.reference)+'</p>' +
       detail('常规解答',worked.solution,classification.topics,classification.topicNotes) + (worked.chenSolution ? detail('陈纪修版对应讲解', worked.chenSource + '\n\n' + worked.chenSolution) : '') + (kind==='judgement'?'':detail('考场书写版',worked.exam)) + detail('思路引导',worked.guidance) +
-      (worked.variant && !worked.otherHomework ? '<details><summary>举一反三</summary><div class="answer"><p class="source">'+esc(worked.variantSource)+'</p><div class="statement math-block">'+esc(worked.variant)+'</div>'+detail('查看练习解答',worked.variantSolution)+'</div></details>' : (worked.variantDeferred ? '<p class="source">举一反三待补充。</p>' : '')) +
+      (worked.variant && !worked.otherHomework ? '<details><summary>举一反三</summary><div class="answer">'+(variantExamTags?'<div class="exam-tags">'+variantExamTags+'</div>':'')+'<p class="source">'+esc(worked.variantSource)+'</p><div class="statement math-block">'+esc(worked.variant)+'</div>'+detail('查看练习解答',worked.variantSolution)+'</div></details>' : (worked.variantDeferred ? '<p class="source">举一反三待补充。</p>' : '')) +
       graphDetail + examDetails +
       '<p class="source">'+esc(worked.solutionSource)+'</p><p class="source">'+esc(worked.verification)+'</p></article>';
   }

@@ -15,8 +15,8 @@ window.REVIEW_SOLUTIONS['3.4:example:1'] = {
 window.REVIEW_SOLUTIONS['3.4:example:2'] = {
   "statement": "求 \\(\\displaystyle\\lim_{x\\to0}\\frac{1-\\cos x}{x^2}\\)。",
   "focus": "半角恒等式把余弦差化为正弦基本极限的平方。",
-  "solution": "由 \\(1-\\cos x=2\\sin^2(x/2)\\)，当 \\(x\\ne0\\) 时，\n\\[\n\\frac{1-\\cos x}{x^2}\n=\\frac12\\left(\\frac{\\sin(x/2)}{x/2}\\right)^2\n\\longrightarrow\\boxed{\\frac12}.\n\\]\n补充／后续内容：也可两次应用洛必达法则，得到 \\(\\cos x/2\\to1/2\\)，须满足其适用条件。",
-  "exam": "由半角公式，\\((1-\\cos x)/x^2=\\tfrac12[\\sin(x/2)/(x/2)]^2\\to1/2\\)。",
+  "solution": "令 \\(t=\\frac{x}{2}\\)。由半角恒等式，当 \\(x\\ne0\\) 时，\n\\[\n\\frac{1-\\cos x}{x^2}=\\frac12\\left(\\frac{\\sin t}{t}\\right)^2\\longrightarrow\\boxed{\\frac12}.\n\\]\n补充／后续内容：也可两次应用洛必达法则，得到 \\(\\frac{\\cos x}{2}\\to\\frac12\\)，须满足其适用条件。",
+  "exam": "令 \\(t=\\frac{x}{2}\\)。由半角公式，\\(\\frac{1-\\cos x}{x^2}=\\tfrac12(\\frac{\\sin t}{t})^2\\to\\frac12\\)。",
   "guidance": "余弦与 1 的差没有直接给出 sin t/t，半角公式先把它变成平方，再把 x² 与 (x/2)² 配成基础极限。",
   "type": "calculation",
   "reference": "华师大《数学分析》第六版上册 §3.4 例 2，印刷第 56 页（PDF 第 69 页）。",

@@ -392,9 +392,13 @@ Object.assign(window.REVIEW_SOLUTIONS['3.4:example:2'], {
   variantDeferred: false,
   variantSource: '陈纪修等《数学分析》第三版上册 §3.1 习题 2(9)，印刷第 73 页（PDF 第 92 页）；原题未改动。它与华师大例 2 均需把余弦差化成两个趋零正弦因子的乘积。',
   variant: '求 \\(\\displaystyle\\lim_{x\\to0}\\frac{\\cos x-\\cos3x}{x^2}\\)。',
-  variantSolution: '由和差化积公式，\\(\\cos x-\\cos3x=2\\sin2x\\sin x\\)。当 \\(x\\ne0\\) 时，\n\\[\n\\frac{\\cos x-\\cos3x}{x^2}\n=4\\,\\frac{\\sin2x}{2x}\\frac{\\sin x}{x}\\longrightarrow4.\n\\]\n两个因子分别由基本极限趋于 1；故所求极限为 \\(4\\)。',
+  variantSolution: '由和差化积公式，\\(\\cos x-\\cos3x=2\\sin2x\\sin x\\)。当 \\(x\\ne0\\) 时，\n\\[\n\\frac{\\cos x-\\cos3x}{x^2}=2\\frac{\\sin2x}{x}\\frac{\\sin x}{x}.\n\\]\n又 \\(\\frac{\\sin2x}{x}=2\\frac{\\sin2x}{2x}\\to2\\)、\\(\\frac{\\sin x}{x}\\to1\\)，故所求极限为 \\(2\\cdot2\\cdot1=4\\)。',
   verification: '已对照华师大第六版印刷第 56 页例 2 与陈第三版习题题面；独立检查半角公式、洛必达补充法的条件及练习中余弦差的符号和系数。'
 });
+window.REVIEW_SOLUTIONS['3.4:example:2'].variantExamLabels = [
+  '23-24期中考试T12考点练习（对应举一反三；余弦二阶极限）'
+];
+window.REVIEW_SOLUTIONS['3.4:example:2'].variantSource += ' T12 的根式差分子也需使用本题的余弦二阶极限；题面与所求不同，按考点对应。';
 
 Object.assign(window.REVIEW_SOLUTIONS['3.4:example:3'], {
   variantDeferred: false,

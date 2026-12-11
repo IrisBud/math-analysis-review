@@ -17,6 +17,10 @@
   practice('5.1:exercise:3',tang('题型一',1,38),
     R`设 \(f\) 在 0 连续，且 \(\lim_{x\to0}\frac{f(x)-2}{\sin x}=1\)。求 \(f'(0)\)。`,
     R`\(\sin x\to0\)，因此 \(f(x)-2=\sin x\cdot\frac{f(x)-2}{\sin x}\to0\)。由连续性 \(f(0)=2\)。于是 \(\frac{f(x)-f(0)}x=\frac{f(x)-2}{\sin x}\frac{\sin x}{x}\to1\)，即 \(f'(0)=1\)。`);
+  bank['5.1:exercise:3'].variantExamLabels = [
+    '23-24期中考试T9改编题（举一反三；基准值 2 改为 0、分母 sin x 改为 x、极限值 1 改为 2）'
+  ];
+  bank['5.1:exercise:3'].variantSource += ' 与 23—24 期中 T9 对照：保留连续性和反求导数的目标，将基准函数值 2 改为 0、分母 sin x 改为 x、已知极限 1 改为 2。';
 
   practice('5.1:exercise:6',chen(2,'习题 5',110),
     R`设 \(a>0\)。证明双曲线 \(xy=a^2\) 任一点处的切线与两坐标轴围成的三角形面积恒为 \(2a^2\)。`,
