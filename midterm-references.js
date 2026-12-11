@@ -921,3 +921,38 @@ x\sin x=x^2+o(x^2).
   delete examPoint.note;
   delete examPoint.solutionSource;
 })();
+
+(() => {
+  const source = (window.MIDTERM_REFERENCES['6.3:example:4'] || []).find(item =>
+    item.label === '23-24期中考试T12考点练习（展开到分母阶数）');
+  if (!source) throw new Error('Missing independent 23-24 T12 statement and solution');
+  const marker = '\n\n关联说明：';
+  const splitAt = source.solution.indexOf(marker);
+  if (splitAt < 0) throw new Error('Missing verified T12 solution body');
+  const solution = source.solution.slice(0, splitAt);
+  const target = window.MIDTERM_REFERENCES['3.4:exercise:1'] ||= [];
+  const label = '23-24期中考试T12考点练习（三角基本极限）';
+  if (target.some(item => item.label === label)) throw new Error('Duplicate 23-24 T12 point');
+  target.push({
+    label,
+    statement: source.statement,
+    solution: solution + marker + '本卷题与本题所列三角基本极限在关键推导中共用正弦、正切及余弦的低阶等价，并以此确定非零首项的阶数；题面与所求不同，也没有单一替换关系，因此只标考点，不标原题或改编。'
+  });
+})();
+
+(() => {
+  const source = (window.MIDTERM_REFERENCES['6.3:example:4'] || []).find(item =>
+    item.label === '23-24期中考试T12考点练习（展开到分母阶数）');
+  if (!source) throw new Error('Missing independent 23-24 T12 statement and solution');
+  const marker = '\n\n关联说明：';
+  const splitAt = source.solution.indexOf(marker);
+  if (splitAt < 0) throw new Error('Missing verified T12 solution body');
+  const target = window.MIDTERM_REFERENCES['6.2:example:13'] ||= [];
+  const label = '23-24期中考试T12考点练习（三角等价极限）';
+  if (target.some(item => item.label === label)) throw new Error('Duplicate 23-24 T12 point');
+  target.push({
+    label,
+    statement: source.statement,
+    solution: source.solution.slice(0, splitAt) + marker + '本页举一反三用恒等变形把倒数差化为（1−cos x）/sin x，再用半角等价确定其阶；本卷用相同的小角三角等价处理根式差和对数分母。题面、所求不同，仅标共用三角极限考点，不标原题或改编。'
+  });
+})();
