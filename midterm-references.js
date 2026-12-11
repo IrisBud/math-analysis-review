@@ -633,6 +633,8 @@ a\le\xi\le a+\tfrac L2=\tfrac{a+b}{2}<b,
   }
 })();
 
+
+
 (() => {
   const exam = (label, statement, solution, note) => ({
     label, statement, solution: `${solution}\n\n关联说明：${note}`
@@ -801,4 +803,121 @@ x^2u_x&=-\frac{1-\cos(\frac1x)}{(\frac1x)^2}\\
     statement: source.statement,
     solution: source.solution + '\n\n关联说明：本页举一反三来源于陈纪修第三版上册第二章 §4 习题 7，使用倒数分式递推；试卷使用平方根迭代，初值、递推函数与极限均不同，不能由单项替换得到。两题仅共用先证明递推数列收敛、再由递推关系确定极限的方法，故这里只标考点练习，不标原题或改编。'
   });
+})();
+(() => {
+  const point = (label, statement, solution, note) => ({
+    label,
+    statement,
+    solution: solution + '\n\n关联说明：' + note
+  });
+
+  (window.MIDTERM_REFERENCES['4.2:example:4'] ||= []).push(
+    point(
+      '23-24期中考试T18考点练习（介值定理）',
+      String.raw`设函数 \(f\) 在闭区间 \([a,b]\) 上连续，且 \(f(a)=f(b)\)，证明：存在 \(\xi\in[a,b)\)，使得 \(f(\xi)=f(\xi+\frac{b-a}{2})\)。`,
+      String.raw`题目中的半区间要求使 \(a<b\) 成为必要条件。令 \(h=\frac{b-a}{2}>0\)，在 \([a,a+h]\) 上定义
+\[
+g(x)=f(x+h)-f(x).
+\]
+由于 \(f\) 连续，\(g\) 在该区间连续，并且
+\[
+g(a)+g(a+h)=f(a+h)-f(a)+f(b)-f(a+h)=f(b)-f(a)=0.
+\]
+若 \(g(a)=0\) 或 \(g(a+h)=0\)，取相应端点为 \(\xi\)。否则两端值异号，由介值定理，存在 \(\xi\in(a,a+h)\) 使 \(g(\xi)=0\)。于是 \(f(\xi)=f(\xi+h)\)。又 \(0\le \xi-a\le h\)，所以 \(\xi\in[a,a+h]\subset[a,b)\)，且 \(\xi+h\in[a+h,b]\subset[a,b]\)，所求成立。
+
+若 \(a=b\)，则 \([a,b)=\varnothing\)，原命题不成立；题面需理解为 \(a<b\)。`,
+      '§4.2 例 4 将固定点问题化为连续函数的零点并用介值定理；试卷将平移相等问题化为差函数的零点。只共用构造连续辅助函数并用介值定理，不是同题或具体改编，故标考点。'
+    )
+  );
+
+  (window.MIDTERM_REFERENCES['5.1:exercise:14'] ||= []).push(
+    point(
+      '25-26期中考试T17考点练习（介值定理）',
+      String.raw`设 \(f\) 在 \([a,b]\) 上连续，任取 \(p>0,q>0\)，证明：存在 \(\xi\in[a,b]\)，使 \(p f(a)+q f(b)=(p+q)f(\xi)\)。`,
+      String.raw`约定 \(a\le b\)。若 \(a=b\)，取 \(\xi=a\) 即可。以下设 \(a<b\)。令
+\[
+c=\frac{p f(a)+q f(b)}{p+q}.
+\]
+因 \(p,q>0\)，分母 \(p+q>0\)，且
+\[
+c=\frac{p}{p+q}f(a)+\frac{q}{p+q}f(b),\qquad
+\frac{p}{p+q}>0,\quad\frac{q}{p+q}>0,\quad
+\frac{p}{p+q}+\frac{q}{p+q}=1.
+\]
+若 \(f(a)=f(b)\)，取 \(\xi=a\)。若两端值不同，则 \(c\) 严格介于 \(f(a)\) 与 \(f(b)\) 之间。由 \(f\) 在 \([a,b]\) 连续及介值定理，存在 \(\xi\in(a,b)\) 使 \(f(\xi)=c\)。乘以 \(p+q\) 得
+\[
+(p+q)f(\xi)=p f(a)+q f(b),
+\]
+即所求。`,
+      '§5.1 习题 14 由端点单侧导数条件确定内部两点的函数值异号，再用介值定理；试卷以正权平均值位于端点函数值之间，同样用介值定理取到。条件和目标不同，只标考点。'
+    )
+  );
+
+  (window.MIDTERM_REFERENCES['3.1:example:1'] ||= []).push(
+    point(
+      '25-26期中考试T7考点练习（整数部分夹逼）',
+      String.raw`设 \(\lfloor t\rfloor\) 表示不超过 \(t\) 的最大整数，求 \(\displaystyle\lim_{x\to0}x\left\lfloor\frac1x\right\rfloor\)。`,
+      String.raw`对任意实数 \(u\)，整数部分均满足
+\[
+u-1<\lfloor u\rfloor\le u.
+\]
+当 \(x>0\) 时乘以正数 \(x\)，得
+\[
+1-x<x\left\lfloor\frac1x\right\rfloor\le1.
+\]
+当 \(x<0\) 时乘以负数 \(x\) 后不等号反向，得
+\[
+1\le x\left\lfloor\frac1x\right\rfloor<1-x.
+\]
+两侧不等式中的上下界都在 \(x\to0\) 时趋于 \(1\)。由夹逼定理，
+\[
+\lim_{x\to0}x\left\lfloor\frac1x\right\rfloor=1.
+\]`,
+      '§3.1 例 1 的自编练习为 x 趋于正无穷时 \(\lfloor x\rfloor/x^2\to0\)；本题令 \(t=1/x\) 后相应为 \(\lfloor t\rfloor/t\to1\)。两题目标与分母尺度不同，不是改编，但均用整数部分不等式夹逼，故标考点；本证明分别处理 \(x>0\)、\(x<0\)。'
+    )
+  );
+})();
+
+(() => {
+  (window.MIDTERM_REFERENCES['6.3:example:4'] ||= []).push({
+    label: '23-24期中考试T12考点练习（展开到分母阶数）',
+    statement: String.raw`求 \(\displaystyle\lim_{x\to0}\frac{\sqrt{1+x\sin x}-\sqrt{\cos x}}{\ln(1+\tan^2x)}\)。`,
+    solution: String.raw`在 \(x\ne0\) 且充分靠近 0 时，\(\cos x>0\)、\(1+x\sin x>0\)，并且 \(\tan x\ne0\)，故各式有定义且分母非零。
+
+先用 \(\sin x=x+o(x)\)，得到
+\[
+x\sin x=x^2+o(x^2).
+\]
+利用 \(\sqrt{1+u}=1+\frac u2+o(u)\ (u\to0)\)，
+\[
+\sqrt{1+x\sin x}
+=1+\frac{x^2}{2}+o(x^2).
+\]
+又 \(\cos x=1-\frac{x^2}{2}+o(x^2)\)，同一根式等价给出
+\[
+\sqrt{\cos x}
+=1-\frac{x^2}{4}+o(x^2).
+\]
+于是分子为
+\[
+\sqrt{1+x\sin x}-\sqrt{\cos x}
+=\frac{3x^2}{4}+o(x^2).
+\]
+另一方面，\(\tan x=x+o(x)\)，故 \(\tan^2x=x^2+o(x^2)\)。再由 \(\ln(1+y)=y+o(y)\)，
+\[
+\ln(1+\tan^2x)=x^2+o(x^2).
+\]
+因此
+\[
+\lim_{x\to0}\frac{\sqrt{1+x\sin x}-\sqrt{\cos x}}{\ln(1+\tan^2x)}
+=\boxed{\frac34}.
+\]`,
+    solutionSource: '期中卷独立题面与本解按试卷复核。',
+    note: '§6.3 例 4 的练习以四阶麦克劳林展开处理两个二次项相消后除以 x⁴；本卷以二阶等价处理根式差和对数分母。两题不是同题或具体改编，只共用展开到首个非零阶并与分母阶数比较的方法，故标考点。此解仅用 §3.4、§4.3 先修极限等价，不调用第六章泰勒公式；本练习来源位置为印刷第 133 页（PDF 第 146 页）。'
+  });
+  const examPoints = window.MIDTERM_REFERENCES['6.3:example:4'];
+  const examPoint = examPoints[examPoints.length - 1];
+  examPoint.solution += '\n\n关联说明：' + examPoint.note;
+  delete examPoint.note;
+  delete examPoint.solutionSource;
 })();
