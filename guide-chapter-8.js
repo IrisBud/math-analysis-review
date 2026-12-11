@@ -134,12 +134,19 @@ I&=\int\tfrac{\mathrm dt}{t^2+t+1}\\
     window.EXAM_FOCUS[id]={label:title,hint};
     window.REVIEW_TOPICS[id]={
       id,title,boundary,
-      items:rows.map(([name,statement,guidance,exam],i)=>({
-        number:i+1,title:name,statement,guidance,exam,
-        type:'calculation',
-        solution:guidance+'\n\n'+exam,
-        verification:'自编，题目条件与推导已复核。',
-      })),
+      items:rows.map(([name,statement,guidance,exam],i)=>{
+        const originalSource=id==='integralMethods'&&i===4;
+        return {
+          number:i+1,title:name,statement,guidance,exam,
+          type:'calculation',
+          solution:guidance+'\n\n'+exam,
+          ...(originalSource?{source:'华师大第六版上册 §8.1 例 6，印刷第 171 页（PDF 第 184 页）。'}:{}),
+          originalSource,
+          verification:originalSource
+            ?'题面、积分对象与所求和华师大第六版上册 §8.1 例 6 一致，列作原题；已核原函数两侧导数及 x=1 处差商。'
+            :'自编，题目条件与推导已复核。',
+        };
+      }),
     };
   }
   for (const [topic,prefixes] of [
