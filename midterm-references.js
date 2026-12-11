@@ -804,6 +804,7 @@ x^2u_x&=-\frac{1-\cos(\frac1x)}{(\frac1x)^2}\\
     solution: source.solution + '\n\n关联说明：本页举一反三来源于陈纪修第三版上册第二章 §4 习题 7，使用倒数分式递推；试卷使用平方根迭代，初值、递推函数与极限均不同，不能由单项替换得到。两题仅共用先证明递推数列收敛、再由递推关系确定极限的方法，故这里只标考点练习，不标原题或改编。'
   });
 })();
+
 (() => {
   const point = (label, statement, solution, note) => ({
     label,
@@ -986,4 +987,61 @@ A(0)=\frac{1-e^{-1}}{1+e^{-1}}=\frac{e-1}{e+1}>0.
 
 关联说明：§5.1 例 5 的练习在求 0 处导数时，分别考察 \(e^{\frac1x}\) 的左右极限，并把右侧商化为 \(\frac1{1+e^{-\frac1x}}\)；本卷在 0、1 两处也须按方向判定倒数指数的趋向。两题条件与所求不同，只共用单侧指数极限方法，故标考点，不标原题或改编。`
   });
+})();
+
+(() => {
+  const source = (window.MIDTERM_REFERENCES['6.3:example:4'] || []).find(item =>
+    item.label === '23-24期中考试T12考点练习（展开到分母阶数）');
+  if (!source) throw new Error('Missing independent 23-24 T12 statement and solution');
+  const statement = source.statement;
+  const marker = '\n\n关联说明：';
+  const solution = String.raw`当 \(x\ne0\) 且充分接近 0 时，\(\cos x>0\)、\(1+x\sin x>0\)，且 \(\tan x\ne0\)，所以原式有定义、分母非零。
+
+分子乘以共轭式，得到精确恒等式
+\[
+\sqrt{1+x\sin x}-\sqrt{\cos x}
+=\frac{x\sin x+1-\cos x}{\sqrt{1+x\sin x}+\sqrt{\cos x}}.
+\]
+于是由
+\[
+\frac{\sin x}{x}\to1,\qquad
+\frac{1-\cos x}{x^2}\to\frac12,
+\]
+可得
+\[
+\frac{\sqrt{1+x\sin x}-\sqrt{\cos x}}{x^2}
+=\frac{\frac{\sin x}{x}+\frac{1-\cos x}{x^2}}
+{\sqrt{1+x\sin x}+\sqrt{\cos x}}
+\longrightarrow\frac{1+\frac12}{2}=\frac34.
+\]
+
+再令 \(t=\tan^2x>0\)。由 §4.3 的对数基本极限及 §3.4 的正切基本极限，
+\[
+\frac{\ln(1+\tan^2x)}{x^2}
+=\frac{\ln(1+t)}t\left(\frac{\tan x}{x}\right)^2
+\longrightarrow1.
+\]
+所以原极限为
+\[
+\frac{\displaystyle\frac{\sqrt{1+x\sin x}-\sqrt{\cos x}}{x^2}}
+{\displaystyle\frac{\ln(1+\tan^2x)}{x^2}}
+\longrightarrow\boxed{\frac34}.
+\]
+整个证明只用精确有理化、§3.4 三角基本极限与 §4.3 对数基本极限，不用泰勒公式或导数。`;
+  const points = [
+    ['3.2:exercise:1', '23-24期中考试T12考点练习（根式有理化）', '§3.2 习题 1 第（6）、（7）问都先将根式差乘共轭式，再用四则运算法则求极限；本卷也先有理化两个根式之差。表达式、极限点和结果均不同，不能相互代换，只对应根式有理化这一具体计算方法。本解另用 §3.4 三角基本极限及后续 §4.3 对数极限，属于考点联系，不是原题或改编。'],
+    ['3.2:exercise:2', '23-24期中考试T12考点练习（有理化与夹逼）', '本页练习将单根式差有理化后用正弦有界性夹逼；本卷将两个根式之差有理化，并进一步比较二阶小量。两题题面和结论分别为 0 与 3/4，不是同题或改编，只共用根式有理化方法。本解还需 §3.4 三角基本极限及后续 §4.3 对数极限。'],
+    ['3.5:example:2', '23-24期中考试T12考点练习（二阶根式余项）', '本页举一反三将 √(1+x)−1−x/2 有理化后保留二阶余项；本卷将两个根式之差有理化后同样确定首个非零二阶项。前者极限为 −1/8，后者为 3/4，题式和分母不同，只标这一二阶根式估计方法。本解还使用 §3.4 三角极限和后续 §4.3 对数极限。'],
+    ['4.3:exercise:1', '23-24期中考试T12考点练习（对数基本极限）', '§4.3 习题 1 第（5）问取对数后使用 ln(1+t)/t→1；本卷分母 ln(1+tan²x) 也用同一基本极限，取 t=tan²x。两题目标分别为 e 与 3/4，题面变化不构成改编，只对应对数基本极限这一考点；分子另用 §3.4 三角基本极限。']
+  ];
+  for (const [id, label, note] of points) {
+    const target = window.MIDTERM_REFERENCES[id] ||= [];
+    if (target.some(item => item.label === label)) throw new Error('Duplicate exam point: ' + id + ' / ' + label);
+    target.push({
+      label,
+      statement,
+      solution: solution + marker + note,
+      solutionSource: '2023—2024 学年数学分析期中卷第 12 题；独立题面与推导按卷题核对。'
+    });
+  }
 })();
