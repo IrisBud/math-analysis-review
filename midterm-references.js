@@ -686,3 +686,15 @@ x^2u_x&=-\frac{1-\cos(\frac1x)}{(\frac1x)^2}\\
 \]
 因此底数 \(1+u_x\) 充分大时为正，且增量乘指数趋于 \(-\frac12\)。由第二重要极限的推广，所求为 \(\boxed{e^{-\frac12}}\)。此处使用 §3.4 的极限方法，不调用 §6.2 的洛必达法则。`
 });
+
+
+(() => {
+  const source = window.MIDTERM_REFERENCES['2.total:exercise:8'].find(item =>
+    item.label.includes('24-25期中考试T12'));
+  if (!source) throw new Error('Missing independent 24-25 T12 record');
+  (window.MIDTERM_REFERENCES['2.total:exercise:9'] ||= []).push({
+    label: '24-25期中考试T12考点练习（递推数列收敛）',
+    statement: source.statement,
+    solution: source.solution + '\n\n关联说明：本页举一反三来源于陈纪修第三版上册第二章 §4 习题 7，使用倒数分式递推；试卷使用平方根迭代，初值、递推函数与极限均不同，不能由单项替换得到。两题仅共用先证明递推数列收敛、再由递推关系确定极限的方法，故这里只标考点练习，不标原题或改编。'
+  });
+})();
