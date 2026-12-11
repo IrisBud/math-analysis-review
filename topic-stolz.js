@@ -66,7 +66,26 @@ window.REVIEW_TOPICS.stolz = {
 \]
 由 Stolz 定理，所求为 \(\boxed{\frac23}\)。根式均取非负值，去心尾部中的分母不为零。`,
       exam:String.raw`\(B_n=n\sqrt n\uparrow+\infty\)。分母差乘以共轭后，相邻差商为 \(\frac{1+(1-\frac1n)^{\frac32}}{3-\frac3n+\frac1{n^2}}\to\frac23\)，由 Stolz 得极限 \(\frac23\)。`,
-      guidance:'对两个三次半幂的差使用平方差，再将分子、分母除以适当的 n 的幂。'
+      guidance:'对两个三次半幂的差使用平方差，再将分子、分母除以适当的 n 的幂。',
+      examPoints:[{
+        label:'25-26期中考试T9考点练习（Stolz 求和）',
+        statement:String.raw`求 \(\displaystyle\lim_{n\to\infty}\left(\frac{1^2}{n^3}+\frac{2^2}{n^3}+\cdots+\frac{n^2}{n^3}\right)\)。`,
+        solution:String.raw`令
+\[
+A_n=\sum_{k=1}^{n}k^2,\qquad B_n=n^3.
+\]
+数列 \(\{B_n\}\) 严格递增且趋于 \(+\infty\)。对 \(n\ge2\)，
+\[
+\frac{A_n-A_{n-1}}{B_n-B_{n-1}}
+=\frac{n^2}{n^3-(n-1)^3}
+=\frac{n^2}{3n^2-3n+1}\longrightarrow\frac13.
+\]
+由 Stolz 定理，
+\[
+\lim_{n\to\infty}\frac{A_n}{B_n}=\boxed{\frac13}.
+\]
+这正是原式。所用条件是分母数列严格递增并趋于正无穷。专题第 4 题的平方根和与本题的平方和不同；两题只共用 Stolz 差商，不标原题或改编。该专题题没有单列外部来源字段。`
+      }]
     },
     {
       number:5,title:'倒数根号和的尺度',
