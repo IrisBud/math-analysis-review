@@ -586,6 +586,53 @@ for (const [id, year, number, label, comparison] of [
 }
 window.MIDTERM_REFERENCES['4.total:exercise:8'] = [{label:'24-25期中考试T18原题（证明题）'}];
 
+window.MIDTERM_REFERENCES['4.total:exercise:8'].push({
+  label: '23-24期中考试T18改编题（取 n=2 并仿射缩放）',
+  statement: String.raw`设函数 \(f\) 在闭区间 \([a,b]\) 上连续，且 \(f(a)=f(b)\)，证明：存在 \(\xi\in[a,b)\)，使得 \(f(\xi)=f(\xi+\frac{b-a}{2})\)。`,
+  solution: String.raw`来源与变换：华师大《数学分析》第六版上册第四章总练习第 8 题，印刷第 85 页（PDF 第 98 页），原题对任意正整数 \(n\) 证明区间 \([0,1]\) 上存在长度 \(1/n\) 的相等函数值。试卷固定取 \(n=2\)，并把一般区间仿射标准化到 \([0,1]\)。
+
+按通常非退化闭区间约定设 \(a<b\)，记 \(L=b-a>0\)，令 \(g(t)=f(a+Lt)\)（\(0\le t\le1\)）。则 \(g\) 连续且 \(g(0)=g(1)\)。令
+\[
+\begin{aligned}
+H(t)&=g(t+\tfrac12)-g(t),\\
+&\qquad 0\le t\le\tfrac12 .
+\end{aligned}
+\]
+函数 \(H\) 在 \([0,\frac12]\) 连续，并且
+\[
+\begin{aligned}
+H(0)&=g(\tfrac12)-g(0),\\
+H(\tfrac12)&=g(1)-g(\tfrac12).
+\end{aligned}
+\]
+故
+\[
+H(0)+H(\tfrac12)=0.
+\]
+若 \(H(0)=0\) 或 \(H(\frac12)=0\)，取相应端点；否则两端异号，由介值定理存在 \(\eta\in(0,\frac12)\) 使 \(H(\eta)=0\)。于是总可取 \(\eta\in[0,\frac12]\) 满足 \(g(\eta+\frac12)=g(\eta)\)。令 \(\xi=a+L\eta\)，则
+\[
+a\le\xi\le a+\tfrac L2=\tfrac{a+b}{2}<b,
+\]
+且 \(\xi+\frac{b-a}{2}=a+L(\eta+\frac12)\in[a,b]\)。因此 \(\xi\in[a,b)\)，两个函数值都在定义域内，且 \(f(\xi)=f(\xi+\frac{b-a}{2})\)。若 \(a=b\)，原卷结论因 \([a,b)=\varnothing\) 不成立，故题目按非退化区间 \(a<b\) 理解。`
+});
+
+// These three recurrence exercises share a method with 24-25 T12 only;
+// retain the independent exam statement and proof without calling them variants.
+(() => {
+  const t12 = window.MIDTERM_REFERENCES['2.total:exercise:8'][1];
+  for (const [id, relation] of [
+    ['2.3:exercise:11', '本页练习改为两列算术—几何平均迭代，试卷使用单列平方根迭代；它们没有可由单一替换得到的相同题式，只共用递推收敛与单调有界方法。'],
+    ['2.3:exercise:2', '本页练习用倒数递推的奇偶子列反例说明唯一正不动点不足以推出收敛；试卷的平方根迭代则先证从第二项起单调有界。两者只共用递推关系与先证收敛再讨论极限这一考点。'],
+    ['2.3:example:2', '本页举一反三是分式递推并收敛到黄金分割比；试卷是平方根迭代并收敛到 1。递推函数、初值条件和极限都不同，仅共用单调有界及对递推式取极限的方法。']
+  ]) {
+    (window.MIDTERM_REFERENCES[id] ||= []).push({
+      label: '24-25期中考试T12考点练习（递推数列收敛）',
+      statement: t12.statement,
+      solution: t12.solution + '\n\n关联说明：' + relation
+    });
+  }
+})();
+
 // The current section gives the derivative definition used by these
 // previously recorded exam solutions.
 for (const [id, number, label, comparison] of [
