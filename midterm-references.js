@@ -956,3 +956,34 @@ x\sin x=x^2+o(x^2).
     solution: source.solution.slice(0, splitAt) + marker + '本页举一反三用恒等变形把倒数差化为（1−cos x）/sin x，再用半角等价确定其阶；本卷用相同的小角三角等价处理根式差和对数分母。题面、所求不同，仅标共用三角极限考点，不标原题或改编。'
   });
 })();
+
+(() => {
+  const target = window.MIDTERM_REFERENCES['5.1:example:5'] ||= [];
+  const label = '24-25期中考试T4考点练习（填空题；单侧指数极限）';
+  if (target.some(item => item.label === label)) throw new Error('Duplicate 24-25 T4 point');
+  target.push({
+    label,
+    statement: String.raw`函数
+\[
+f(x)=\frac{1-e^{\frac1{x-1}}}{1+e^{\frac1{x-1}}}\,e^{\frac1x}
+\]
+有哪些第二类间断点？`,
+    solution: String.raw`原式定义域为 \(\mathbb R\setminus\{0,1\}\)，只需分别检查 \(x=0\) 与 \(x=1\)。
+
+令
+\[
+A(x)=\frac{1-e^{\frac1{x-1}}}{1+e^{\frac1{x-1}}}.
+\]
+函数 \(A\) 在 \(x=0\) 连续，且
+\[
+A(0)=\frac{1-e^{-1}}{1+e^{-1}}=\frac{e-1}{e+1}>0.
+\]
+当 \(x\to0^-\) 时 \(e^{\frac1x}\to0\)，故 \(f(x)=A(x)e^{\frac1x}\to0\)。当 \(x\to0^+\) 时 \(e^{\frac1x}\to+\infty\)，而 \(A(x)\to A(0)>0\)，故 \(f(x)\to+\infty\)。因此 \(x=0\) 是第二类间断点。
+
+当 \(x\to1^-\) 时 \(\frac1{x-1}\to-\infty\)，所以 \(e^{\frac1{x-1}}\to0\)，从而 \(f(x)\to e\)。当 \(x\to1^+\) 时 \(\frac1{x-1}\to+\infty\)，故该指数趋于 \(+\infty\)，分式因子趋于 \(-1\)，而 \(e^{\frac1x}\to e\)，因此 \(f(x)\to-e\)。两侧极限有限但不相等，故 \(x=1\) 是第一类跳跃间断点，不是第二类间断点。
+
+其余实数处原式由连续函数复合、四则运算构成且分母 \(1+e^{\frac1{x-1}}>0\)，故连续。唯一的第二类间断点为 \(\boxed{x=0}\)。
+
+关联说明：§5.1 例 5 的练习在求 0 处导数时，分别考察 \(e^{\frac1x}\) 的左右极限，并把右侧商化为 \(\frac1{1+e^{-\frac1x}}\)；本卷在 0、1 两处也须按方向判定倒数指数的趋向。两题条件与所求不同，只共用单侧指数极限方法，故标考点，不标原题或改编。`
+  });
+})();
